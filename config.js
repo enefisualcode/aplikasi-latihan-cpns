@@ -4,6 +4,7 @@ export const CONFIG = {
   dataUrls: ["data/bank_skd_5paket.json", "data/bank_sisa_latihan.json"],
   paketSkd: [1, 2, 3, 4, 5],
   paketLatihan: 0,
+  tingkat: { 1: "Sedang", 2: "Sedang", 3: "Sulit", 4: "Sulit", 5: "Sangat Sulit" }, // label kesulitan di daftar tryout (ubah sesuai kenyataan)
   skd: {
     jumlah: { TWK: 30, TIU: 35, TKP: 45 },
     waktuMenit: 100,

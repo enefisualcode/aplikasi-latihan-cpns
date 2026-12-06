@@ -52,7 +52,57 @@ function reportBox(id) {
   });
 }
 
-// ---------- HOME ----------
+// ---------- LANDING ----------
+function resumeBanner() {
+  const saved = store.get("session", null);
+  if (!saved || saved.selesai) return "";
+  return `<div class="resume"><span><b>Sesi ${esc(saved.label)} belum selesai</b> (${Object.keys(saved.answers).length}/${saved.ids.length} terjawab)</span>
+    <button class="pri" id="resume">Lanjutkan</button></div>`;
+}
+function bindResume() {
+  const saved = store.get("session", null), b = $app.querySelector("#resume");
+  if (b && saved) b.onclick = () => { S = saved; resume(); };
+}
+function viewLanding() {
+  $app.className = "full";
+  $app.innerHTML = `${resumeBanner()}
+  <section class="land">
+    <div class="land-cards" aria-hidden="true">
+      <div class="mini"><span class="chip c1">DERET ANGKA TABEL</span><div class="mini-row"><table><tr><th>X</th><th>Y</th></tr><tr><td>2</td><td>4</td></tr><tr><td>3</td><td>21</td></tr><tr><td>4</td><td>56</td></tr><tr><td>5</td><td class="q">?</td></tr></table><div>Cari pola<br>per baris<b>Y = X³ − 2X</b></div></div></div>
+      <div class="mini"><span class="chip c2">KECUKUPAN DATA</span><p><b>Laba 50 unit teh?</b></p><small>(1) Jual teh 25% di atas harga beli<br>(2) Jual teh Rp8.000 di bawah kopi</small><div class="pills"><i>(1) saja</i><i>(2) saja</i><i class="on">Bersama</i></div></div>
+      <div class="mini"><span class="chip c3">BERHITUNG CEPAT</span><p class="calc">12 × 35 × 15<br>=<br>14 × 30 × 15</p></div>
+    </div>
+    <div class="land-copy">
+      <span class="badge">🔥 CPNS 2026 telah resmi dibuka</span>
+      <h1>Siap SKD? Jangan tunggu "nanti aja".</h1>
+      <p>Pendaftaran CPNS sudah di depan mata. Latih TWK, TIU, dan TKP dengan soal berwaktu ala CAT, lengkap dengan pembahasan.</p>
+      <button class="cta" id="cta">Coba try out gratis sekarang</button>
+      <button class="link" data-go="dashboard">Mode latihan, progres &amp; riwayat →</button>
+    </div>
+  </section>`;
+  $app.querySelector("#cta").onclick = () => go("tryout");
+  bindResume();
+}
+
+// ---------- DAFTAR TRYOUT ----------
+function viewTryout() {
+  const sum = summarize();
+  const pakets = CONFIG.paketSkd.filter((p) => sum[p]);
+  const total = CONFIG.skd.jumlah.TWK + CONFIG.skd.jumlah.TIU + CONFIG.skd.jumlah.TKP;
+  $app.innerHTML = `${resumeBanner()}
+  <button class="link back" data-go="home">← Kembali</button>
+  <h2>Pilih Try Out SKD</h2>
+  <div class="tolist">${pakets.map((p) => { const t = CONFIG.tingkat[p] || "Sedang"; return `<article class="to">
+    <div class="cover"><span class="yr">2026</span><strong>SELEKSI KOMPETENSI DASAR</strong><em>SKD CPNS</em><small>TWK · TIU · TKP</small></div>
+    <div class="to-body"><h3>TryOut SKD ${p}</h3><span class="lbl">SKD</span>
+    <p>Tingkat Kesulitan: <span class="lv lv-${t.replace(/\s/g, "").toLowerCase()}">${esc(t)}</span></p>
+    <p>${total} pertanyaan / ${CONFIG.skd.waktuMenit} menit</p>
+    <button class="pri wide-btn" data-sim="${p}">Mulai Try Out</button></div></article>`; }).join("")}</div>`;
+  $app.querySelectorAll("[data-sim]").forEach((b) => b.onclick = () => startSim(Number(b.dataset.sim)));
+  bindResume();
+}
+
+// ---------- DASHBOARD ----------
 function viewHome() {
   const sum = summarize();
   const saved = store.get("session", null);
@@ -285,7 +335,7 @@ function render() {
   if (view === "history") viewHistory();
   else if (view === "progress") viewProgress();
   else if (view === "quiz") viewQuiz();
-  else viewHome();
+  else viewLanding();
   if (S && !S.selesai && isSim() && view === "quiz") { tick(); timerId = setInterval(tick, 500); }
   window.scrollTo(0, 0);
 }
