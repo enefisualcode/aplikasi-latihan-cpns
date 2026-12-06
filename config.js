@@ -1,0 +1,22 @@
+// Konfigurasi SKD CPNS (rujukan: Kepmen PANRB No. 321/2024). Ubah angka di sini bila aturan berubah.
+export const CONFIG = {
+  // paket 1-5 = SKD lengkap (110 soal); paket 0 = latihan tambahan (hanya Mode Latihan)
+  dataUrls: ["data/bank_skd_5paket.json", "data/bank_sisa_latihan.json"],
+  paketSkd: [1, 2, 3, 4, 5],
+  paketLatihan: 0,
+  skd: {
+    jumlah: { TWK: 30, TIU: 35, TKP: 45 },
+    waktuMenit: 100,
+    skorMaks: { TWK: 150, TIU: 175, TKP: 225 },
+    passingGrade: { TWK: 65, TIU: 80, TKP: 166 },
+  },
+  nilaiBenar: 5, // TWK & TIU: benar = 5, salah/kosong = 0
+  xp: { benar: 10, tkpPerPoin: 2 },
+  storagePrefix: "cpns.",
+};
+export const BAGIAN = ["TWK", "TIU", "TKP"];
+export const NAMA_BAGIAN = {
+  TWK: "Tes Wawasan Kebangsaan",
+  TIU: "Tes Intelegensia Umum",
+  TKP: "Tes Karakteristik Pribadi",
+};

@@ -1,0 +1,11 @@
+{
+  "name": "aplikasi-tes-cpns",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "web": "node scripts/serve.mjs",
+    "test": "node --test tests/",
+    "validate": "python -I scripts/validate_bank.py"
+  }
+}
