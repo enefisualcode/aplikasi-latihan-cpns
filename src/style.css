@@ -10,8 +10,9 @@
   --ease:cubic-bezier(.2,.7,.2,1);
 }
 *{box-sizing:border-box}
-body{margin:0;min-height:100vh;display:flex;flex-direction:column;font:400 16px/1.618 Montserrat,Arial,Helvetica,sans-serif;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;font:400 16px/1.618 "Plus Jakarta Sans",Arial,Helvetica,sans-serif;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased}
 h1,h2,h3,h4{font-weight:600;line-height:1.236;letter-spacing:0}
+h1,h2{font-family:Montserrat,"Plus Jakarta Sans",Arial,sans-serif}
 h2{font-size:34px;margin:0 0 21px}
 h3{font-size:21px;margin:0 0 13px}
 b,strong{font-weight:600}
@@ -87,11 +88,9 @@ tbody tr:hover td,table tr:not(:first-child):hover td{background:var(--bg)}
 hr{border:0;border-top:1px solid var(--line2);margin:21px 0}
 
 /* modal */
-#modal{position:fixed;inset:0;background:#171c2866;display:flex;align-items:center;justify-content:center;padding:21px;z-index:10}
-#modal[hidden]{display:none}
-#modal .card{border-radius:21px;max-width:377px;width:100%;margin:0;box-shadow:0 8px 24px #171c2826;animation:rise .18s var(--ease)}
-#modal h3{margin:0 0 5px}
-@keyframes rise{from{opacity:0;transform:translateY(6px)}}
+.modal{position:fixed;inset:0;background:#171c2866;display:flex;align-items:center;justify-content:center;padding:21px;z-index:10}
+.modal .card{border-radius:21px;max-width:377px;width:100%;margin:0;box-shadow:0 8px 24px #171c2826}
+.modal h3{margin:0 0 5px}
 .atur{display:block;margin-top:21px}
 .atur>span{display:flex;justify-content:space-between;align-items:center;font-weight:500;margin-bottom:5px}
 .atur .row{flex-wrap:nowrap}.atur input[type=range]{flex:1;accent-color:var(--pri)}
@@ -199,7 +198,7 @@ header .nav-x{display:none}
 .chart{position:relative;display:flex;align-items:flex-end;gap:8px;height:144px;margin:34px 0 5px;border-bottom:1px solid var(--line)}
 .chart .col{flex:1;max-width:48px;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;font-size:13px}
 .chart .col b{font-weight:400;color:var(--muted);font-size:13px;margin-bottom:5px;font-variant-numeric:tabular-nums}
-.chart .col span{width:100%;background:#b9c0cf;border-radius:4px 4px 0 0}
+.chart .col span{display:block;width:100%;background:#b9c0cf;border-radius:4px 4px 0 0}
 .chart .col span.ok{background:var(--pri)}
 .chart .limit{position:absolute;left:0;right:0;border-top:1px dashed var(--muted);pointer-events:none}
 .chart .limit em{position:absolute;right:0;top:-21px;font-size:13px;color:var(--muted);font-style:normal}
@@ -251,3 +250,12 @@ header .bell .dot{position:absolute;top:5px;right:6px;width:8px;height:8px;borde
 .fitur h3{font-size:16px;margin:0 0 3px}
 .fitur p{margin:0;font-size:13px;color:var(--ink2)}
 @media(min-width:800px){.fitur h2{font-size:34px}.fitur ul{grid-template-columns:repeat(3,1fr);gap:34px 34px}}
+#root{display:flex;flex-direction:column;flex:1;min-width:0}
+
+
+
+/* tombol CTA beranda: goyang singkat berkala + cahaya berdenyut */
+@keyframes goyang{0%,58%,100%{rotate:0deg}62%{rotate:-4deg}67%{rotate:4deg}72%{rotate:-3deg}77%{rotate:3deg}82%{rotate:-1.5deg}87%{rotate:0deg}}
+@keyframes cahaya{0%,100%{box-shadow:0 0 8px 0 #ffffff66,0 0 21px 2px #8fb0ff55}50%{box-shadow:0 0 16px 3px #ffffffcc,0 0 38px 8px #8fb0ff88}}
+.cta{animation:goyang 2.8s ease-in-out infinite,cahaya 2s ease-in-out infinite;transition:background-color .15s var(--ease)}
+.cta:hover{animation-play-state:paused,running}

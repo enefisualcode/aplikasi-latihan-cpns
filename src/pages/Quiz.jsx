@@ -1,0 +1,143 @@
+import { useEffect, useRef, useState } from "react";
+import { AnimatePresence, motion } from "motion/react";
+import { useApp } from "../lib/context.js";
+import { HURUF, addXp, d2, isSim, xpFor } from "../lib/helpers.js";
+import Icon from "../components/Icon.jsx";
+import Modal from "../components/Modal.jsx";
+
+const ease = [0.2, 0.7, 0.2, 1];
+const geser = {
+  masuk: (d) => ({ opacity: 0, x: d * 32 }),
+  tengah: { opacity: 1, x: 0, transition: { duration: 0.28, ease, staggerChildren: 0.04 } },
+  keluar: (d) => ({ opacity: 0, x: d * -32, transition: { duration: 0.16 } }),
+};
+const naik = { masuk: { opacity: 0, y: 10 }, tengah: { opacity: 1, y: 0, transition: { duration: 0.28, ease } } };
+
+function Digit({ v }) {
+  return <motion.b key={v} initial={{ y: -8, opacity: 0.2 }} animate={{ y: 0, opacity: 1 }} transition={{ duration: 0.2 }}>{v}</motion.b>;
+}
+
+export default function Quiz() {
+  // saat animasi keluar sesi sudah null; jangan render isi
+  return useApp().S ? <QuizIsi /> : null;
+}
+
+function QuizIsi() {
+  const { S, setS, byId, go, finish, confirm, report } = useApp();
+  const [daftar, setDaftar] = useState(false);
+  const [sisa, setSisa] = useState(S.akhir ? S.akhir - Date.now() : null);
+  const sebelum = useRef(S.idx);
+  const arah = S.idx >= sebelum.current ? 1 : -1;
+  useEffect(() => { sebelum.current = S.idx; }, [S.idx]);
+
+  useEffect(() => {
+    if (!S.akhir) return;
+    const t = () => { const s = S.akhir - Date.now(); setSisa(s); if (s <= 0) finish(true); };
+    t();
+    const id = setInterval(t, 500);
+    return () => clearInterval(id);
+  }, [S.akhir, finish]);
+
+  const sim = isSim(S);
+  const list = S.ids.map((id) => byId.get(id));
+  const q = list[S.idx], pilih = S.answers[q.id];
+  const dikunci = !sim && !!pilih; // latihan: terkunci setelah menjawab
+  const terjawab = Object.keys(S.answers).length;
+  const t = Math.max(0, Math.ceil((sisa ?? 0) / 1000));
+
+  const jawab = (h) => {
+    if (dikunci) return;
+    setS({ ...S, answers: { ...S.answers, [q.id]: h } });
+    if (!sim) addXp(xpFor(q, h));
+  };
+  const pindah = (i) => setS({ ...S, idx: i });
+  const ragu = () => setS({ ...S, doubt: { ...S.doubt, [q.id]: !S.doubt[q.id] } });
+  const akhiri = () => {
+    const kosong = list.length - terjawab;
+    confirm(kosong ? `Masih ${kosong} soal belum dijawab. Yakin selesai?` : "Yakin mengakhiri tes?", "Ya, selesai", () => finish(false));
+  };
+
+  const kelas = (h) => {
+    let c = "opsi";
+    if (dikunci) { if (q.bagian !== "TKP" && h === q.kunci) c += " ok"; else if (h === pilih && q.bagian !== "TKP") c += " bad"; else if (h === pilih) c += " sel"; }
+    else if (h === pilih) c += " sel";
+    return c;
+  };
+
+  return (
+    <>
+      <div className="qtop card"><span className="eyebrow">{sim ? "Try out" : "Latihan"}</span><h1>{S.label}</h1></div>
+      <div className="qinfo">
+        <div className="card">
+          <span className="eyebrow">{sim ? "Sisa waktu" : "Progres"}</span>
+          {sim && S.akhir ? (
+            <div className={`jam${sisa < 5 * 60000 ? " low" : ""}`} id="timer">
+              {[["Jam", Math.floor(t / 3600)], ["Menit", Math.floor(t / 60) % 60], ["Detik", t % 60]].map(([n, v]) => <div key={n}><Digit v={d2(v)} /><small>{n}</small></div>)}
+            </div>
+          ) : <p className="soft">{sim ? "Tanpa batas waktu" : `${terjawab}/${list.length} terjawab`}</p>}
+        </div>
+        <div className="card">
+          <span className="eyebrow">Daftar soal</span>
+          <button className="pri pill" onClick={() => setDaftar(true)}><Icon n="grid" /> Pilih soal</button>
+        </div>
+      </div>
+
+      <AnimatePresence mode="wait" custom={arah} initial={false}>
+        <motion.div key={S.idx} className="card qcard" custom={arah} variants={geser} initial="masuk" animate="tengah" exit="keluar">
+          <div className="between row"><span className="eyebrow">Soal nomor {S.idx + 1}</span><span className={`tagb b-${q.bagian}`}>{q.bagian}</span></div>
+          <p className="soal">{q.soal}</p>
+          {HURUF.map((h) => (
+            <motion.button key={h} className={kelas(h)} variants={naik} whileTap={dikunci ? undefined : { scale: 0.98 }} disabled={dikunci} onClick={() => jawab(h)}>
+              <b>{h}</b><span>{q.opsi[h]}</span>
+            </motion.button>
+          ))}
+          <AnimatePresence initial={false}>
+            {dikunci && (
+              <motion.div className="pembahasan" initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.3, ease }}>
+                {q.bagian === "TKP"
+                  ? <b>Poin Anda: {q.poin[pilih]}/5</b>
+                  : pilih === q.kunci ? <b className="pass">Benar</b> : <><b className="fail">Salah</b> · kunci: {q.kunci}</>}
+                {q.bagian === "TKP" && <> (poin terbaik: {HURUF.find((h) => q.poin[h] === 5)})</>}
+                <br />{q.pembahasan}
+              </motion.div>
+            )}
+          </AnimatePresence>
+          <div className="row qtools">
+            {sim && <button className={`ragu-btn${S.doubt[q.id] ? " on" : ""}`} onClick={ragu}>Ragu-ragu</button>}
+            <button title="Laporkan salah ketik" aria-label="Laporkan salah ketik" onClick={() => report(q.id)}><Icon n="flag" /> Laporkan</button>
+          </div>
+        </motion.div>
+      </AnimatePresence>
+
+      <div className="qnav">
+        <button className="pri pill" disabled={S.idx === 0} onClick={() => pindah(S.idx - 1)}><Icon n="left" /> Sebelumnya</button>
+        <button className="pri pill" disabled={S.idx === list.length - 1} onClick={() => pindah(S.idx + 1)}>Soal selanjutnya <Icon n="right" /></button>
+      </div>
+      <button className="wide-btn end" onClick={akhiri}>{sim ? "Akhiri ujian" : "Selesai latihan"}</button>
+      {!sim && <button className="link" onClick={() => go("dashboard")}>Keluar</button>}
+
+      <AnimatePresence>
+        {daftar && <DaftarSoal list={list} S={S} onClose={() => setDaftar(false)} onPilih={(i) => { setDaftar(false); pindah(i); }} />}
+      </AnimatePresence>
+    </>
+  );
+}
+
+function DaftarSoal({ list, S, onClose, onPilih }) {
+  const cur = useRef(null);
+  useEffect(() => { cur.current?.scrollIntoView({ block: "center" }); }, []);
+  return (
+    <Modal onClose={onClose}>
+      <div className="row between"><h3>Daftar soal</h3><button className="link" aria-label="Tutup" onClick={onClose}><Icon n="x" /></button></div>
+      <div className="qgrid">
+        {list.map((x, i) => (
+          <motion.button key={x.id} ref={i === S.idx ? cur : null} initial={{ opacity: 0, scale: 0.8 }} animate={{ opacity: 1, scale: 1 }} transition={{ delay: Math.min(i, 24) * 0.012, duration: 0.2 }}
+            className={`qn${S.answers[x.id] ? " done" : ""}${S.doubt[x.id] ? " ragu" : ""}${i === S.idx ? " cur" : ""}`} onClick={() => onPilih(i)}>
+            {i + 1}{S.answers[x.id] && <i>{S.answers[x.id]}</i>}
+          </motion.button>
+        ))}
+      </div>
+      <div className="legend"><span><i className="d dk" />Sudah dikerjakan</span><span><i className="d dc" />Sedang dikerjakan</span><span><i className="d dr" />Ragu</span></div>
+    </Modal>
+  );
+}

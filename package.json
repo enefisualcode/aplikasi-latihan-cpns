@@ -1,11 +1,23 @@
 {
   "name": "aplikasi-tes-cpns",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "private": true,
   "type": "module",
   "scripts": {
-    "web": "node scripts/serve.mjs",
-    "test": "node --test tests/",
+    "dev": "vite",
+    "web": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test tests/scoring.test.mjs",
     "validate": "python -I scripts/validate_bank.py"
+  },
+  "dependencies": {
+    "motion": "^15.0.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
+    "vite": "^8.4.2"
   }
 }

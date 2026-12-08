@@ -1,0 +1,48 @@
+import { CONFIG, BAGIAN } from "../../config.js";
+import { getQuestions, getSimulation, shuffle } from "../../js/questions.js";
+import { scoreAnswer, scoreSession, evaluatePassing, xpFor } from "../../js/scoring.js";
+import { store, addHistory, addXp } from "../../js/storage.js";
+
+export const HURUF = ["A", "B", "C", "D", "E"];
+export const isSim = (x) => x?.mode === "simulasi" || x?.mode === "subtes"; // berwaktu, pembahasan di akhir
+export const d2 = (n) => String(n).padStart(2, "0");
+export const TOTAL_SOAL = CONFIG.skd.jumlah.TWK + CONFIG.skd.jumlah.TIU + CONFIG.skd.jumlah.TKP;
+export const waktuSubtes = (b) => Math.round((CONFIG.skd.waktuMenit * CONFIG.skd.jumlah[b]) / TOTAL_SOAL);
+
+const SAMPUL = { 1: "Buku", 2: "Lampu", 3: "Target", 4: "Perisai", 5: "Piala" };
+export const sampulSrc = (p) => `/asset/skd-cpns-paket-${p}-${SAMPUL[p] || SAMPUL[1 + ((p - 1) % 5)]}.png`;
+
+const dasar = { answers: {}, doubt: {}, idx: 0, selesai: false };
+export function sesiSim(paket) {
+  const list = getSimulation(paket);
+  return { ...dasar, mode: "simulasi", label: `Simulasi SKD · Paket ${paket}`, ids: list.map((q) => q.id), mulai: Date.now(), akhir: Date.now() + CONFIG.skd.waktuMenit * 60000 };
+}
+export function sesiSubtes(bagian, paket, n, menit) {
+  const semua = getQuestions({ bagian, paket });
+  if (!semua.length) return null;
+  const list = n >= semua.length ? semua : shuffle(semua).slice(0, n).sort((x, y) => x.no - y.no);
+  return { ...dasar, mode: "subtes", bagian, label: `${bagian} · Paket ${paket}`, ids: list.map((q) => q.id), skala: list.length / semua.length, mulai: Date.now(), akhir: menit ? Date.now() + menit * 60000 : null };
+}
+
+/** Selesaikan sesi: simpan riwayat, soal lemah, XP. Dipanggil sekali per sesi. */
+export function selesaikanSesi(S, otomatis, byId) {
+  const list = S.ids.map((id) => byId.get(id));
+  const ns = { ...S, selesai: true, berakhir: Date.now(), otomatis };
+  const skor = scoreSession(list, S.answers);
+  const entry = { waktu: ns.berakhir, mode: S.mode, label: S.label, skor: Object.fromEntries(BAGIAN.map((b) => [b, skor[b].skor])), total: skor.total, maks: skor.maks, jumlah: list.length };
+  if (S.mode === "simulasi") entry.lulus = evaluatePassing(skor).lulus;
+  if (S.mode === "subtes") {
+    const f = S.skala ?? 1, b = S.bagian;
+    entry.bagian = b;
+    entry.lulus = skor[b].skor >= CONFIG.skd.passingGrade[b] * f; // batas diskalakan sesuai jumlah soal
+    entry.skor[b] = Math.round(skor[b].skor / f); // disetarakan ke skala penuh agar sebanding di grafik progres
+  }
+  addHistory(entry);
+  const lemah = new Set(store.get("weak", [])); // soal salah/belum optimal; hilang bila kelak dijawab benar
+  for (const q of list) { const p = S.answers[q.id]; if (p && scoreAnswer(q, p) === 5) lemah.delete(q.id); else lemah.add(q.id); }
+  store.set("weak", [...lemah]);
+  if (isSim(S)) addXp(list.reduce((s, q) => s + xpFor(q, S.answers[q.id]), 0));
+  store.del("session"); store.set("lastResult", ns);
+  return ns;
+}
+export { xpFor, addXp, store };

@@ -1,7 +1,7 @@
 // Konfigurasi SKD CPNS (rujukan: Kepmen PANRB No. 321/2024). Ubah angka di sini bila aturan berubah.
 export const CONFIG = {
   // paket 1-5 = SKD lengkap (110 soal); paket 0 = latihan tambahan (hanya Mode Latihan)
-  dataUrls: ["data/bank_skd_5paket.json", "data/bank_sisa_latihan.json"],
+  dataUrls: ["/data/bank_skd_5paket.json", "/data/bank_sisa_latihan.json"],
   paketSkd: [1, 2, 3, 4, 5],
   paketLatihan: 0,
   tingkat: { 1: "Sedang", 2: "Sedang", 3: "Sulit", 4: "Sulit", 5: "Sangat Sulit" }, // label kesulitan di daftar tryout (ubah sesuai kenyataan)
