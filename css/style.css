@@ -209,3 +209,11 @@ header.open .burger i:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
 .chart .limit em{position:absolute;right:0;top:-21px;font-size:13px;color:var(--muted);font-style:normal}
 
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+@media(max-width:560px){
+  .hero{flex-direction:column;align-items:stretch;gap:13px;padding:21px}
+  .hero h2{font-size:26px}
+  .hero .row{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .hero .stat{grid-column:1/-1;flex-direction:row;align-items:baseline;gap:8px;margin:0}
+  .hero .stat b{font-size:34px}
+}
