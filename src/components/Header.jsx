@@ -3,6 +3,7 @@ import { AnimatePresence, motion } from "motion/react";
 import { useApp } from "../lib/context.js";
 import { store } from "../lib/helpers.js";
 import Icon from "./Icon.jsx";
+import Brand from "./Brand.jsx";
 import Modal from "./Modal.jsx";
 
 const LINKS = [["home", "Home"], ["tryout", "Try Out"], ["dashboard", "Latihan"], ["progress", "Progres"], ["history", "Riwayat"]];
@@ -19,8 +20,7 @@ export default function Header() {
   return (
     <header id="top" className={open ? "open" : ""} onClick={(e) => e.target === e.currentTarget && setOpen(false)}>
       <a href="#" className="brand" onClick={(e) => pergi(e, "home")}>
-        <motion.img className="logo-img" src="/asset/logo-latihan-cpns-horizontal.png" alt="Latihan CPNS" width="185" height="44"
-          initial={{ opacity: 0, x: -8 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: 0.4 }} />
+        <Brand />
       </a>
       <nav id="menu-nav">
         <button className="nav-x" aria-label="Tutup menu" onClick={() => setOpen(false)}><Icon n="x" /></button>

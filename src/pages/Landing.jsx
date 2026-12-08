@@ -1,6 +1,8 @@
 import { motion } from "motion/react";
 import { useApp } from "../lib/context.js";
 import Icon from "../components/Icon.jsx";
+import { CONFIG } from "../../config.js";
+import { TOTAL_SOAL } from "../lib/helpers.js";
 
 const FITUR = [
   ["clock", "Simulasi penuh seperti tes CPNS", "110 soal dengan timer 100 menit, lengkap dengan daftar nomor soal dan tombol ragu-ragu."],
@@ -9,6 +11,11 @@ const FITUR = [
   ["check", "Penilaian sesuai skema SKD", "Skor TWK, TIU, dan TKP dihitung dengan skema SKD dan dibandingkan dengan batas lulus."],
   ["trend", "Progres dan riwayat tercatat", "Hasil setiap tes tersimpan di perangkat Anda, jadi perkembangan skor bisa dipantau."],
   ["unlock", "Gratis, tanpa fitur terkunci", "Semua fitur bisa dipakai tanpa biaya dan tanpa daftar akun."],
+];
+const CHIPS = [
+  ["a", "clock", "linear-gradient(135deg,#2f6bff,#1d3fa6)", "Timer CAT", "100 menit real time"],
+  ["b", "bookmark", "linear-gradient(135deg,#fbbf24,#f08a00)", "Pembahasan", "di setiap soal"],
+  ["c", "trend", "linear-gradient(135deg,#34d399,#0f9d6b)", "Skor & Progres", "pantau kemajuanmu"],
 ];
 const ease = [0.2, 0.7, 0.2, 1];
 const tumbuh = { hidden: {}, show: { transition: { staggerChildren: 0.08, delayChildren: 0.05 } } };
@@ -20,15 +27,33 @@ export default function Landing() {
     <>
       <section className="land">
         <motion.div className="land-copy" variants={tumbuh} initial="hidden" animate="show">
-          <motion.span className="badge" variants={naik}>CPNS 2026 telah resmi dibuka</motion.span>
-          <motion.h1 variants={naik}>Siap SKD? Jangan tunggu "nanti aja".</motion.h1>
+          <motion.span className="badge" variants={naik}><i className="live" />CPNS 2026 telah resmi dibuka</motion.span>
+          <motion.h1 variants={naik}>Siap SKD? Jangan tunggu <mark>“nanti aja”.</mark></motion.h1>
           <motion.p className="tagline" variants={naik}>Platform latihan tes CPNS gratis full fitur</motion.p>
           <motion.p variants={naik}>Pendaftaran CPNS sudah di depan mata. Latih TWK, TIU, dan TKP dengan soal berwaktu ala CAT, lengkap dengan pembahasan.</motion.p>
-          <motion.div variants={naik}><button className="cta cta-desk" onClick={() => go("tryout")}>Coba try out gratis sekarang</button></motion.div>
+          <motion.div className="cta-row" variants={naik}>
+            <button className="cta" onClick={() => go("tryout")}>Coba try out gratis <Icon n="arrow" /></button>
+            <button className="ghost" onClick={() => go("dashboard")}>Lihat paket</button>
+          </motion.div>
+          <motion.div className="stats3" variants={naik}>
+            <div><b>{CONFIG.paketSkd.length}</b><span>Paket try out</span></div>
+            <div><b>{TOTAL_SOAL}</b><span>Soal per paket</span></div>
+            <div><b>100%</b><span>Gratis</span></div>
+          </motion.div>
         </motion.div>
-        <motion.div className="land-fig" initial={{ opacity: 0, y: 48 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, delay: 0.25, ease }}>
-          <img className="land-photo" src="/img/hero-orang.webp" alt="Peserta berbatik KORPRI" width="604" height="1075" fetchPriority="high" />
-          <button className="cta cta-mob" onClick={() => go("tryout")}>Coba try out gratis sekarang</button>
+        <motion.div className="land-fig" initial={{ opacity: 0, y: 40 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, delay: 0.25, ease }}>
+          <div className="hero-card">
+            <img src="/img/hero-orang.webp" alt="Peserta berbatik KORPRI" width="604" height="1075" fetchPriority="high" />
+            {CHIPS.map(([k, ic, warna, t, d], i) => (
+              <motion.div key={k} className={`chip ${k}`} animate={{ y: [0, -6, 0] }} transition={{ repeat: Infinity, duration: 4 + i * 0.6, ease: "easeInOut", delay: i * 0.4 }}>
+                <span className="ci" style={{ background: warna }}><Icon n={ic} size={20} /></span>
+                <div><b>{t}</b><span>{d}</span></div>
+              </motion.div>
+            ))}
+          </div>
+          <div className="mapel">
+            {[["TWK", "Wawasan Kebangsaan"], ["TIU", "Intelegensia Umum"], ["TKP", "Karakteristik Pribadi"]].map(([k, n]) => <div key={k}><b>{k}</b><span>{n}</span></div>)}
+          </div>
         </motion.div>
       </section>
       <section className="fitur">

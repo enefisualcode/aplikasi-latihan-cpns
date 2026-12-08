@@ -1,3 +1,4 @@
+import Brand from "./Brand.jsx";
 import { useApp } from "../lib/context.js";
 
 export default function Footer() {
@@ -6,7 +7,7 @@ export default function Footer() {
   return (
     <footer id="foot">
       <div className="foot-in">
-        <img className="logo-img" src="/asset/logo-latihan-cpns-horizontal.png" alt="Latihan CPNS" width="169" height="40" />
+        <div className="brand"><Brand size={40} /></div>
         <p>Latihan mandiri Seleksi Kompetensi Dasar (TWK, TIU, TKP). Tidak berafiliasi dengan BKN, dan hasil latihan tidak menjamin kelulusan.</p>
         <nav aria-label="Pintasan">{l("tryout", "Try Out")}{l("dashboard", "Latihan")}{l("progress", "Progres")}{l("history", "Riwayat")}</nav>
         <small>© {new Date().getFullYear()} Latihan CPNS</small>
