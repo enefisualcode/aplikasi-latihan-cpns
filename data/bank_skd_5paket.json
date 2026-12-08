@@ -174,8 +174,8 @@
       "D": "Keputusan presiden",
       "E": "Keputusan Daerah"
     },
-    "kunci": "C",
-    "pembahasan": "Pasal 244 UUD 1945 menyebutkan Mahkamah Agung berhak mengadili tingkat pengadilan banding dan kasasi, menguji peraturan perundang-undangan di bawah undang-undang, serta wewenang lain yang diberikan undang-undang, seperti Peraturan Pemerintah, Keputusan Presiden, dan Keputusan Daerah.",
+    "kunci": "A",
+    "pembahasan": "Mahkamah Agung berwenang menguji peraturan perundang-undangan di bawah undang-undang terhadap undang-undang, misalnya Peraturan Pemerintah, Keputusan Presiden, Keputusan Menteri, dan Keputusan Daerah. Pengujian undang-undang terhadap UUD 1945 adalah wewenang Mahkamah Konstitusi, bukan Mahkamah Agung.",
     "paket_asal": 5,
     "no_asal": 13
   },
@@ -552,7 +552,7 @@
       "D": "Hanya mahasiswa yang berlibur ke museum yang tidak dilarang memotret.",
       "E": "Tidak ada pengunjung museum yang berstatus mahasiswa."
     },
-    "kunci": "B",
+    "kunci": "A",
     "pembahasan": "Tidak seorang pun pengunjung museum diizinkan memotret. Sebagian mahasiswa mengisi liburan dengan mengunjungi museum. Maka, sebagian mahasiswa (yang mengunjungi museum) tidak diizinkan memotret di dalam museum.",
     "paket_asal": 5,
     "no_asal": 55
@@ -2407,10 +2407,10 @@
     "paket": 2,
     "no": 7,
     "bagian": "TWK",
-    "soal": "Sejumlah pengusaha sepatu kecil menengah di Kabupaten Mojokerto mengalami kesulitan menghadapi aturan perdagangan bebas atau Free Trade Agreement (FTA) ASEAN-China. Mereka mengaku merugi sejak isu itu digulirkan pada awal Januari lalu. Para pedagang mengalami dampak negatif aturan itu. Pada sektor usaha kecil sepatu, misalnya, pengusaha merugi sampai 50”. “Orderan berkurang 504. Artinya, produksi kami juga berkurang sebesar itu,\" kata Budi Utomo, anggota Gabungan Pengusaha Sepatu (GPS) Kabupaten Mojokerto. Sepinya order terjadi karena sebagian besar pelanggan tidak melakukan pemesanan karena menunggu masuknya produk sepatu impor. Alasannya, harga produk impor lebih murah daripada harga produk lokal. Pernyataan berikut yang tidak sesuai dengan isi paragraf di atas adalah ....",
+    "soal": "Sejumlah pengusaha sepatu kecil menengah di Kabupaten Mojokerto mengalami kesulitan menghadapi aturan perdagangan bebas atau Free Trade Agreement (FTA) ASEAN-China. Mereka mengaku merugi sejak isu itu digulirkan pada awal Januari lalu. Para pedagang mengalami dampak negatif aturan itu. Pada sektor usaha kecil sepatu, misalnya, pengusaha merugi sampai 50%. “Orderan berkurang 50%. Artinya, produksi kami juga berkurang sebesar itu,\" kata Budi Utomo, anggota Gabungan Pengusaha Sepatu (GPS) Kabupaten Mojokerto. Sepinya order terjadi karena sebagian besar pelanggan tidak melakukan pemesanan karena menunggu masuknya produk sepatu impor. Alasannya, harga produk impor lebih murah daripada harga produk lokal. Pernyataan berikut yang tidak sesuai dengan isi paragraf di atas adalah ....",
     "opsi": {
       "A": "FTA ASEAN-China membuat panik sejumlah pengusaha sepatu kecil menengah di Kabupetan Mojokerto.",
-      "B": "Akibat FTA ASEAN-China kerugian para pengusaha kecil di Kabupaten Mojokerto mencapai sekitar 5045.",
+      "B": "Akibat FTA ASEAN-China kerugian para pengusaha kecil di Kabupaten Mojokerto mencapai sekitar 50%.",
       "C": "Sejak Januari lalu, kerugian akibat FTAASEAN China dirasakan para pengusaha sepatu kecil menengah di Kabupaten Mojokerto.",
       "D": "Para pelanggan pengusaha sepatu di Kabupaten Mojokerto lebih memilih produk sepatu impor daripada membeli sepatu lokal.",
       "E": "Banyak pelanggan pengusaha sepatu di Kabupaten Mojokerto menghentikan permintaan pesanan karena menunggu pelaksanaan FTA ASEAN China."
@@ -2451,7 +2451,7 @@
       "D": "pengakuan terpisah",
       "E": "pengakuan mutlak"
     },
-    "kunci": "A",
+    "kunci": "C",
     "pembahasan": "Pada soal nomor 83 ini ada dua bentuk pengakuan, yaitu pengakuan dalam bentuk deklarasi bersama oleh sekelompok negara dan pengakuan yang diberikan melalui penerimaan suatu negara baru untuk menjadi peserta atau pihak ke dalam suatu perjanjian multilateral. Kedua pengakuan tersebut dikenal sebagai pengakuan kolektif.",
     "paket_asal": 3,
     "no_asal": 17
@@ -2505,7 +2505,7 @@
       "D": "Ideologi",
       "E": "Lingua franca"
     },
-    "kunci": "B",
+    "kunci": "C",
     "pembahasan": "5. Pancasila merupakan sumber hukum positif Indonesia sehingga dalam negara memiliki kedudukan sebagai Staatsfundamentalnorm atau pokok kaidah negara yang fundamental",
     "paket_asal": 9,
     "no_asal": 5
@@ -2665,7 +2665,7 @@
       "B": "Pengadilan Militer Menengah",
       "C": "Pengadilan Militer Tinggi",
       "D": "Pengadilan Militer Utama",
-      "E": "Pengadilan Militer Pertempuran mahkan dengan istilah rechtsstaat atau the rule staat atau the rule of law lahir dari sistem politik sdua istilah tersebut adalah, kecuali .... | sebuah buku dari Albert van Dicey tahun 1885 system ». | menentang absolutisme"
+      "E": "Pengadilan Militer Pertempuran"
     },
     "kunci": "B",
     "pembahasan": "Menurut UU No. 31 tahun 1997, Lingkungan Pengadilan Militer adalah lingkungan peradilan yang memeriksa dan memutuskan — perkara-perkara kejahatan, dan pelanggaran yang dilakukan oleh anggota tentara. Adapun peradilan dalam lingkungan peradilan militer terdiri atas: a. Pengadilan Militer b. Pengadilan Militer Tinggi c. Pengadilan Militer Utama d. Pengadilan Militer Pertempuran",
@@ -4693,7 +4693,7 @@
       "E": "adat"
     },
     "kunci": "C",
-    "pembahasan": "Hak yang dimiliki anggota DPRD, antara lain: e Hak interpelasi & Hak angket e Hak menyatakan pendapat untuk mengajukan rancangan Perda e Hak memilih dan dipilih e Hak imunitas",
+    "pembahasan": "Perjanjian antara dua negara atau lebih yang menyangkut bidang ekonomi dan politik disebut treaty (traktat).",
     "paket_asal": 5,
     "no_asal": 16
   },
@@ -5214,8 +5214,8 @@
       "D": "Jika seorang pembalap tidak berbakat atau tidak bekerja keras, ia tidak akan sukses sebagai pembalap yang profesional.",
       "E": "Seorang pembalap akan sukses sebagai pembalap yang profesional, jika ia seorang pekerja keras walaupun tidak berbakat."
     },
-    "kunci": "A",
-    "pembahasan": "Kesimpulan pernyataan tersebut tentu saja jika pembalap berbakat dan bekerja keras, maka ia akan sukses sebagai pembalap yang profesional.",
+    "kunci": "D",
+    "pembahasan": "\"Hanya jika berbakat dan bekerja keras, pembalap dapat sukses\" berarti sukses mensyaratkan bakat dan kerja keras. Kontraposisinya: jika pembalap tidak berbakat atau tidak bekerja keras, ia tidak akan sukses sebagai pembalap profesional. Pilihan A membalik arah pernyataan sehingga tidak dapat disimpulkan.",
     "paket_asal": 10,
     "no_asal": 53
   },
@@ -5466,8 +5466,8 @@
       "D": "Ada anggota C yang bukan anggota A.",
       "E": "Tidak ada kesimpulan yang benar."
     },
-    "kunci": "B",
-    "pembahasan": "Di sini terdapat kalimat yang menyatakan bahwaA dan C merupakan anggota B. Maka, kesimpulannya adalah tidak ada anggota B yang bukan anggota A.",
+    "kunci": "E",
+    "pembahasan": "Premis hanya menyatakan bahwa anggota A dan anggota C termasuk anggota B. B bisa memiliki anggota di luar A maupun C, dan hubungan antara A dan C tidak diketahui. Jadi tidak ada kesimpulan yang pasti benar.",
     "paket_asal": 6,
     "no_asal": 53
   },
@@ -6961,7 +6961,7 @@
     "paket": 4,
     "no": 5,
     "bagian": "TWK",
-    "soal": "Pasal yang secara tegas melarang dilakukannya perubahan UUD 1945 yang mengatur tentang amandemen UUD 1945 adalah ....",
+    "soal": "Pasal yang secara tegas melarang dilakukannya perubahan terhadap bentuk Negara Kesatuan Republik Indonesia dalam UUD 1945 adalah ....",
     "opsi": {
       "A": "pasal 37 ayat 1 UUD 1945",
       "B": "pasal 37 ayat 2 UUD 1945",
@@ -6970,7 +6970,7 @@
       "E": "pasal 37 ayat 5 UUD 1945"
     },
     "kunci": "E",
-    "pembahasan": "Pasal 37 ayat3 UUD 1945 menegaskan bahwa tidak dibenarkan melakukan perubahan UUD 1945 yang mengatur tentang amandemen UUD 1945,",
+    "pembahasan": "Pasal 37 ayat 5 UUD 1945 menegaskan bahwa khusus mengenai bentuk Negara Kesatuan Republik Indonesia tidak dapat dilakukan perubahan.",
     "paket_asal": 5,
     "no_asal": 7
   },
@@ -6979,7 +6979,7 @@
     "paket": 4,
     "no": 6,
     "bagian": "TWK",
-    "soal": "Dalam UVUD 1945 pengakuan Indonesia sebagai negara hukum diatur oleh ....",
+    "soal": "Dalam UUD 1945 pengakuan Indonesia sebagai negara hukum diatur oleh ....",
     "opsi": {
       "A": "Pasal 3 Ayat 1",
       "B": "Pasal 1 Ayat 3",
@@ -6999,7 +6999,7 @@
     "bagian": "TWK",
     "soal": "Tidak membedakan suku bangsa dan agama dalam bernegara merupakan pengamalan nilai pancasila sila ke- ....",
     "opsi": {
-      "A": "A",
+      "A": "1",
       "B": "2",
       "C": "3",
       "D": "4",
@@ -7149,7 +7149,7 @@
       "D": "mengamendemen UUD 1945",
       "E": "menurunkan harga sembako"
     },
-    "kunci": "B",
+    "kunci": "A",
     "pembahasan": "Dekrit Presiden 5 Juli 1959 yang dilakukan Presiden Soekarno, salah satu keputusannya merubah sistem ketatanegaraan Indonesia dengan memberlakukan kembali UUD 1945 dan menyatakan tidak berlakunya UUDS 1950.",
     "paket_asal": 9,
     "no_asal": 18
@@ -7162,12 +7162,12 @@
     "soal": "Menurut UUD 1945 pasal 24 ayat 1 dan 2, Mahkamah Konstitusi memiliki wewenang sebagai berikut, kecuali ....",
     "opsi": {
       "A": "menguji undang-undang terhadap UUD 1945",
-      "B": "1945 memutuskan pembubaran partai politik",
+      "B": "memutuskan pembubaran partai politik",
       "C": "memutuskan sengketa kewenangan lembaga negara yang kewenangannya tidak diberi oleh UUD",
       "D": "memutuskan perselisihan tentang hasil pemilu",
       "E": "memberikan putusan atas pendapat DPR bahwa presiden atau wakil presiden diduga telah melakukan pelanggaran hukum"
     },
-    "kunci": "D",
+    "kunci": "C",
     "pembahasan": "Mahkamah Konstitusi merupakan salah satu lembaga negara yang melakukan kekuasaan kehakiman yang merdeka untuk menyelenggarakan peradilan guna menegakkan hukum dan keadilan. Menurut UUD 1945 pasal 24 ayat 1 dan 2, Mahkamah Konstitusi memiliki wewenang sebagai berikut: a. menguji undang-undang terhadap UUD 1945 b. memutuskan sengketa kewenangan lembaga negara yang kewenangannya diberi oleh UUD 1945 C. memutuskan pembubaran partai politik d. memutuskan perselisihan tentang hasil pemilu e. memberikan putusan atas pendapat DPR bahwa Presiden atau Wakil Presiden diduga telah melakukan pelanggaran hukum",
     "paket_asal": 10,
     "no_asal": 9
@@ -7398,7 +7398,7 @@
       "A": "2005",
       "B": "2006",
       "C": "2007",
-      "D": "20608",
+      "D": "2008",
       "E": "2009"
     },
     "kunci": "D",
@@ -7690,7 +7690,7 @@
       "E": "Positif"
     },
     "kunci": "B",
-    "pembahasan": "Suar — nyala api (suluh, pelita) untuk tanda (isyarat)\nMercu — bagian yg tertinggi (paling atas): puncak\nMenara — bangunan yg tinggi\nDermaga — tembok rendah yg memanjang di tepi pantai menjorok ke laut di kawasan pelabuhan\nUang sogok — suap",
+    "pembahasan": "NEGASI — penyangkalan atau pengingkaran. Lawan katanya konfirmasi (penegasan, pembenaran).\nPosisi — kedudukan\nSanggup — mampu\nSangkalan — bantahan (sepadan dengan negasi)\nPositif — pasti, nyata",
     "paket_asal": 6,
     "no_asal": 33
   },
@@ -9300,7 +9300,7 @@
       "D": "reformatif",
       "E": "statis dan kaku"
     },
-    "kunci": "D",
+    "kunci": "E",
     "pembahasan": "Ciri khas ideologi Pancasila, yaitu dibentuk dengan keselarasan, keseimbangan, dan keserasian dalam setiap aspek kehidupan. Pancasila sebagai suatu ideologi tidak bersifat kaku dan tertutup, namun bersifat reformatif, dinamis, dan terbuka.",
     "paket_asal": 5,
     "no_asal": 1
@@ -9674,7 +9674,7 @@
     "opsi": {
       "A": "31 ayat 1",
       "B": "31 ayat 2",
-      "C": "Bayat 3",
+      "C": "31 ayat 3",
       "D": "31 ayat 4",
       "E": "31 ayat 5"
     },
@@ -10074,8 +10074,8 @@
       "D": "Semua office boy hadir dalam rapat rutin.",
       "E": "Semua yang hadir bukan office boy."
     },
-    "kunci": "C",
-    "pembahasan": "Jika menemui kata sementara, sebagian, beberapa, ada, mungkin semua maka artinya adalah tidak semua atau minimal satu anggota. Jika semua dan setiap maka seluruh anggota tanpa kecuali. Maka sementara peserta rapat rutin adalah office boy.",
+    "kunci": "D",
+    "pembahasan": "Semua office boy adalah karyawan, dan semua karyawan harus hadir dalam rapat rutin. Maka, semua office boy hadir dalam rapat rutin.",
     "paket_asal": 3,
     "no_asal": 53
   },

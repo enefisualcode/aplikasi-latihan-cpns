@@ -735,11 +735,11 @@
     "paket": 0,
     "no": 27,
     "bagian": "TWK",
-    "soal": "Saat ini, diperlukan realisasi janji dari para pemimpin negeri ini, yakni peningkatan kualitas pendidikan dengan anggaran hingga 20”s dari total APBN dan APBD. Sayangnya, baru sekitar 44 kabupaten di Indonesia yang mengalokasikan anggaran pendidikan sesuai dengan ketentuan tersebut. Padahal, peningkatan kualitas pendidikan ini telah masuk dalam delapan prioritas pembangunan dalam program Presiden Susilo Bambang Yudhoyono. Di dalam salah satu dari delapan prioritas itu, disebutkan dengan jelas bahwa peningkatan akses dan kualitas pendidikan dan kesehatan menjadi prioritas pembangunan pemerintah Indonesia. Namun, realisasinya masih sangat mengecewakan. (Sindo, 21 November 2008) Pernyataan berikut yang tidak relevan dengan isi teks di atas adalah ....",
+    "soal": "Saat ini, diperlukan realisasi janji dari para pemimpin negeri ini, yakni peningkatan kualitas pendidikan dengan anggaran hingga 20% dari total APBN dan APBD. Sayangnya, baru sekitar 44 kabupaten di Indonesia yang mengalokasikan anggaran pendidikan sesuai dengan ketentuan tersebut. Padahal, peningkatan kualitas pendidikan ini telah masuk dalam delapan prioritas pembangunan dalam program Presiden Susilo Bambang Yudhoyono. Di dalam salah satu dari delapan prioritas itu, disebutkan dengan jelas bahwa peningkatan akses dan kualitas pendidikan dan kesehatan menjadi prioritas pembangunan pemerintah Indonesia. Namun, realisasinya masih sangat mengecewakan. (Sindo, 21 November 2008) Pernyataan berikut yang tidak relevan dengan isi teks di atas adalah ....",
     "opsi": {
-      "A": "Pemerintah menjanjikan anggaran pendidikan sebesar 2096 dari APBN dan APBD.",
-      "B": "Alokasi anggaran pendidikan 20 baru dilakukan oleh 44 kabupaten.",
-      "C": "Janji pemerintah menetapkan anggaran pendidikan 2076 belum ditepati.",
+      "A": "Pemerintah menjanjikan anggaran pendidikan sebesar 20% dari APBN dan APBD.",
+      "B": "Alokasi anggaran pendidikan 20% baru dilakukan oleh 44 kabupaten.",
+      "C": "Janji pemerintah menetapkan anggaran pendidikan 20% belum ditepati.",
       "D": "Pendidikan dan kesehatan merupakan prioritas utama program pemerintah.",
       "E": "Realisasi dari delapan prioritas pembangunan sangat mengecewakan."
     },
@@ -826,10 +826,10 @@
       "B": "Dewan Perwakilan Rakyat",
       "C": "Mahkamah Agung",
       "D": "Komisi Pemilihan Umum",
-      "E": "Dewan Perwakilan Rakyat Daerah"
+      "E": "Dewan Perwakilan Daerah"
     },
-    "kunci": "B",
-    "pembahasan": "Pengawasan atas pelaksanaan undang-undang mengenai otonomi daerah dilakukan oleh Dewan Perwakilan Rakyat dipilih dalam pemilu 5 tahun sekali sebagaimana diatur Pasal 22E Ayat 2 UUD 1945.",
+    "kunci": "E",
+    "pembahasan": "Pasal 22D ayat 3 UUD 1945: Dewan Perwakilan Daerah dapat melakukan pengawasan atas pelaksanaan undang-undang mengenai otonomi daerah, pembentukan, pemekaran, dan penggabungan daerah, hubungan pusat dan daerah, pengelolaan sumber daya alam dan sumber daya ekonomi lainnya, pelaksanaan APBN, pajak, pendidikan, dan agama.",
     "paket_asal": 8
   },
   {
@@ -873,11 +873,11 @@
     "bagian": "TWK",
     "soal": "Pemilihan presiden dan wakil presiden dalam satu pasangan dan dipilih secara langsung oleh rakyat. Hal ini tercantum dalam UUD 1945 pada pasal ....",
     "opsi": {
-      "A": "Sayat 1",
+      "A": "5 ayat 1",
       "B": "6A",
       "C": "7A",
       "D": "8 ayat 2",
-      "E": "Gayat 2"
+      "E": "6 ayat 2"
     },
     "kunci": "B",
     "pembahasan": "Z. Pasal 6A memuat tentang pemilihan presiden dan wakil presiden secara langsung oleh rakyat.",
@@ -1075,7 +1075,7 @@
     "paket": 0,
     "no": 8,
     "bagian": "TWK",
-    "soal": "Bentuk pemerintahan Indonesia berdasarkan JVUDS 1950 adalah ....",
+    "soal": "Bentuk pemerintahan Indonesia berdasarkan UUDS 1950 adalah ....",
     "opsi": {
       "A": "monarki absolut",
       "B": "monarki konstitusional",
@@ -1910,9 +1910,9 @@
     "bagian": "TWK",
     "soal": "Kedaulatan berada di tangan rakyat dan dilaksanakan menurut Undang-Undang Dasar termuat dalam pasal ....",
     "opsi": {
-      "A": "A ayat 2",
-      "B": "1Tayat 3",
-      "C": "A4ayat 1",
+      "A": "1 ayat 2",
+      "B": "1 ayat 3",
+      "C": "14 ayat 1",
       "D": "17 ayat 1",
       "E": "20ayat 1"
     },
@@ -1993,7 +1993,7 @@
     "paket": 0,
     "no": 9,
     "bagian": "TWK",
-    "soal": "Setiap warga negara berhak dan wajib ikut serta dalam usaha pertahanan dan keamanan negara. Dalam JUD 1945, hal tesebut tercantum pada pasal ....",
+    "soal": "Setiap warga negara berhak dan wajib ikut serta dalam usaha pertahanan dan keamanan negara. Dalam UUD 1945, hal tersebut tercantum pada pasal ....",
     "opsi": {
       "A": "30 ayat 1",
       "B": "30 ayat 2",
@@ -2131,7 +2131,7 @@
     "bagian": "TWK",
     "soal": "Indonesia adalah negara hukum. Pernyataan ini terdapat pada pasal ....",
     "opsi": {
-      "A": "Yayat 1",
+      "A": "1 ayat 1",
       "B": "1 ayat 2",
       "C": "1ayat3",
       "D": "2ayat 1",
