@@ -15,9 +15,18 @@ const ICON = { // lucide, garis 1.5
   flag: "M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1zM4 22v-7",
   left: "M15 18l-6-6 6-6",
   right: "M9 18l6-6-6-6",
-  back: "M19 12H5M12 19l-7-7 7-7"
+  back: "M19 12H5M12 19l-7-7 7-7",
+  x: "M18 6L6 18M6 6l12 12",
+  clock: "M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zM12 6v6l4 2",
+  layers: "M12 2l10 5-10 5L2 7l10-5zM2 17l10 5 10-5M2 12l10 5 10-5",
+  sliders: "M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6",
+  check: "M9 2h6a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1H9a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1zM16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2M9 14l2 2 4-4",
+  unlock: "M5 11h14a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2zM7 11V7a5 5 0 0 1 9.9-1",
+  bell: "M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10.3 21a1.94 1.94 0 0 0 3.4 0"
 };
 const ic = (n, sz = 16) => `<svg class="ic" width="${sz}" height="${sz}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${ICON[n]}"/></svg>`;
+const SAMPUL = { 1: "Buku", 2: "Lampu", 3: "Target", 4: "Perisai", 5: "Piala" };
+const sampul = (p) => `<img class="cover" src="asset/skd-cpns-paket-${p}-${SAMPUL[p] || SAMPUL[1 + (p - 1) % 5]}.png" alt="SKD CPNS paket ${p}" width="1200" height="600" loading="lazy">`;
 const HURUF = ["A", "B", "C", "D", "E"];
 let bankById = new Map();
 let S = null;          // sesi aktif
@@ -27,20 +36,37 @@ const mmss = (ms) => { const s = Math.max(0, Math.ceil(ms / 1000)); return `${St
 const isSim = (x = S) => x?.mode === "simulasi" || x?.mode === "subtes"; // berwaktu, pembahasan di akhir
 const qs = () => S.ids.map((id) => bankById.get(id));
 
+function notif() { // sesi yang belum selesai, kecuali sedang dikerjakan
+  const saved = store.get("session", null);
+  if (!saved || saved.selesai || (S && !S.selesai && view === "quiz")) return null;
+  return saved;
+}
+function notifBox() {
+  const saved = notif();
+  const close = modal(`<div class="row between"><h3>Notifikasi</h3><button class="link" id="x" aria-label="Tutup">${ic("x")}</button></div>
+    ${saved ? `<div class="notif"><b>Sesi ${esc(saved.label)} belum selesai</b><span class="muted">${Object.keys(saved.answers).length}/${saved.ids.length} terjawab</span>
+      <div class="row"><button class="pri" id="resume">Lanjutkan</button><button id="drop">Hapus sesi</button></div></div>` : `<p class="muted">Belum ada notifikasi.</p>`}`, (m) => {
+    m.querySelector("#x").onclick = () => close();
+    if (saved) {
+      m.querySelector("#resume").onclick = () => { close(); S = saved; resume(); };
+      m.querySelector("#drop").onclick = () => { close(); store.del("session"); render(); };
+    }
+  });
+}
 function header() {
-  const p = store.get("profile", { xp: 0, streak: 0 });
   const act = view === "quiz" ? "" : view;
   const link = (v, t) => `<a href="#" data-go="${v}" class="${act === v ? "on" : ""}">${t}</a>`;
-  $top.innerHTML = `<a href="#" data-go="home" class="brand"><span class="logo">C</span>Latihan CPNS</a>
-    <nav>${link("home", "Home")}${link("tryout", "Try Out")}${link("dashboard", "Latihan")}${link("progress", "Progres")}${link("history", "Riwayat")}</nav>
-    <div class="stats"><span title="Streak harian">${ic("flame")} ${p.streak}</span><span title="XP">${ic("star")} ${p.xp}</span></div>
+  $top.innerHTML = `<a href="#" data-go="home" class="brand"><img class="logo-img" src="asset/logo-latihan-cpns-horizontal.png" alt="Latihan CPNS" width="185" height="44"></a>
+    <nav><button class="nav-x" aria-label="Tutup menu">${ic("x")}</button>${link("home", "Home")}${link("tryout", "Try Out")}${link("dashboard", "Latihan")}${link("progress", "Progres")}${link("history", "Riwayat")}</nav>
+    <button class="bell" aria-label="Notifikasi${notif() ? ", 1 baru" : ""}">${ic("bell", 18)}${notif() ? `<i class="dot"></i>` : ""}</button>
     <button class="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu-nav"><i></i><i></i><i></i></button>`;
   $top.querySelector("nav").id = "menu-nav";
 }
+document.addEventListener("click", (e) => { if (e.target.closest(".bell")) notifBox(); });
 document.addEventListener("click", (e) => { // menu hamburger (tampilan HP)
   const b = e.target.closest(".burger");
   if (b) { const buka = $top.classList.toggle("open"); b.setAttribute("aria-expanded", buka); return; }
-  if (!e.target.closest("#top")) $top.classList.remove("open");
+  if (e.target.closest(".nav-x") || e.target.closest("nav a") || !e.target.closest("#top") || e.target === $top) { $top.classList.remove("open"); $top.querySelector(".burger")?.setAttribute("aria-expanded", "false"); }
 });
 document.addEventListener("click", (e) => {
   const el = e.target.closest("[data-go]");
@@ -77,19 +103,9 @@ function reportBox(id) {
 }
 
 // ---------- LANDING ----------
-function resumeBanner() {
-  const saved = store.get("session", null);
-  if (!saved || saved.selesai) return "";
-  return `<div class="resume"><span><b>Sesi ${esc(saved.label)} belum selesai</b> (${Object.keys(saved.answers).length}/${saved.ids.length} terjawab)</span>
-    <button class="pri" id="resume">Lanjutkan</button></div>`;
-}
-function bindResume() {
-  const saved = store.get("session", null), b = $app.querySelector("#resume");
-  if (b && saved) b.onclick = () => { S = saved; resume(); };
-}
 function viewLanding() {
   $app.className = "full";
-  $app.innerHTML = `${resumeBanner()}
+  $app.innerHTML = `
   <section class="land">
     <div class="land-copy">
       <span class="badge">CPNS 2026 telah resmi dibuka</span>
@@ -100,9 +116,19 @@ function viewLanding() {
     </div>
     <div class="land-fig"><img class="land-photo" src="img/hero-orang.webp" alt="Peserta berbatik KORPRI" width="604" height="1075" fetchpriority="high">
       <button class="cta cta-mob">Coba try out gratis sekarang</button></div>
+  </section>
+  <section class="fitur">
+    <h2>Kelebihan Latihan CPNS</h2>
+    <ul>${[
+      ["clock", "Simulasi penuh seperti tes CPNS", "110 soal dengan timer 100 menit, lengkap dengan daftar nomor soal dan tombol ragu-ragu."],
+      ["layers", "Latihan per sub tes", "Fokus ke TWK, TIU, atau TKP saja sesuai bagian yang ingin diperkuat."],
+      ["sliders", "Waktu dan jumlah soal bisa diatur", "Tidak harus 110 menit penuh. Pilih sendiri jumlah soal dan durasinya, atau kerjakan tanpa batas waktu."],
+      ["check", "Penilaian sesuai skema SKD", "Skor TWK, TIU, dan TKP dihitung dengan skema SKD dan dibandingkan dengan batas lulus."],
+      ["trend", "Progres dan riwayat tercatat", "Hasil setiap tes tersimpan di perangkat Anda, jadi perkembangan skor bisa dipantau."],
+      ["unlock", "Gratis, tanpa fitur terkunci", "Semua fitur bisa dipakai tanpa biaya dan tanpa daftar akun."]
+    ].map(([i, t, d]) => `<li><span class="fi">${ic(i, 21)}</span><div><h3>${t}</h3><p>${d}</p></div></li>`).join("")}</ul>
   </section>`;
   $app.querySelectorAll(".cta").forEach((b) => b.onclick = () => go("tryout"));
-  bindResume();
 }
 
 // ---------- DAFTAR TRYOUT ----------
@@ -111,68 +137,38 @@ function viewTryout() {
   const pakets = CONFIG.paketSkd.filter((p) => sum[p]);
   const total = CONFIG.skd.jumlah.TWK + CONFIG.skd.jumlah.TIU + CONFIG.skd.jumlah.TKP;
   $app.className = "wide";
-  $app.innerHTML = `${resumeBanner()}
+  $app.innerHTML = `
   <button class="link back" data-go="home">${ic("back")} Kembali</button>
   <h2>Pilih try out SKD</h2>
   <div class="tolist">${pakets.map((p) => { const t = CONFIG.tingkat[p] || "Sedang"; return `<article class="to">
-    <div class="cover"><span class="yr">2026</span><strong>Seleksi Kompetensi Dasar</strong><em>SKD CPNS</em><small>TWK · TIU · TKP</small></div>
+    ${sampul(p)}
     <div class="to-body"><h3>Try Out SKD ${p}</h3>
     <p class="meta">Tingkat kesulitan <span class="lv lv-${t.replace(/\s/g, "").toLowerCase()}">${esc(t)}</span></p>
     <p class="meta">${total} soal · ${CONFIG.skd.waktuMenit} menit</p>
     <button class="pri wide-btn" data-sim="${p}">Mulai try out</button></div></article>`; }).join("")}</div>`;
   $app.querySelectorAll("[data-sim]").forEach((b) => b.onclick = () => startSim(Number(b.dataset.sim)));
-  bindResume();
 }
 
 // ---------- DASHBOARD ----------
 function viewHome() {
   const sum = summarize();
-  const saved = store.get("session", null);
-  const pakets = Object.keys(sum).map(Number).filter((p) => p !== CONFIG.paketLatihan).sort((a, b) => a - b);
-  const namaPaket = (p) => (p === CONFIG.paketLatihan ? "Latihan tambahan" : `Paket ${p}`);
-  const adaTambahan = !!sum[CONFIG.paketLatihan];
-  const hist = store.get("history", []), lemah = store.get("weak", []).filter((id) => bankById.has(id));
-  const nSim = hist.filter((e) => isSim(e)).length;
   $app.className = "wide";
   $app.innerHTML = `
-  ${saved && !saved.selesai ? `<div class="card"><b>Sesi ${esc(saved.label)} belum selesai</b> <span class="muted">(${Object.keys(saved.answers).length}/${saved.ids.length} terjawab)</span>
-    <div class="row" style="margin-top:.5rem"><button class="pri" id="resume">Lanjutkan</button><button id="drop">Hapus sesi</button></div></div>` : ""}
-  <div class="hero"><div><h2>Latihan SKD CPNS</h2></div>
-    <div class="row"><div class="stat"><b>${nSim}</b><span>tes dikerjakan</span></div><button data-go="progress">${ic("trend")} Progres</button><button data-go="history">Riwayat</button></div></div>
   <h3>Paket try out SKD</h3>
   <div class="cards">${CONFIG.paketSkd.filter((p) => sum[p]).map((p) => `<div class="pkg">
-    <div class="cover"><span class="yr">2026</span><strong>Seleksi Kompetensi Dasar</strong><em>SKD CPNS</em><small>TWK · TIU · TKP</small></div>
+    ${sampul(p)}
     <h4>Paket ${p}</h4><p class="muted">${CONFIG.skd.jumlah.TWK + CONFIG.skd.jumlah.TIU + CONFIG.skd.jumlah.TKP} soal · ${CONFIG.skd.waktuMenit} menit</p>
     <button class="pri" data-sim="${p}">Mulai simulasi penuh</button>
     <p class="muted sublbl">Per sub tes</p>
     <div class="row">${BAGIAN.map((bg) => `<button class="sub b-${bg}" data-sub="${bg}" data-p="${p}" title="${NAMA_BAGIAN[bg]}">${bg}</button>`).join("")}</div></div>`).join("")}</div>
-  <div class="card"><h3>Mode latihan</h3>
-    <p class="muted">Tanpa timer, pembahasan langsung muncul setelah menjawab.</p>
-    <div class="row">
-      <label>Bagian <select id="fb"><option value="">Semua</option>${BAGIAN.map((b) => `<option>${b}</option>`).join("")}</select></label>
-      <label>Paket <select id="fp"><option value="">Semua</option>${pakets.map((p) => `<option value="${p}">Paket ${p}</option>`).join("")}${adaTambahan ? `<option value="${CONFIG.paketLatihan}">${namaPaket(CONFIG.paketLatihan)}</option>` : ""}</select></label>
-      <label>Jumlah <select id="fj"><option value="10">10</option><option value="20">20</option><option value="">Semua</option></select></label>
-      <label><input type="checkbox" id="fa" checked> Acak</label>
-    </div>
-    <p id="info" class="muted"></p>
-    <div class="row"><button class="pri" id="lat">Mulai latihan</button><button id="lemah" ${lemah.length ? "" : "disabled"}>Ulangi soal yang salah (${lemah.length})</button></div></div>
-  <div class="row" style="margin-top:16px"><button id="rep">Unduh laporan soal (${store.get("reports", []).length})</button></div>
-  <p class="muted" style="margin-top:16px">Aplikasi latihan mandiri, tidak berafiliasi dengan BKN. Hasil latihan tidak menjamin kelulusan.</p>`;
+  <div class="row" style="margin-top:16px"><button id="rep">Unduh laporan soal (${store.get("reports", []).length})</button></div>`;
   const $ = (id) => $app.querySelector("#" + id);
-  const upd = () => { const n = getQuestions({ bagian: $("fb").value, paket: $("fp").value }).length; $("info").textContent = `${n} soal tersedia untuk pilihan ini.`; $("lat").disabled = n === 0; };
-  $("fb").onchange = $("fp").onchange = upd; upd();
   $app.querySelectorAll("[data-sim]").forEach((b) => b.onclick = () => startSim(Number(b.dataset.sim)));
   $app.querySelectorAll("[data-sub]").forEach((b) => b.onclick = () => aturSubtes(b.dataset.sub, Number(b.dataset.p)));
-  $("lat").onclick = () => startPractice({ bagian: $("fb").value, paket: $("fp").value, jumlah: Number($("fj").value) || 0, acak: $("fa").checked });
-  $("lemah").onclick = () => startWeak(lemah);
   $("rep").onclick = () => {
     const blob = new Blob([JSON.stringify(store.get("reports", []), null, 2)], { type: "application/json" });
     const a = Object.assign(document.createElement("a"), { href: URL.createObjectURL(blob), download: "laporan-soal.json" }); a.click();
   };
-  if (saved && !saved.selesai) {
-    $("resume").onclick = () => { S = saved; resume(); };
-    $("drop").onclick = () => { store.del("session"); render(); };
-  }
 }
 
 // ---------- START ----------
@@ -241,7 +237,13 @@ function tick() {
   if (!S.akhir) return;
   const sisa = S.akhir - Date.now();
   const el = document.getElementById("timer");
-  if (el) { el.textContent = mmss(sisa); el.classList.toggle("low", sisa < 5 * 60000); }
+  if (el) {
+    const t = Math.max(0, Math.ceil(sisa / 1000)), d2 = (n) => String(n).padStart(2, "0");
+    document.getElementById("t-h").textContent = d2(Math.floor(t / 3600));
+    document.getElementById("t-m").textContent = d2(Math.floor(t / 60) % 60);
+    document.getElementById("t-s").textContent = d2(t % 60);
+    el.classList.toggle("low", sisa < 5 * 60000);
+  }
   if (sisa <= 0) finish(true);
 }
 function viewQuiz() {
@@ -252,40 +254,45 @@ function viewQuiz() {
   const dikunci = !sim && pilih; // latihan: terkunci setelah menjawab
   const nama = q.bagian;
   const terjawab = Object.keys(S.answers).length, ragu = list.filter((x) => S.doubt[x.id]).length;
-  $app.className = "wide";
+  $app.className = "";
+  const waktuKotak = sim && S.akhir
+    ? `<div class="jam" id="timer"><div><b id="t-h">--</b><small>Jam</small></div><div><b id="t-m">--</b><small>Menit</small></div><div><b id="t-s">--</b><small>Detik</small></div></div>`
+    : `<p class="soft">${sim ? "Tanpa batas waktu" : `${terjawab}/${list.length} terjawab`}</p>`;
   $app.innerHTML = `
-  <div class="exam">
-    <aside class="panel">
-      <div class="panel-h">${ic("grid")} Navigasi soal · ${esc(S.label)}</div>
-      <div class="nav">${list.map((x, i) => `<button data-n="${i}" class="b-${x.bagian} ${S.answers[x.id] ? "done" : ""} ${S.doubt[x.id] ? "ragu" : ""} ${i === S.idx ? "cur" : ""}">${i + 1}</button>`).join("")}</div>
-      <div class="legend"><span><i class="d b-TWK"></i>TWK</span><span><i class="d b-TIU"></i>TIU</span><span><i class="d b-TKP"></i>TKP</span><span><i class="d dr"></i>Ragu</span><span><i class="d db"></i>Belum</span></div>
-      <div class="legend muted"><span><b>${terjawab}</b> dijawab</span><span><b>${ragu}</b> ragu</span><span><b>${list.length - terjawab}</b> belum</span></div>
-    </aside>
-    <section class="panel">
-      <div class="panel-h between"><span><span class="tagw">Soal ${S.idx + 1}</span> <span class="tagb b-${nama}">${nama}</span></span>
-        ${sim ? (S.akhir ? `<span id="timer" class="timer">--:--</span>` : `<span class="muted-w">Tanpa batas waktu</span>`) : `<span class="muted-w">${esc(q.id)}</span>`}</div>
-      <div class="body">
-        <p class="soal">${esc(q.soal)}</p>
-        ${HURUF.map((h) => {
-          let c = "opsi";
-          if (dikunci) { if (q.bagian !== "TKP" && h === q.kunci) c += " ok"; else if (h === pilih && q.bagian !== "TKP") c += " bad"; else if (h === pilih) c += " sel"; }
-          else if (h === pilih) c += " sel";
-          return `<button class="${c}" data-o="${h}" ${dikunci ? "disabled" : ""}><b>${h}</b><span>${esc(q.opsi[h])}</span></button>`;
-        }).join("")}
-        ${dikunci ? feedback(q, pilih) : ""}
-      </div>
-      <div class="foot">
-        <div class="row">${sim ? `<button class="ragu-btn ${S.doubt[q.id] ? "on" : ""}" id="ragu">Ragu</button>` : ""}
-          <button id="prev" ${S.idx === 0 ? "disabled" : ""}>${ic("left")} Prev</button>
-          <button id="next" ${S.idx === list.length - 1 ? "disabled" : ""}>Next ${ic("right")}</button>
-          <button id="lap" title="Laporkan salah ketik" aria-label="Laporkan salah ketik">${ic("flag")}</button></div>
-        <div class="row"><button class="danger" id="fin">Selesai</button>${sim ? "" : `<button data-go="home">Keluar</button>`}</div>
-      </div>
-    </section>
-  </div>`;
+  <div class="qtop card"><span class="eyebrow">${sim ? "Try out" : "Latihan"}</span><h1>${esc(S.label)}</h1></div>
+  <div class="qinfo">
+    <div class="card"><span class="eyebrow">${sim ? "Sisa waktu" : "Progres"}</span>${waktuKotak}</div>
+    <div class="card"><span class="eyebrow">Daftar soal</span><button class="pri pill" id="daftar">${ic("grid")} Pilih soal</button></div>
+  </div>
+  <div class="card qcard">
+    <div class="between row"><span class="eyebrow">Soal nomor ${S.idx + 1}</span><span class="tagb b-${nama}">${nama}</span></div>
+    <p class="soal">${esc(q.soal)}</p>
+    ${HURUF.map((h) => {
+      let c = "opsi";
+      if (dikunci) { if (q.bagian !== "TKP" && h === q.kunci) c += " ok"; else if (h === pilih && q.bagian !== "TKP") c += " bad"; else if (h === pilih) c += " sel"; }
+      else if (h === pilih) c += " sel";
+      return `<button class="${c}" data-o="${h}" ${dikunci ? "disabled" : ""}><b>${h}</b><span>${esc(q.opsi[h])}</span></button>`;
+    }).join("")}
+    ${dikunci ? feedback(q, pilih) : ""}
+    <div class="row qtools">${sim ? `<button class="ragu-btn ${S.doubt[q.id] ? "on" : ""}" id="ragu">Ragu-ragu</button>` : ""}<button id="lap" title="Laporkan salah ketik" aria-label="Laporkan salah ketik">${ic("flag")} Laporkan</button></div>
+  </div>
+  <div class="qnav">
+    <button class="pri pill" id="prev" ${S.idx === 0 ? "disabled" : ""}>${ic("left")} Sebelumnya</button>
+    <button class="pri pill" id="next" ${S.idx === list.length - 1 ? "disabled" : ""}>Soal selanjutnya ${ic("right")}</button>
+  </div>
+  <button class="wide-btn end" id="fin">${sim ? "Akhiri ujian" : "Selesai latihan"}</button>
+  ${sim ? "" : `<button class="link" data-go="home">Keluar</button>`}`;
   const $ = (id) => $app.querySelector("#" + id);
   $app.querySelectorAll("[data-o]").forEach((b) => b.onclick = () => answer(q, b.dataset.o));
-  $app.querySelectorAll("[data-n]").forEach((b) => b.onclick = () => { S.idx = Number(b.dataset.n); save(); render(); });
+  $("daftar").onclick = () => {
+    const close = modal(`<div class="row between"><h3>Daftar soal</h3><button class="link" id="x" aria-label="Tutup">${ic("x")}</button></div>
+      <div class="qgrid">${list.map((x, i) => `<button data-n="${i}" class="qn ${S.answers[x.id] ? "done" : ""} ${S.doubt[x.id] ? "ragu" : ""} ${i === S.idx ? "cur" : ""}">${i + 1}${S.answers[x.id] ? `<i>${S.answers[x.id]}</i>` : ""}</button>`).join("")}</div>
+      <div class="legend"><span><i class="d dk"></i>Sudah dikerjakan</span><span><i class="d dc"></i>Sedang dikerjakan</span><span><i class="d dr"></i>Ragu</span></div>`, (m) => {
+      m.querySelector("#x").onclick = () => close();
+      m.querySelectorAll("[data-n]").forEach((b) => b.onclick = () => { close(); S.idx = Number(b.dataset.n); save(); render(); });
+    });
+    $modal.querySelector(".qn.cur")?.scrollIntoView({ block: "center" });
+  };
   $("prev").onclick = () => { S.idx--; save(); render(); };
   $("next").onclick = () => { S.idx++; save(); render(); };
   $("lap").onclick = () => reportBox(q.id);
@@ -305,7 +312,7 @@ function answer(q, h) {
   const sim = isSim();
   if (!sim && S.answers[q.id]) return;
   S.answers[q.id] = h;
-  if (!sim) { const p = addXp(xpFor(q, h)); header(); }
+  if (!sim) { addXp(xpFor(q, h)); }
   save(); render();
 }
 
@@ -390,7 +397,7 @@ function viewProgress() {
   const lemah = store.get("weak", []).filter((id) => bankById.has(id));
   const per = Object.fromEntries(BAGIAN.map((b) => [b, lemah.filter((id) => bankById.get(id).bagian === b).length]));
   $app.innerHTML = `<h2>Progres</h2><p class="muted">Dari simulasi penuh dan per sub tes (12 terakhir). Batang biru tua = di atas batas lulus.</p>${h.length ? blok : `<div class="card muted">Belum ada simulasi yang selesai. Kerjakan satu paket atau satu sub tes dulu.</div>`}
-    <div class="card"><h3>Soal yang perlu diulang</h3><p>${lemah.length ? BAGIAN.map((b) => `${b}: <b>${per[b]}</b>`).join(" · ") : "Belum ada."}</p><p class="muted">Pakai tombol “Ulangi soal yang salah” di menu Latihan.</p></div>
+    <div class="card"><h3>Soal yang perlu diulang</h3><p>${lemah.length ? BAGIAN.map((b) => `${b}: <b>${per[b]}</b>`).join(" · ") : "Belum ada."}</p></div>
     <button class="pri" data-go="home">Kembali</button>`;
 }
 
