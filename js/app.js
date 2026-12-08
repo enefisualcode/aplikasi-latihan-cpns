@@ -7,6 +7,17 @@ const $app = document.getElementById("app");
 const $top = document.getElementById("top");
 const $modal = document.getElementById("modal");
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const ICON = { // lucide, garis 1.5
+  flame: "M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.07-2.14-.22-4.05 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.15.43-2.3 1-3a2.5 2.5 0 0 0 2.5 2.5z",
+  star: "M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z",
+  trend: "M22 7l-8.5 8.5-5-5L2 17M16 7h6v6",
+  grid: "M3 3h7v7H3zM14 3h7v7h-7zM14 14h7v7h-7zM3 14h7v7H3z",
+  flag: "M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1zM4 22v-7",
+  left: "M15 18l-6-6 6-6",
+  right: "M9 18l6-6-6-6",
+  back: "M19 12H5M12 19l-7-7 7-7"
+};
+const ic = (n, sz = 16) => `<svg class="ic" width="${sz}" height="${sz}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${ICON[n]}"/></svg>`;
 const HURUF = ["A", "B", "C", "D", "E"];
 let bankById = new Map();
 let S = null;          // sesi aktif
@@ -20,9 +31,9 @@ function header() {
   const p = store.get("profile", { xp: 0, streak: 0 });
   const act = view === "quiz" ? "" : view;
   const link = (v, t) => `<a href="#" data-go="${v}" class="${act === v ? "on" : ""}">${t}</a>`;
-  $top.innerHTML = `<a href="#" data-go="home" class="brand"><span class="logo">C</span>LATIHAN CPNS</a>
+  $top.innerHTML = `<a href="#" data-go="home" class="brand"><span class="logo">C</span>Latihan CPNS</a>
     <nav>${link("home", "Home")}${link("tryout", "Try Out")}${link("dashboard", "Latihan")}${link("progress", "Progres")}${link("history", "Riwayat")}</nav>
-    <div class="stats"><span title="Streak harian">🔥 ${p.streak}</span><span title="XP">⭐ ${p.xp}</span></div>
+    <div class="stats"><span title="Streak harian">${ic("flame")} ${p.streak}</span><span title="XP">${ic("star")} ${p.xp}</span></div>
     <button class="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu-nav"><i></i><i></i><i></i></button>`;
   $top.querySelector("nav").id = "menu-nav";
 }
@@ -81,7 +92,7 @@ function viewLanding() {
   $app.innerHTML = `${resumeBanner()}
   <section class="land">
     <div class="land-copy">
-      <span class="badge">🔥 CPNS 2026 telah resmi dibuka</span>
+      <span class="badge">CPNS 2026 telah resmi dibuka</span>
       <h1>Siap SKD? Jangan tunggu "nanti aja".</h1>
       <p class="tagline">Platform latihan tes CPNS gratis full fitur</p>
       <p>Pendaftaran CPNS sudah di depan mata. Latih TWK, TIU, dan TKP dengan soal berwaktu ala CAT, lengkap dengan pembahasan.</p>
@@ -101,14 +112,14 @@ function viewTryout() {
   const total = CONFIG.skd.jumlah.TWK + CONFIG.skd.jumlah.TIU + CONFIG.skd.jumlah.TKP;
   $app.className = "wide";
   $app.innerHTML = `${resumeBanner()}
-  <button class="link back" data-go="home">← Kembali</button>
-  <h2>Pilih Try Out SKD</h2>
+  <button class="link back" data-go="home">${ic("back")} Kembali</button>
+  <h2>Pilih try out SKD</h2>
   <div class="tolist">${pakets.map((p) => { const t = CONFIG.tingkat[p] || "Sedang"; return `<article class="to">
-    <div class="cover"><span class="yr">2026</span><strong>SELEKSI KOMPETENSI DASAR</strong><em>SKD CPNS</em><small>TWK · TIU · TKP</small></div>
-    <div class="to-body"><h3>TryOut SKD ${p}</h3><span class="lbl">SKD</span>
-    <p>Tingkat Kesulitan: <span class="lv lv-${t.replace(/\s/g, "").toLowerCase()}">${esc(t)}</span></p>
-    <p>${total} pertanyaan / ${CONFIG.skd.waktuMenit} menit</p>
-    <button class="pri wide-btn" data-sim="${p}">Mulai Try Out</button></div></article>`; }).join("")}</div>`;
+    <div class="cover"><span class="yr">2026</span><strong>Seleksi Kompetensi Dasar</strong><em>SKD CPNS</em><small>TWK · TIU · TKP</small></div>
+    <div class="to-body"><h3>Try Out SKD ${p}</h3>
+    <p class="meta">Tingkat kesulitan <span class="lv lv-${t.replace(/\s/g, "").toLowerCase()}">${esc(t)}</span></p>
+    <p class="meta">${total} soal · ${CONFIG.skd.waktuMenit} menit</p>
+    <button class="pri wide-btn" data-sim="${p}">Mulai try out</button></div></article>`; }).join("")}</div>`;
   $app.querySelectorAll("[data-sim]").forEach((b) => b.onclick = () => startSim(Number(b.dataset.sim)));
   bindResume();
 }
@@ -122,19 +133,20 @@ function viewHome() {
   const adaTambahan = !!sum[CONFIG.paketLatihan];
   const hist = store.get("history", []), lemah = store.get("weak", []).filter((id) => bankById.has(id));
   const nSim = hist.filter((e) => isSim(e)).length;
+  $app.className = "wide";
   $app.innerHTML = `
   ${saved && !saved.selesai ? `<div class="card"><b>Sesi ${esc(saved.label)} belum selesai</b> <span class="muted">(${Object.keys(saved.answers).length}/${saved.ids.length} terjawab)</span>
     <div class="row" style="margin-top:.5rem"><button class="pri" id="resume">Lanjutkan</button><button id="drop">Hapus sesi</button></div></div>` : ""}
   <div class="hero"><div><h2>Latihan SKD CPNS</h2></div>
-    <div class="row"><div class="stat"><b>${nSim}</b><span>tes dikerjakan</span></div><button data-go="progress">📈 Progres</button><button data-go="history">Riwayat</button></div></div>
-  <h3>Paket Tryout SKD</h3>
+    <div class="row"><div class="stat"><b>${nSim}</b><span>tes dikerjakan</span></div><button data-go="progress">${ic("trend")} Progres</button><button data-go="history">Riwayat</button></div></div>
+  <h3>Paket try out SKD</h3>
   <div class="cards">${CONFIG.paketSkd.filter((p) => sum[p]).map((p) => `<div class="pkg">
-    <div class="cover"><span class="yr">2026</span><strong>SELEKSI KOMPETENSI DASAR</strong><em>SKD CPNS</em><small>TWK · TIU · TKP</small></div>
+    <div class="cover"><span class="yr">2026</span><strong>Seleksi Kompetensi Dasar</strong><em>SKD CPNS</em><small>TWK · TIU · TKP</small></div>
     <h4>Paket ${p}</h4><p class="muted">${CONFIG.skd.jumlah.TWK + CONFIG.skd.jumlah.TIU + CONFIG.skd.jumlah.TKP} soal · ${CONFIG.skd.waktuMenit} menit</p>
     <button class="pri" data-sim="${p}">Mulai simulasi penuh</button>
-    <p class="muted" style="margin:.6rem 0 .3rem">Atau per sub tes saja:</p>
+    <p class="muted sublbl">Per sub tes</p>
     <div class="row">${BAGIAN.map((bg) => `<button class="sub b-${bg}" data-sub="${bg}" data-p="${p}" title="${NAMA_BAGIAN[bg]}">${bg}</button>`).join("")}</div></div>`).join("")}</div>
-  <div class="card"><h2>Mode Latihan</h2>
+  <div class="card"><h3>Mode latihan</h3>
     <p class="muted">Tanpa timer, pembahasan langsung muncul setelah menjawab.</p>
     <div class="row">
       <label>Bagian <select id="fb"><option value="">Semua</option>${BAGIAN.map((b) => `<option>${b}</option>`).join("")}</select></label>
@@ -143,9 +155,9 @@ function viewHome() {
       <label><input type="checkbox" id="fa" checked> Acak</label>
     </div>
     <p id="info" class="muted"></p>
-    <div class="row"><button class="pri" id="lat">Mulai Latihan</button><button id="lemah" ${lemah.length ? "" : "disabled"}>Ulangi soal yang salah (${lemah.length})</button></div></div>
-  <div class="row"><button id="rep">Unduh laporan soal (${store.get("reports", []).length})</button></div>
-  <p class="muted" style="margin-top:1rem">Aplikasi latihan mandiri, tidak berafiliasi dengan BKN. Hasil latihan tidak menjamin kelulusan.</p>`;
+    <div class="row"><button class="pri" id="lat">Mulai latihan</button><button id="lemah" ${lemah.length ? "" : "disabled"}>Ulangi soal yang salah (${lemah.length})</button></div></div>
+  <div class="row" style="margin-top:16px"><button id="rep">Unduh laporan soal (${store.get("reports", []).length})</button></div>
+  <p class="muted" style="margin-top:16px">Aplikasi latihan mandiri, tidak berafiliasi dengan BKN. Hasil latihan tidak menjamin kelulusan.</p>`;
   const $ = (id) => $app.querySelector("#" + id);
   const upd = () => { const n = getQuestions({ bagian: $("fb").value, paket: $("fp").value }).length; $("info").textContent = `${n} soal tersedia untuk pilihan ini.`; $("lat").disabled = n === 0; };
   $("fb").onchange = $("fp").onchange = upd; upd();
@@ -244,13 +256,13 @@ function viewQuiz() {
   $app.innerHTML = `
   <div class="exam">
     <aside class="panel">
-      <div class="panel-h">▦ Navigasi Soal - ${esc(S.label)}</div>
+      <div class="panel-h">${ic("grid")} Navigasi soal · ${esc(S.label)}</div>
       <div class="nav">${list.map((x, i) => `<button data-n="${i}" class="b-${x.bagian} ${S.answers[x.id] ? "done" : ""} ${S.doubt[x.id] ? "ragu" : ""} ${i === S.idx ? "cur" : ""}">${i + 1}</button>`).join("")}</div>
       <div class="legend"><span><i class="d b-TWK"></i>TWK</span><span><i class="d b-TIU"></i>TIU</span><span><i class="d b-TKP"></i>TKP</span><span><i class="d dr"></i>Ragu</span><span><i class="d db"></i>Belum</span></div>
       <div class="legend muted"><span><b>${terjawab}</b> dijawab</span><span><b>${ragu}</b> ragu</span><span><b>${list.length - terjawab}</b> belum</span></div>
     </aside>
     <section class="panel">
-      <div class="panel-h between"><span><span class="tagw">Soal #${S.idx + 1}</span> <span class="tagb b-${nama}">${nama}</span></span>
+      <div class="panel-h between"><span><span class="tagw">Soal ${S.idx + 1}</span> <span class="tagb b-${nama}">${nama}</span></span>
         ${sim ? (S.akhir ? `<span id="timer" class="timer">--:--</span>` : `<span class="muted-w">Tanpa batas waktu</span>`) : `<span class="muted-w">${esc(q.id)}</span>`}</div>
       <div class="body">
         <p class="soal">${esc(q.soal)}</p>
@@ -264,10 +276,10 @@ function viewQuiz() {
       </div>
       <div class="foot">
         <div class="row">${sim ? `<button class="ragu-btn ${S.doubt[q.id] ? "on" : ""}" id="ragu">Ragu</button>` : ""}
-          <button id="prev" ${S.idx === 0 ? "disabled" : ""}>‹ Prev</button>
-          <button id="next" ${S.idx === list.length - 1 ? "disabled" : ""}>Next ›</button>
-          <button id="lap" title="Laporkan salah ketik">⚑</button></div>
-        <div class="row"><button class="danger" id="fin">■ Selesai</button>${sim ? "" : `<button data-go="home">Keluar</button>`}</div>
+          <button id="prev" ${S.idx === 0 ? "disabled" : ""}>${ic("left")} Prev</button>
+          <button id="next" ${S.idx === list.length - 1 ? "disabled" : ""}>Next ${ic("right")}</button>
+          <button id="lap" title="Laporkan salah ketik" aria-label="Laporkan salah ketik">${ic("flag")}</button></div>
+        <div class="row"><button class="danger" id="fin">Selesai</button>${sim ? "" : `<button data-go="home">Keluar</button>`}</div>
       </div>
     </section>
   </div>`;
@@ -286,7 +298,7 @@ function viewQuiz() {
 function feedback(q, pilih) {
   const info = q.bagian === "TKP"
     ? `<b>Poin Anda: ${q.poin[pilih]}/5</b> (poin terbaik: ${HURUF.find((h) => q.poin[h] === 5)})`
-    : pilih === q.kunci ? `<b class="pass">Benar!</b>` : `<b class="fail">Salah.</b> Kunci: ${q.kunci}`;
+    : pilih === q.kunci ? `<b class="pass">Benar</b>` : `<b class="fail">Salah</b> · kunci: ${q.kunci}`;
   return `<div class="pembahasan">${info}<br>${esc(q.pembahasan)}</div>`;
 }
 function answer(q, h) {
@@ -330,23 +342,23 @@ function viewResult() {
     return q.bagian === "TKP" ? scoreAnswer(q, p) < 5 : p !== q.kunci; // salah/kosong; TKP: belum optimal
   });
   $app.innerHTML = `
-  <div class="card"><h2>Hasil ${esc(S.label)}</h2>
-    ${S.otomatis ? `<p class="fail">Waktu habis — tes diselesaikan otomatis.</p>` : ""}
+  <div class="card"><h2>Hasil · ${esc(S.label)}</h2>
+    ${S.otomatis ? `<p class="fail">Waktu habis, tes diselesaikan otomatis</p>` : ""}
     <table><tr><th>Bagian</th><th>Skor</th>${sim ? "<th>Batas</th><th>Status</th>" : ""}<th>Rincian</th></tr>
     ${BAGIAN.filter((b) => skor[b].jumlah).map((b) => { const h = skor[b]; return `<tr><td>${b}</td><td><b>${h.skor}</b> / ${sim && penuh ? CONFIG.skd.skorMaks[b] : h.maks}</td>
       ${sim ? `<td>${penuh ? CONFIG.skd.passingGrade[b] : Math.ceil(CONFIG.skd.passingGrade[b] * (S.skala ?? 1))}</td><td class="${(penuh ? ev.detail[b].lulus : h.skor >= CONFIG.skd.passingGrade[b] * (S.skala ?? 1)) ? "pass" : "fail"}">${(penuh ? ev.detail[b].lulus : h.skor >= CONFIG.skd.passingGrade[b] * (S.skala ?? 1)) ? "Lulus" : "Belum"}</td>` : ""}
       <td class="muted">${b === "TKP" ? `${h.jumlah - h.kosong} terjawab` : `${h.benar} benar · ${h.salah} salah`} · ${h.kosong} kosong</td></tr>`; }).join("")}
     <tr><td><b>Total</b></td><td><b>${skor.total}</b> / ${penuh ? 550 : skor.maks}</td>${sim ? "<td></td><td></td>" : ""}<td></td></tr></table>
-    ${penuh ? `<h3 class="${ev.lulus ? "pass" : "fail"}">${ev.lulus ? "LULUS passing grade SKD" : "BELUM LULUS — semua komponen harus mencapai batas"}</h3>` : ""}
+    ${penuh ? `<h3 class="${ev.lulus ? "pass" : "fail"}">${ev.lulus ? "Lulus passing grade SKD" : "Belum lulus: semua komponen harus mencapai batas"}</h3>` : ""}
   </div>
   <div class="card"><div class="row between"><h3>Review soal</h3>
     <label>Tampilkan <select id="flt"><option value="salah" ${filter === "salah" ? "selected" : ""}>Salah / belum optimal</option><option value="semua" ${filter === "semua" ? "selected" : ""}>Semua</option></select></label></div>
     ${tampil.length ? tampil.map((q) => { const p = S.answers[q.id]; return `<hr><div class="row between"><span class="tag">${q.bagian}</span><span class="muted">${esc(q.id)}</span></div>
       <p class="soal">${esc(q.soal)}</p>
-      ${HURUF.map((h) => `<div class="opsi ${q.bagian !== "TKP" && h === q.kunci ? "ok" : h === p ? (q.bagian === "TKP" ? "sel" : "bad") : ""}"><b>${h}.</b><span>${esc(q.opsi[h])}${q.bagian === "TKP" ? ` <span class="muted">(poin ${q.poin[h]})</span>` : ""}${h === p ? " ← jawaban Anda" : ""}</span></div>`).join("")}
+      ${HURUF.map((h) => `<div class="opsi ${q.bagian !== "TKP" && h === q.kunci ? "ok" : h === p ? (q.bagian === "TKP" ? "sel" : "bad") : ""}"><b>${h}.</b><span>${esc(q.opsi[h])}${q.bagian === "TKP" ? ` <span class="muted">(poin ${q.poin[h]})</span>` : ""}${h === p ? " (jawaban Anda)" : ""}</span></div>`).join("")}
       ${p ? "" : `<p class="fail">Tidak dijawab</p>`}
       <div class="pembahasan">${esc(q.pembahasan)}</div>
-      <button data-lap="${esc(q.id)}">⚑ Laporkan</button>`; }).join("") : `<p class="pass">Tidak ada soal untuk ditampilkan 🎉</p>`}
+      <button data-lap="${esc(q.id)}">${ic("flag")} Laporkan</button>`; }).join("") : `<p class="pass">Tidak ada soal untuk ditampilkan</p>`}
   </div>
   <button class="pri" data-go="home">Kembali ke beranda</button>`;
   $app.querySelector("#flt").onchange = (e) => { S.filter = e.target.value; render(); };
@@ -371,13 +383,13 @@ function viewProgress() {
     const maks = CONFIG.skd.skorMaks[b], batas = CONFIG.skd.passingGrade[b];
     const avg = rows.length ? Math.round(rows.reduce((s, r) => s + r.v, 0) / rows.length) : null;
     return `<div class="card"><div class="row between"><h3><span class="tagb b-${b}">${b}</span> ${NAMA_BAGIAN[b]}</h3>
-      <span class="muted">${rows.length ? `rata-rata <b>${avg}</b> · terbaik <b>${Math.max(...rows.map((r) => r.v))}</b> · batas ${batas}` : "belum ada data"}</span></div>
+      <span class="muted num">${rows.length ? `rata-rata <b>${avg}</b> · terbaik <b>${Math.max(...rows.map((r) => r.v))}</b> · batas ${batas}` : "belum ada data"}</span></div>
       ${rows.length ? `<div class="chart b-${b}"><i class="limit" style="bottom:${(batas / maks) * 100}%"><em>batas ${batas}</em></i>${rows.map((r) => `<div class="col" title="${esc(r.e.label)} · ${r.v}/${maks}"><b>${r.v}</b><span class="${r.v >= batas ? "ok" : ""}" style="height:${(r.v / maks) * 100}%"></span></div>`).join("")}</div>` : ""}</div>`;
   }).join("");
   const lemah = store.get("weak", []).filter((id) => bankById.has(id));
   const per = Object.fromEntries(BAGIAN.map((b) => [b, lemah.filter((id) => bankById.get(id).bagian === b).length]));
-  $app.innerHTML = `<h2>Progres</h2><p class="muted">Dari simulasi penuh dan per sub tes (12 terakhir). Batang hijau = di atas batas lulus.</p>${h.length ? blok : `<div class="card muted">Belum ada simulasi yang selesai. Kerjakan satu paket atau satu sub tes dulu.</div>`}
-    <div class="card"><h3>Soal yang perlu diulang</h3><p>${lemah.length ? BAGIAN.map((b) => `${b}: <b>${per[b]}</b>`).join(" · ") : "Belum ada."}</p><p class="muted">Pakai tombol "Ulangi soal yang salah" di beranda.</p></div>
+  $app.innerHTML = `<h2>Progres</h2><p class="muted">Dari simulasi penuh dan per sub tes (12 terakhir). Batang biru tua = di atas batas lulus.</p>${h.length ? blok : `<div class="card muted">Belum ada simulasi yang selesai. Kerjakan satu paket atau satu sub tes dulu.</div>`}
+    <div class="card"><h3>Soal yang perlu diulang</h3><p>${lemah.length ? BAGIAN.map((b) => `${b}: <b>${per[b]}</b>`).join(" · ") : "Belum ada."}</p><p class="muted">Pakai tombol “Ulangi soal yang salah” di menu Latihan.</p></div>
     <button class="pri" data-go="home">Kembali</button>`;
 }
 
