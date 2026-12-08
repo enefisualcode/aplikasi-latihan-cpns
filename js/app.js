@@ -1,5 +1,5 @@
 import { CONFIG, BAGIAN, NAMA_BAGIAN } from "../config.js";
-import { loadBank, getQuestions, shuffle, getSimulation, summarize, countUnique } from "./questions.js";
+import { loadBank, getQuestions, shuffle, getSimulation, summarize } from "./questions.js";
 import { scoreAnswer, scoreSession, evaluatePassing, xpFor } from "./scoring.js";
 import { store, addHistory, addReport, addXp } from "./storage.js";
 
@@ -18,15 +18,28 @@ const qs = () => S.ids.map((id) => bankById.get(id));
 
 function header() {
   const p = store.get("profile", { xp: 0, streak: 0 });
-  $top.innerHTML = `<a href="#" data-go="home">Latihan CPNS</a>
-    <div class="stats"><span title="Streak harian">🔥 ${p.streak}</span><span title="XP">⭐ ${p.xp}</span></div>`;
+  const act = view === "quiz" ? "" : view;
+  const link = (v, t) => `<a href="#" data-go="${v}" class="${act === v ? "on" : ""}">${t}</a>`;
+  $top.innerHTML = `<a href="#" data-go="home" class="brand"><span class="logo">C</span>LATIHAN CPNS</a>
+    <nav>${link("home", "Home")}${link("tryout", "Try Out")}${link("dashboard", "Latihan")}${link("progress", "Progres")}${link("history", "Riwayat")}</nav>
+    <div class="stats"><span title="Streak harian">🔥 ${p.streak}</span><span title="XP">⭐ ${p.xp}</span></div>
+    <button class="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu-nav"><i></i><i></i><i></i></button>`;
+  $top.querySelector("nav").id = "menu-nav";
 }
+document.addEventListener("click", (e) => { // menu hamburger (tampilan HP)
+  const b = e.target.closest(".burger");
+  if (b) { const buka = $top.classList.toggle("open"); b.setAttribute("aria-expanded", buka); return; }
+  if (!e.target.closest("#top")) $top.classList.remove("open");
+});
 document.addEventListener("click", (e) => {
   const el = e.target.closest("[data-go]");
   if (!el) return;
   e.preventDefault();
-  if (S && !S.selesai && isSim() && el.dataset.go === "home") return render(); // jangan keluar tak sengaja
-  go(el.dataset.go);
+  const tujuan = el.dataset.go;
+  if (S && !S.selesai && isSim() && view === "quiz") { // jangan keluar ujian tak sengaja
+    return confirmBox("Keluar dari ujian? Jawaban tersimpan, sesi bisa dilanjutkan lewat tombol “Lanjutkan”.", "Keluar", () => { save(); stopTimer(); S = null; go(tujuan); });
+  }
+  go(tujuan);
 });
 function go(v) { if (v === "home") { stopTimer(); if (S?.selesai) S = null; } view = v; render(); }
 let view = "home";
@@ -67,20 +80,17 @@ function viewLanding() {
   $app.className = "full";
   $app.innerHTML = `${resumeBanner()}
   <section class="land">
-    <div class="land-cards" aria-hidden="true">
-      <div class="mini"><span class="chip c1">DERET ANGKA TABEL</span><div class="mini-row"><table><tr><th>X</th><th>Y</th></tr><tr><td>2</td><td>4</td></tr><tr><td>3</td><td>21</td></tr><tr><td>4</td><td>56</td></tr><tr><td>5</td><td class="q">?</td></tr></table><div>Cari pola<br>per baris<b>Y = X³ − 2X</b></div></div></div>
-      <div class="mini"><span class="chip c2">KECUKUPAN DATA</span><p><b>Laba 50 unit teh?</b></p><small>(1) Jual teh 25% di atas harga beli<br>(2) Jual teh Rp8.000 di bawah kopi</small><div class="pills"><i>(1) saja</i><i>(2) saja</i><i class="on">Bersama</i></div></div>
-      <div class="mini"><span class="chip c3">BERHITUNG CEPAT</span><p class="calc">12 × 35 × 15<br>=<br>14 × 30 × 15</p></div>
-    </div>
     <div class="land-copy">
       <span class="badge">🔥 CPNS 2026 telah resmi dibuka</span>
       <h1>Siap SKD? Jangan tunggu "nanti aja".</h1>
+      <p class="tagline">Platform latihan tes CPNS gratis full fitur</p>
       <p>Pendaftaran CPNS sudah di depan mata. Latih TWK, TIU, dan TKP dengan soal berwaktu ala CAT, lengkap dengan pembahasan.</p>
-      <button class="cta" id="cta">Coba try out gratis sekarang</button>
-      <button class="link" data-go="dashboard">Mode latihan, progres &amp; riwayat →</button>
+      <button class="cta cta-desk">Coba try out gratis sekarang</button>
     </div>
+    <div class="land-fig"><img class="land-photo" src="img/hero-orang.webp" alt="Peserta berbatik KORPRI" width="604" height="1075" fetchpriority="high">
+      <button class="cta cta-mob">Coba try out gratis sekarang</button></div>
   </section>`;
-  $app.querySelector("#cta").onclick = () => go("tryout");
+  $app.querySelectorAll(".cta").forEach((b) => b.onclick = () => go("tryout"));
   bindResume();
 }
 
@@ -89,6 +99,7 @@ function viewTryout() {
   const sum = summarize();
   const pakets = CONFIG.paketSkd.filter((p) => sum[p]);
   const total = CONFIG.skd.jumlah.TWK + CONFIG.skd.jumlah.TIU + CONFIG.skd.jumlah.TKP;
+  $app.className = "wide";
   $app.innerHTML = `${resumeBanner()}
   <button class="link back" data-go="home">← Kembali</button>
   <h2>Pilih Try Out SKD</h2>
@@ -114,14 +125,15 @@ function viewHome() {
   $app.innerHTML = `
   ${saved && !saved.selesai ? `<div class="card"><b>Sesi ${esc(saved.label)} belum selesai</b> <span class="muted">(${Object.keys(saved.answers).length}/${saved.ids.length} terjawab)</span>
     <div class="row" style="margin-top:.5rem"><button class="pri" id="resume">Lanjutkan</button><button id="drop">Hapus sesi</button></div></div>` : ""}
-  <div class="hero"><div><h2>Latihan SKD CPNS</h2><p>${countUnique()} soal · ${CONFIG.skd.jumlah.TWK + CONFIG.skd.jumlah.TIU + CONFIG.skd.jumlah.TKP} soal & ${CONFIG.skd.waktuMenit} menit per paket</p></div>
+  <div class="hero"><div><h2>Latihan SKD CPNS</h2></div>
     <div class="row"><div class="stat"><b>${nSim}</b><span>tes dikerjakan</span></div><button data-go="progress">📈 Progres</button><button data-go="history">Riwayat</button></div></div>
   <h3>Paket Tryout SKD</h3>
   <div class="cards">${CONFIG.paketSkd.filter((p) => sum[p]).map((p) => `<div class="pkg">
+    <div class="cover"><span class="yr">2026</span><strong>SELEKSI KOMPETENSI DASAR</strong><em>SKD CPNS</em><small>TWK · TIU · TKP</small></div>
     <h4>Paket ${p}</h4><p class="muted">${CONFIG.skd.jumlah.TWK + CONFIG.skd.jumlah.TIU + CONFIG.skd.jumlah.TKP} soal · ${CONFIG.skd.waktuMenit} menit</p>
     <button class="pri" data-sim="${p}">Mulai simulasi penuh</button>
     <p class="muted" style="margin:.6rem 0 .3rem">Atau per sub tes saja:</p>
-    <div class="row">${BAGIAN.map((bg) => `<button class="sub b-${bg}" data-sub="${bg}" data-p="${p}" title="${NAMA_BAGIAN[bg]}">${bg}<small>${CONFIG.skd.jumlah[bg]} soal · ${waktuSubtes(bg)}m</small></button>`).join("")}</div></div>`).join("")}</div>
+    <div class="row">${BAGIAN.map((bg) => `<button class="sub b-${bg}" data-sub="${bg}" data-p="${p}" title="${NAMA_BAGIAN[bg]}">${bg}</button>`).join("")}</div></div>`).join("")}</div>
   <div class="card"><h2>Mode Latihan</h2>
     <p class="muted">Tanpa timer, pembahasan langsung muncul setelah menjawab.</p>
     <div class="row">
@@ -138,7 +150,7 @@ function viewHome() {
   const upd = () => { const n = getQuestions({ bagian: $("fb").value, paket: $("fp").value }).length; $("info").textContent = `${n} soal tersedia untuk pilihan ini.`; $("lat").disabled = n === 0; };
   $("fb").onchange = $("fp").onchange = upd; upd();
   $app.querySelectorAll("[data-sim]").forEach((b) => b.onclick = () => startSim(Number(b.dataset.sim)));
-  $app.querySelectorAll("[data-sub]").forEach((b) => b.onclick = () => startSubtes(b.dataset.sub, Number(b.dataset.p)));
+  $app.querySelectorAll("[data-sub]").forEach((b) => b.onclick = () => aturSubtes(b.dataset.sub, Number(b.dataset.p)));
   $("lat").onclick = () => startPractice({ bagian: $("fb").value, paket: $("fp").value, jumlah: Number($("fj").value) || 0, acak: $("fa").checked });
   $("lemah").onclick = () => startWeak(lemah);
   $("rep").onclick = () => {
@@ -169,11 +181,39 @@ function startSim(paket) {
   save(); view = "quiz"; render();
 }
 const waktuSubtes = (b) => Math.round((CONFIG.skd.waktuMenit * CONFIG.skd.jumlah[b]) / (CONFIG.skd.jumlah.TWK + CONFIG.skd.jumlah.TIU + CONFIG.skd.jumlah.TKP));
-function startSubtes(bagian, paket) {
-  const list = getQuestions({ bagian, paket });
-  if (!list.length) return;
-  S = { mode: "subtes", bagian, label: `${bagian} · Paket ${paket}`, ids: list.map((q) => q.id), answers: {}, doubt: {}, idx: 0, mulai: Date.now(), akhir: Date.now() + waktuSubtes(bagian) * 60000, selesai: false };
+function startSubtes(bagian, paket, n, menit) {
+  const semua = getQuestions({ bagian, paket });
+  if (!semua.length) return;
+  const list = n >= semua.length ? semua : shuffle(semua).slice(0, n).sort((x, y) => x.no - y.no);
+  S = { mode: "subtes", bagian, label: `${bagian} · Paket ${paket}`, ids: list.map((q) => q.id), skala: list.length / semua.length, answers: {}, doubt: {}, idx: 0, mulai: Date.now(), akhir: Date.now() + menit * 60000, selesai: false };
   save(); view = "quiz"; render();
+}
+function aturSubtes(bagian, paket) {
+  const maks = getQuestions({ bagian, paket }).length;
+  if (!maks) return;
+  const menitDefault = (n) => Math.max(1, Math.round((waktuSubtes(bagian) * n) / maks));
+  const MAKS_MENIT = 180;
+  const close = modal(`<h3>${esc(NAMA_BAGIAN[bagian])} · Paket ${paket}</h3>
+    <p class="muted">Atur sendiri sesuai kemampuan Anda.</p>
+    <label class="atur"><span>Jumlah soal</span>
+      <div class="row"><input type="range" id="rn" min="1" max="${maks}" value="${maks}"><input type="number" id="n" min="1" max="${maks}" value="${maks}"></div>
+      <small class="muted">Minimal 1, maksimal ${maks} soal</small></label>
+    <label class="atur"><span>Lama mengerjakan (menit)</span>
+      <div class="row"><input type="range" id="rm" min="1" max="${MAKS_MENIT}" value="${menitDefault(maks)}"><input type="number" id="m" min="1" max="${MAKS_MENIT}" value="${menitDefault(maks)}"></div>
+      <small class="muted">Minimal 1, maksimal ${MAKS_MENIT} menit</small></label>
+    <div class="row" style="margin-top:1rem;justify-content:flex-end"><button id="no">Batal</button><button id="yes" class="pri">Mulai</button></div>`, (m) => {
+    const $ = (id) => m.querySelector(id);
+    const klem = (v, lo, hi) => Math.min(hi, Math.max(lo, Math.round(Number(v)) || lo));
+    let menitManual = false;
+    const setN = (v) => { const n = klem(v, 1, maks); $("#n").value = $("#rn").value = n; if (!menitManual) setM(menitDefault(n)); };
+    const setM = (v) => { $("#m").value = $("#rm").value = klem(v, 1, MAKS_MENIT); };
+    $("#rn").oninput = (e) => setN(e.target.value);
+    $("#n").onchange = (e) => setN(e.target.value);
+    $("#rm").oninput = (e) => { menitManual = true; setM(e.target.value); };
+    $("#m").onchange = (e) => { menitManual = true; setM(e.target.value); };
+    $("#no").onclick = () => close();
+    $("#yes").onclick = () => { const n = klem($("#n").value, 1, maks), mnt = klem($("#m").value, 1, MAKS_MENIT); close(); startSubtes(bagian, paket, n, mnt); };
+  });
 }
 function resume() { view = "quiz"; render(); }
 
@@ -256,8 +296,12 @@ function finish(otomatis) {
   const skor = scoreSession(list, S.answers);
   const entry = { waktu: S.berakhir, mode: S.mode, label: S.label, skor: Object.fromEntries(BAGIAN.map((b) => [b, skor[b].skor])), total: skor.total, maks: skor.maks, jumlah: list.length };
   if (S.mode === "simulasi") entry.lulus = evaluatePassing(skor).lulus;
-  if (S.mode === "subtes") entry.bagian = S.bagian;
-  if (S.mode === "subtes") entry.lulus = evaluatePassing(skor).detail[S.bagian].lulus;
+  if (S.mode === "subtes") {
+    const f = S.skala ?? 1, b = S.bagian;
+    entry.bagian = b;
+    entry.lulus = skor[b].skor >= CONFIG.skd.passingGrade[b] * f; // batas diskalakan sesuai jumlah soal
+    entry.skor[b] = Math.round(skor[b].skor / f); // disetarakan ke skala penuh agar sebanding di grafik progres
+  }
   addHistory(entry);
   const lemah = new Set(store.get("weak", [])); // soal salah/belum optimal; hilang bila kelak dijawab benar
   for (const q of list) { const p = S.answers[q.id]; if (p && scoreAnswer(q, p) === 5) lemah.delete(q.id); else lemah.add(q.id); }
@@ -281,8 +325,8 @@ function viewResult() {
   <div class="card"><h2>Hasil ${esc(S.label)}</h2>
     ${S.otomatis ? `<p class="fail">Waktu habis — tes diselesaikan otomatis.</p>` : ""}
     <table><tr><th>Bagian</th><th>Skor</th>${sim ? "<th>Batas</th><th>Status</th>" : ""}<th>Rincian</th></tr>
-    ${BAGIAN.filter((b) => skor[b].jumlah).map((b) => { const h = skor[b]; return `<tr><td>${b}</td><td><b>${h.skor}</b> / ${sim ? CONFIG.skd.skorMaks[b] : h.maks}</td>
-      ${sim ? `<td>${CONFIG.skd.passingGrade[b]}</td><td class="${ev.detail[b].lulus ? "pass" : "fail"}">${ev.detail[b].lulus ? "Lulus" : "Belum"}</td>` : ""}
+    ${BAGIAN.filter((b) => skor[b].jumlah).map((b) => { const h = skor[b]; return `<tr><td>${b}</td><td><b>${h.skor}</b> / ${sim && penuh ? CONFIG.skd.skorMaks[b] : h.maks}</td>
+      ${sim ? `<td>${penuh ? CONFIG.skd.passingGrade[b] : Math.ceil(CONFIG.skd.passingGrade[b] * (S.skala ?? 1))}</td><td class="${(penuh ? ev.detail[b].lulus : h.skor >= CONFIG.skd.passingGrade[b] * (S.skala ?? 1)) ? "pass" : "fail"}">${(penuh ? ev.detail[b].lulus : h.skor >= CONFIG.skd.passingGrade[b] * (S.skala ?? 1)) ? "Lulus" : "Belum"}</td>` : ""}
       <td class="muted">${b === "TKP" ? `${h.jumlah - h.kosong} terjawab` : `${h.benar} benar · ${h.salah} salah`} · ${h.kosong} kosong</td></tr>`; }).join("")}
     <tr><td><b>Total</b></td><td><b>${skor.total}</b> / ${penuh ? 550 : skor.maks}</td>${sim ? "<td></td><td></td>" : ""}<td></td></tr></table>
     ${penuh ? `<h3 class="${ev.lulus ? "pass" : "fail"}">${ev.lulus ? "LULUS passing grade SKD" : "BELUM LULUS — semua komponen harus mencapai batas"}</h3>` : ""}
@@ -335,6 +379,8 @@ function render() {
   if (view === "history") viewHistory();
   else if (view === "progress") viewProgress();
   else if (view === "quiz") viewQuiz();
+  else if (view === "tryout") viewTryout();
+  else if (view === "dashboard") viewHome();
   else viewLanding();
   if (S && !S.selesai && isSim() && view === "quiz") { tick(); timerId = setInterval(tick, 500); }
   window.scrollTo(0, 0);
