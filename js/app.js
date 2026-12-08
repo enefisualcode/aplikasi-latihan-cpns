@@ -333,6 +333,7 @@ function finish(otomatis) {
 
 // ---------- RESULT ----------
 function viewResult() {
+  $app.className = "wide";
   const list = qs(), skor = scoreSession(list, S.answers), sim = isSim(), penuh = S.mode === "simulasi";
   const ev = sim ? evaluatePassing(skor) : null;
   const filter = S.filter || "salah";
