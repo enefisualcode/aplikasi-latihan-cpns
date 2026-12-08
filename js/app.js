@@ -185,7 +185,7 @@ function startSubtes(bagian, paket, n, menit) {
   const semua = getQuestions({ bagian, paket });
   if (!semua.length) return;
   const list = n >= semua.length ? semua : shuffle(semua).slice(0, n).sort((x, y) => x.no - y.no);
-  S = { mode: "subtes", bagian, label: `${bagian} · Paket ${paket}`, ids: list.map((q) => q.id), skala: list.length / semua.length, answers: {}, doubt: {}, idx: 0, mulai: Date.now(), akhir: Date.now() + menit * 60000, selesai: false };
+  S = { mode: "subtes", bagian, label: `${bagian} · Paket ${paket}`, ids: list.map((q) => q.id), skala: list.length / semua.length, answers: {}, doubt: {}, idx: 0, mulai: Date.now(), akhir: menit ? Date.now() + menit * 60000 : null, selesai: false };
   save(); view = "quiz"; render();
 }
 function aturSubtes(bagian, paket) {
@@ -198,7 +198,7 @@ function aturSubtes(bagian, paket) {
     <label class="atur"><span>Jumlah soal</span>
       <div class="row"><input type="range" id="rn" min="1" max="${maks}" value="${maks}"><input type="number" id="n" min="1" max="${maks}" value="${maks}"></div>
       <small class="muted">Minimal 1, maksimal ${maks} soal</small></label>
-    <label class="atur"><span>Lama mengerjakan (menit)</span>
+    <label class="atur"><span>Lama mengerjakan (menit) <button type="button" id="nt" class="sub-toggle" aria-pressed="false">Tanpa waktu</button></span>
       <div class="row"><input type="range" id="rm" min="1" max="${MAKS_MENIT}" value="${menitDefault(maks)}"><input type="number" id="m" min="1" max="${MAKS_MENIT}" value="${menitDefault(maks)}"></div>
       <small class="muted">Minimal 1, maksimal ${MAKS_MENIT} menit</small></label>
     <div class="row" style="margin-top:1rem;justify-content:flex-end"><button id="no">Batal</button><button id="yes" class="pri">Mulai</button></div>`, (m) => {
@@ -211,14 +211,22 @@ function aturSubtes(bagian, paket) {
     $("#n").onchange = (e) => setN(e.target.value);
     $("#rm").oninput = (e) => { menitManual = true; setM(e.target.value); };
     $("#m").onchange = (e) => { menitManual = true; setM(e.target.value); };
+    let tanpaWaktu = false;
+    $("#nt").onclick = () => {
+      tanpaWaktu = !tanpaWaktu;
+      $("#nt").setAttribute("aria-pressed", tanpaWaktu);
+      $("#nt").classList.toggle("on", tanpaWaktu);
+      for (const id of ["#rm", "#m"]) $(id).disabled = tanpaWaktu;
+    };
     $("#no").onclick = () => close();
-    $("#yes").onclick = () => { const n = klem($("#n").value, 1, maks), mnt = klem($("#m").value, 1, MAKS_MENIT); close(); startSubtes(bagian, paket, n, mnt); };
+    $("#yes").onclick = () => { const n = klem($("#n").value, 1, maks), mnt = tanpaWaktu ? null : klem($("#m").value, 1, MAKS_MENIT); close(); startSubtes(bagian, paket, n, mnt); };
   });
 }
 function resume() { view = "quiz"; render(); }
 
 // ---------- QUIZ ----------
 function tick() {
+  if (!S.akhir) return;
   const sisa = S.akhir - Date.now();
   const el = document.getElementById("timer");
   if (el) { el.textContent = mmss(sisa); el.classList.toggle("low", sisa < 5 * 60000); }
@@ -243,7 +251,7 @@ function viewQuiz() {
     </aside>
     <section class="panel">
       <div class="panel-h between"><span><span class="tagw">Soal #${S.idx + 1}</span> <span class="tagb b-${nama}">${nama}</span></span>
-        ${sim ? `<span id="timer" class="timer">--:--</span>` : `<span class="muted-w">${esc(q.id)}</span>`}</div>
+        ${sim ? (S.akhir ? `<span id="timer" class="timer">--:--</span>` : `<span class="muted-w">Tanpa batas waktu</span>`) : `<span class="muted-w">${esc(q.id)}</span>`}</div>
       <div class="body">
         <p class="soal">${esc(q.soal)}</p>
         ${HURUF.map((h) => {

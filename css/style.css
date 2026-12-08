@@ -141,3 +141,7 @@ header.open .burger i:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
 }
 
 .land .tagline{font-size:1.15rem;font-weight:700;opacity:1;margin:0 0 .5rem;color:#ffd84a}
+
+.sub-toggle{font-size:.8rem;font-weight:500;padding:.2rem .7rem;border-radius:99px}
+.sub-toggle.on{background:var(--pri);border-color:var(--pri);color:#fff}
+.atur input:disabled{opacity:.4}
