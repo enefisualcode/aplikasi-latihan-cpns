@@ -1,4 +1,4 @@
-import { motion } from "motion/react";
+import { MotionConfig, motion } from "motion/react";
 import { useApp } from "../lib/context.js";
 import Icon from "../components/Icon.jsx";
 import { CONFIG } from "../../config.js";
@@ -44,12 +44,14 @@ export default function Landing() {
         <motion.div className="land-fig" initial={{ opacity: 0, y: 40 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, delay: 0.25, ease }}>
           <div className="hero-card">
             <img src="/img/hero-orang.webp" alt="Peserta berbatik KORPRI" width="604" height="1075" fetchPriority="high" />
+            <MotionConfig reducedMotion="never">
             {CHIPS.map(([k, ic, warna, t, d], i) => (
-              <motion.div key={k} className={`chip ${k}`} animate={{ y: [0, -6, 0] }} transition={{ repeat: Infinity, duration: 4 + i * 0.6, ease: "easeInOut", delay: i * 0.4 }}>
+              <motion.div key={k} className={`chip ${k}`} animate={{ y: [0, -7, 0, 5, 0], x: [0, 4, 0, -4, 0] }} transition={{ repeat: Infinity, duration: 6 + i * 0.8, ease: "easeInOut", delay: i * 0.5 }}>
                 <span className="ci" style={{ background: warna }}><Icon n={ic} size={20} /></span>
                 <div><b>{t}</b><span>{d}</span></div>
               </motion.div>
             ))}
+            </MotionConfig>
           </div>
           <div className="mapel">
             {[["TWK", "Wawasan Kebangsaan"], ["TIU", "Intelegensia Umum"], ["TKP", "Karakteristik Pribadi"]].map(([k, n]) => <div key={k}><b>{k}</b><span>{n}</span></div>)}
