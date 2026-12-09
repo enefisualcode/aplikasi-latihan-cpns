@@ -1,5 +1,6 @@
 import { Fragment } from "react";
 import Teks from "./Teks.jsx";
+import { rapikan } from "../lib/helpers.js";
 // Gambar pada soal: di bawah teks soal, di dalam opsi, atau di bawah pembahasan.
 export function GambarSoal({ list, alt = "Gambar soal" }) {
   if (!list?.length) return null;
@@ -28,11 +29,11 @@ export function SoalTeks({ q, rm }) {
     }
   }
   if (tempat.length !== imgs.length || !imgs.length) {
-    return (<><p className="soal"><Teks rumus={rm}>{q.soal}</Teks></p><GambarSoal list={imgs} /></>);
+    return (<><p className="soal"><Teks rumus={rm}>{rapikan(q.soal)}</Teks></p><GambarSoal list={imgs} /></>);
   }
   return paras.map((p, i) => (
     <Fragment key={i}>
-      <p className="soal soal-p"><Teks rumus={rm}>{p}</Teks></p>
+      <p className="soal soal-p"><Teks rumus={rm}>{rapikan(p)}</Teks></p>
       {tempat.map((t, k) => (t === i ? <GambarSoal key={k} list={[imgs[k]]} /> : null))}
     </Fragment>
   ));

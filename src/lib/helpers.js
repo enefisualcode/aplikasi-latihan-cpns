@@ -50,3 +50,32 @@ export { xpFor, addXp, store };
 // Pembahasan panjang dipecah jadi paragraf: tiap "Opsi X ..." dan kesimpulan mulai baris baru.
 export const paragraf = (t = "") =>
   t.replace(/([.!?]) (Opsi [A-E]\b|Dengan demikian|Jadi,)/g, "$1\n\n$2").replace(/\n(Jawaban:)/g, "\n\n$1");
+
+// Teks panjang dipecah jadi paragraf pendek (batas kalimat) supaya enak dibaca di layar kecil.
+const SINGKATAN = /(?:^|\s)(?:No|Nomor|Dr|Drs|Prof|Ir|H|Hj|St|Jl|Tn|Ny|dll|dsb|dst|dkk|mis|yg|dg|sbb|Rp|s\.d|a\.n|u\.p)\.$|(?:^|\s)[A-Z]\.$/;
+const PANJANG_BARIS = 170, TARGET = 120;
+export function rapikan(teks = "") {
+  const maths = [];
+  const aman = teks.replace(/\$[^$]+\$/g, (m) => `\u0001${maths.push(m) - 1}\u0001`);
+  const hasil = aman.split("\n").map((baris) => {
+    if (baris.length <= PANJANG_BARIS) return baris;
+    const bagian = baris.split(/(?<=[.!?…]["”)]?) +(?=[A-Z“"(\u0001])/);
+    const kal = [];
+    for (const b of bagian) {
+      if (kal.length && SINGKATAN.test(kal[kal.length - 1])) kal[kal.length - 1] += " " + b;
+      else kal.push(b);
+    }
+    const potong = [];
+    let cur = "";
+    kal.forEach((k, i) => {
+      const terakhir = i === kal.length - 1;
+      // kalimat tanya/penutup di akhir soal dibuat paragraf sendiri
+      if (terakhir && cur && /(\?|\.{3,}|…)$/.test(k.trim())) { potong.push(cur); cur = k; return; }
+      cur = cur ? cur + " " + k : k;
+      if (cur.length >= TARGET && !terakhir) { potong.push(cur); cur = ""; }
+    });
+    if (cur) potong.length && cur.length < 50 ? (potong[potong.length - 1] += " " + cur) : potong.push(cur);
+    return potong.join("\n\n");
+  }).join("\n");
+  return hasil.replace(/\u0001(\d+)\u0001/g, (_, i) => maths[i]);
+}

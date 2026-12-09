@@ -289,7 +289,7 @@ header .bell .dot{position:absolute;top:9px;right:10px;width:8px;height:8px;bord
 .gambar-opsi{max-width:100%;max-height:150px;background:#fff;border-radius:8px;padding:4px}
 
 /* rumus (KaTeX) */
-.rumus .katex,.rumus-blok .katex{font-size:1em;font-weight:400}
+.rumus .katex,.rumus-blok .katex{font-size:.95em;font-weight:400}
 .rumus-blok{display:block;margin:5px 0;overflow-x:auto}
 .rumus-blok .katex-display{margin:0;text-align:left}
 .rumus-muat{opacity:.6}
@@ -297,3 +297,9 @@ header .bell .dot{position:absolute;top:9px;right:10px;width:8px;height:8px;bord
 .qcard .soal-p{margin:13px 0}
 .soal-p+.gambar-soal,.gambar-soal+.soal-p{margin-top:0}
 .gambar-soal img{padding:4px;border-radius:10px}
+
+/* ukuran teks soal, pilihan jawaban, pembahasan dan kunci */
+.soal{font-size:15px;line-height:1.7}
+.opsi{font-size:14px;line-height:1.55}
+.pembahasan{font-size:14px;line-height:1.7}
+.gambar-opsi{max-height:130px}
