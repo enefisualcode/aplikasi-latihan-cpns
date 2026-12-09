@@ -31,7 +31,7 @@ test("lulus hanya jika semua komponen mencapai batas", () => {
 });
 test("xp", () => { assert.equal(xpFor(twk, "B"), 10); assert.equal(xpFor(twk, "A"), 0); assert.equal(xpFor(tkp, "E"), 10); });
 
-const muat = () => setBank(["bank_skd_5paket", "bank_sisa_latihan"].flatMap((f) => JSON.parse(readFileSync(new URL(`../data/${f}.json`, import.meta.url), "utf8"))));
+const muat = () => setBank(["bank_skd_5paket", "bank_sisa_latihan", "bank_paket6"].flatMap((f) => JSON.parse(readFileSync(new URL(`../data/${f}.json`, import.meta.url), "utf8"))));
 
 test("simulasi = satu paket utuh 110 soal, urutan TWK->TIU->TKP, nomor 1-110", () => {
   muat();
@@ -47,21 +47,21 @@ test("simulasi = satu paket utuh 110 soal, urutan TWK->TIU->TKP, nomor 1-110", (
 test("simulasi menolak paket 0 (latihan tambahan) dan paket tak dikenal", () => {
   muat();
   assert.throws(() => getSimulation(0));
-  assert.throws(() => getSimulation(6));
+  assert.throws(() => getSimulation(7));
 });
 test("getQuestions: paket 0 valid (tanpa TIU), filter bagian, jumlah, acak", () => {
   muat();
   assert.equal(getQuestions({ paket: 0 }).length, 263);
   assert.equal(getQuestions({ paket: 0, bagian: "TIU" }).length, 0);
   assert.equal(getQuestions({ bagian: "TWK", paket: 0 }).length, 128);
-  assert.equal(getQuestions({}).length, 813);
+  assert.equal(getQuestions({}).length, 923);
   assert.equal(getQuestions({ bagian: "TWK", jumlah: 5, acak: true }).length, 5);
 });
 test("statistik: 9 soal pakai ulang tidak dihitung dua kali", () => {
   muat();
-  assert.equal(countUnique(), 804);
+  assert.equal(countUnique(), 914);
   const s = summarize();
-  assert.deepEqual(Object.keys(s).sort(), ["0", "1", "2", "3", "4", "5"]);
+  assert.deepEqual(Object.keys(s).sort(), ["0", "1", "2", "3", "4", "5", "6"]);
   assert.deepEqual(s[1], { TWK: 30, TIU: 35, TKP: 45 });
 });
 test("skor maksimum tiap paket simulasi = 550", () => {

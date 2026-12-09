@@ -1,3 +1,4 @@
+import { GambarSoal, GambarOpsi } from "../components/Gambar.jsx";
 import { useState } from "react";
 import { motion } from "motion/react";
 import { CONFIG, BAGIAN } from "../../config.js";
@@ -61,13 +62,14 @@ function ResultIsi() {
               <hr />
               <div className="row between"><span className="tag">{q.bagian}</span><span className="muted">{q.id}</span></div>
               <p className="soal">{q.soal}</p>
+              <GambarSoal list={q.gambar} />
               {HURUF.map((h) => (
                 <div key={h} className={`opsi ${q.bagian !== "TKP" && h === q.kunci ? "ok" : h === p ? (q.bagian === "TKP" ? "sel" : "bad") : ""}`}>
-                  <b>{h}.</b><span>{q.opsi[h]}{q.bagian === "TKP" && <span className="muted"> (poin {q.poin[h]})</span>}{h === p && " (jawaban Anda)"}</span>
+                  <b>{h}.</b><span>{q.gambar_opsi?.[h] ? <GambarOpsi src={q.gambar_opsi[h]} huruf={h} /> : q.opsi[h]}{q.bagian === "TKP" && <span className="muted"> (poin {q.poin[h]})</span>}{h === p && " (jawaban Anda)"}</span>
                 </div>
               ))}
               {!p && <p className="fail">Tidak dijawab</p>}
-              <div className="pembahasan">{q.pembahasan}</div>
+              <div className="pembahasan">{q.pembahasan}<GambarSoal list={q.gambar_pembahasan} alt="Gambar pembahasan" /></div>
               <button onClick={() => report(q.id)}><Icon n="flag" /> Laporkan</button>
             </motion.div>
           );

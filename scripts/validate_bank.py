@@ -6,12 +6,12 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 DATA = Path(__file__).resolve().parent.parent / "data"
-DEFAULT = [DATA / "bank_skd_5paket.json", DATA / "bank_sisa_latihan.json"]
+DEFAULT = [DATA / "bank_skd_5paket.json", DATA / "bank_sisa_latihan.json", DATA / "bank_paket6.json"]
 HURUF = ["A", "B", "C", "D", "E"]
 BAGIAN = ["TWK", "TIU", "TKP"]
 # paket 1-5: jumlah soal dan rentang nomor per bagian (SKD asli)
 SPEK = {"TWK": (30, 1, 30), "TIU": (35, 31, 65), "TKP": (45, 66, 110)}
-PAKET_SKD = range(1, 6)
+PAKET_SKD = range(1, 7)
 
 
 def cek_soal(q, err):

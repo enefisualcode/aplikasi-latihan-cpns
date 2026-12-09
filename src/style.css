@@ -280,3 +280,8 @@ header .bell .dot{position:absolute;top:9px;right:10px;width:8px;height:8px;bord
 
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 
+
+.gambar-soal{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 21px}
+.gambar-soal img{max-width:100%;max-height:380px;background:#fff;border-radius:var(--r-k);padding:6px}
+.pembahasan .gambar-soal{margin:14px 0 0}
+.gambar-opsi{max-width:100%;max-height:150px;background:#fff;border-radius:8px;padding:4px}

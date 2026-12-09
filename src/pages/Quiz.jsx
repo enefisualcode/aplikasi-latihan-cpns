@@ -1,3 +1,4 @@
+import { GambarSoal, GambarOpsi } from "../components/Gambar.jsx";
 import { useEffect, useRef, useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
 import { useApp } from "../lib/context.js";
@@ -86,9 +87,10 @@ function QuizIsi() {
         <motion.div key={S.idx} className="card qcard" custom={arah} variants={geser} initial="masuk" animate="tengah" exit="keluar">
           <div className="between row"><span className="eyebrow">Soal nomor {S.idx + 1}</span><span className={`tagb b-${q.bagian}`}>{q.bagian}</span></div>
           <p className="soal">{q.soal}</p>
+          <GambarSoal list={q.gambar} />
           {HURUF.map((h) => (
             <motion.button key={h} className={kelas(h)} variants={naik} whileTap={dikunci ? undefined : { scale: 0.98 }} disabled={dikunci} onClick={() => jawab(h)}>
-              <b>{h}</b><span>{q.opsi[h]}</span>
+              <b>{h}</b><span>{q.gambar_opsi?.[h] ? <GambarOpsi src={q.gambar_opsi[h]} huruf={h} /> : q.opsi[h]}</span>
             </motion.button>
           ))}
           <AnimatePresence initial={false}>
@@ -99,6 +101,7 @@ function QuizIsi() {
                   : pilih === q.kunci ? <b className="pass">Benar</b> : <><b className="fail">Salah</b> · kunci: {q.kunci}</>}
                 {q.bagian === "TKP" && <> (poin terbaik: {HURUF.find((h) => q.poin[h] === 5)})</>}
                 <br />{q.pembahasan}
+                <GambarSoal list={q.gambar_pembahasan} alt="Gambar pembahasan" />
               </motion.div>
             )}
           </AnimatePresence>
