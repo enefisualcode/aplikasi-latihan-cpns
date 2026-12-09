@@ -59,7 +59,7 @@ def main(src, paket, out, folder="public/soal-img"):
             for m in re.finditer(r'<b>([A-E])</b><br><img src="([^"]+)"', oi.group(1)):
                 gopsi[m.group(1)] = unduh(m.group(2), folder)
                 opsi.setdefault(m.group(1), "(lihat gambar)")
-        kunci = re.search(r"Kunci: <b>([A-E])</b>", b).group(1)
+        kunci = re.search(r"Kunci(?: jawaban)?: <b>([A-E])</b>", b).group(1)
         pem_html = re.search(r'<div class="pem">(.*?)</div>', b, re.S).group(1)
         pem = bersih(pem_html)
         sisa = b[b.find('<div class="pem">'):]

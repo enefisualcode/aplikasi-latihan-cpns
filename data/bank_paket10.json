@@ -1,0 +1,2378 @@
+[
+ {
+  "id": "S10-001",
+  "paket": 10,
+  "no": 1,
+  "bagian": "TWK",
+  "soal": "Seorang pelanggan dituduh mencuri dan rekaman wajahnya tersebar di grup warga. Pemeriksaan belum selesai, tetapi rekaman asli diperlukan petugas sebagai bukti. Tindakan yang dapat melindungi martabat pelanggan tanpa menghambat proses pemeriksaan adalah …",
+  "opsi": {
+   "A": "Menutup komentar grup sambil mempertahankan unggahan hingga pemeriksaan selesai.",
+   "B": "Membagikan rekaman dengan wajah disamarkan agar warga tetap mendapat informasi.",
+   "C": "Menghapus unggahan dari grup dan menyerahkan rekaman asli kepada petugas.",
+   "D": "Menambahkan keterangan bahwa tuduhan belum terbukti pada unggahan yang beredar.",
+   "E": "Membatasi penyebaran rekaman dan meminta warga menunggu hasil pemeriksaan."
+  },
+  "kunci": "C",
+  "pembahasan": "Sila kedua Pancasila menekankan penghormatan terhadap martabat manusia, keadilan, dan perlakuan yang beradab. Dalam kasus tersebut, pelanggan belum terbukti mencuri sehingga penyebaran rekaman wajahnya berisiko menimbulkan prasangka dan merugikan nama baiknya. Namun, rekaman tetap diperlukan sebagai bukti pemeriksaan. Oleh karena itu, tindakan yang tepat harus melindungi martabat pelanggan tanpa menghambat pemeriksaan. Opsi C paling tepat karena menghapus unggahan dapat melindungi privasi pelanggan dari penghakiman publik. Sementara itu, penyerahan rekaman asli kepada petugas memastikan bukti tetap tersedia. Tindakan ini mencerminkan keseimbangan antara perlindungan hak individu dan penegakan keadilan. Opsi A kurang tepat karena menutup komentar tidak menghilangkan unggahan yang dapat menimbulkan prasangka. Opsi B terlihat positif karena menyamarkan wajah melindungi privasi, tetapi membagikan ulang rekaman berisiko memperluas penyebaran informasi. Opsi D kurang tepat karena memberikan keterangan bahwa tuduhan belum terbukti tidak menghilangkan risiko tersebarnya identitas pelanggan. Opsi E juga positif karena membatasi penyebaran rekaman dapat mengurangi dampak negatif. Namun, tindakan tersebut belum mengatasi unggahan yang sudah beredar dalam grup.\nJawaban: C."
+ },
+ {
+  "id": "S10-002",
+  "paket": 10,
+  "no": 2,
+  "bagian": "TWK",
+  "soal": "Mayoritas warga menyetujui balai RT dijadikan ruang belajar, tetapi kelompok lansia masih menggunakan balai untuk pemeriksaan kesehatan. Sebelum keputusan disahkan, sikap ketua RT yang paling sesuai dengan sila keempat adalah…",
+  "opsi": {
+   "A": "Mengikuti suara mayoritas sambil mencarikan tempat lain bagi lansia.",
+   "B": "Meminta pengurus menentukan kegiatan yang lebih diprioritaskan.",
+   "C": "Membagi jadwal penggunaan balai untuk kedua kegiatan.",
+   "D": "Mengajak kedua kelompok membahas alternatif sebelum mengambil keputusan.",
+   "E": "Mengulang pemungutan suara setelah mendengar keberatan lansia."
+  },
+  "kunci": "D",
+  "pembahasan": "Sila keempat Pancasila menekankan musyawarah yang bijaksana, penghargaan terhadap perbedaan pendapat, dan pengambilan keputusan demi kepentingan bersama. Dalam kasus tersebut, dukungan mayoritas tidak boleh mengabaikan kebutuhan kelompok lansia yang juga menggunakan fasilitas bersama. Opsi D paling tepat karena melibatkan kedua kelompok dalam mencari solusi sebelum keputusan ditetapkan. Hal ini mencerminkan musyawarah yang mempertimbangkan kepentingan bersama, bukan sekadar suara terbanyak. Opsi A kurang tepat karena langsung mengikuti mayoritas tanpa membahas kebutuhan lansia. Opsi B kurang tepat karena menyerahkan penentuan prioritas kepada pengurus belum mencerminkan keterlibatan seluruh pihak. Opsi C terlihat adil karena mengakomodasi kedua kegiatan, tetapi pembagian jadwal belum tentu sesuai dengan kebutuhan masing-masing kelompok. Opsi E juga positif karena memberi kesempatan mempertimbangkan keberatan lansia, tetapi pemungutan suara ulang tidak menjamin tercapainya kesepakatan bersama. Dengan demikian, opsi D paling mencerminkan sila keempat karena mengutamakan musyawarah sebelum menetapkan keputusan yang menyangkut kepentingan bersama.\nJawaban: D."
+ },
+ {
+  "id": "S10-003",
+  "paket": 10,
+  "no": 3,
+  "bagian": "TWK",
+  "soal": "Saat kemarau, persediaan air bersama terbatas. Sebagian warga memiliki sumur, sedangkan lainnya kekurangan air untuk kebutuhan pokok. Penerapan prinsip keadilan sosial dalam pembagian air tersebut dilakukan dengan…",
+  "opsi": {
+   "A": "Menyesuaikan jatah berdasarkan kebutuhan dan sumber air setiap rumah.",
+   "B": "Membagi air sama rata agar setiap rumah memperoleh hak setara.",
+   "C": "Mendahulukan rumah tanpa sumur dalam antrean pembagian air.",
+   "D": "Menambah jatah air bagi rumah yang memiliki lebih banyak penghuni.",
+   "E": "Mengatur jadwal pembagian air secara bergiliran agar penyaluran berlangsung tertib."
+  },
+  "kunci": "A",
+  "pembahasan": "Sila kelima Pancasila menekankan keadilan sosial dengan memperhatikan kebutuhan dan kondisi masyarakat. Dalam kasus tersebut, persediaan air terbatas, sedangkan sumber air setiap rumah berbeda. Oleh karena itu, pembagian air harus mempertimbangkan kebutuhan dasar warga. Opsi A paling tepat karena menyesuaikan jatah dengan kebutuhan dan sumber air setiap rumah. Kebijakan ini mencerminkan keadilan proporsional agar warga yang lebih membutuhkan tetap memperoleh air yang cukup. Opsi B terlihat adil karena membagi air sama rata, tetapi mengabaikan perbedaan kondisi warga. Pembagian tersebut dapat menyebabkan warga tanpa sumur tetap kekurangan air. Opsi C positif karena mendahulukan rumah tanpa sumur, tetapi urutan antrean belum menjamin kecukupan air. Opsi D kurang tepat karena jumlah penghuni bukan satu-satunya dasar pembagian air. Opsi E juga positif karena mengatur jadwal pembagian secara bergiliran agar penyaluran berlangsung tertib. Namun, pembagian berdasarkan giliran belum tentu menjamin bahwa warga yang lebih membutuhkan memperoleh jatah air yang cukup. Dengan demikian, pembagian air perlu mengutamakan kebutuhan dasar dan ketersediaan sumber air warga. Opsi A paling mencerminkan sila kelima karena menerapkan keadilan sesuai kebutuhan dan kondisi masyarakat.\nJawaban: A."
+ },
+ {
+  "id": "S10-004",
+  "paket": 10,
+  "no": 4,
+  "bagian": "TWK",
+  "soal": "Perbedaan pilihan politik membuat sebagian warga enggan bekerja sama dalam program pelatihan kerja yang diusulkan kelompok dengan pilihan politik berbeda. Padahal, banyak pemuda membutuhkan pelatihan tersebut. Sikap yang paling mencerminkan nasionalisme dalam situasi ini adalah…",
+  "opsi": {
+   "A": "Mengajak kelompok pengusul menjelaskan manfaat pelatihan kepada seluruh warga.",
+   "B": "Meminta pemerintah desa mengkaji kelayakan program sebelum warga berpartisipasi.",
+   "C": "Melibatkan warga dari berbagai kelompok untuk menjalankan pelatihan sesuai kebutuhan pemuda.",
+   "D": "Membagi tanggung jawab pelatihan berdasarkan kesediaan setiap kelompok pendukung.",
+   "E": "Menyepakati aturan pelaksanaan agar setiap kelompok memperoleh peran yang setara."
+  },
+  "kunci": "C",
+  "pembahasan": "Nasionalisme menekankan kecintaan terhadap tanah air dengan mengutamakan kepentingan bangsa di atas perbedaan pilihan politik. Dalam kasus tersebut, perbedaan pilihan politik tidak seharusnya menghambat kerja sama dalam program pelatihan yang dibutuhkan pemuda. Opsi C paling tepat karena melibatkan warga dari berbagai kelompok untuk menjalankan pelatihan sesuai kebutuhan pemuda. Tindakan ini mencerminkan nasionalisme melalui kepedulian terhadap kemajuan masyarakat dan kesediaan mendahulukan kepentingan bersama. Opsi A menunjukkan upaya membangun pemahaman warga mengenai manfaat pelatihan, tetapi penyampaian informasi belum menjamin keterlibatan berbagai kelompok dalam pelaksanaannya. Opsi B menunjukkan kehati-hatian dalam menilai kelayakan program, tetapi belum secara langsung mengatasi keengganan warga untuk bekerja sama akibat perbedaan politik. Opsi D memberikan kesempatan kepada kelompok pendukung untuk berkontribusi, tetapi pembagian tugas berdasarkan kesediaan kelompok belum memastikan kerja sama lintas pilihan politik. Opsi E mencerminkan upaya memberikan peran yang setara kepada setiap kelompok, tetapi kesepakatan aturan belum menjamin keterlibatan nyata dalam memenuhi kebutuhan pemuda. Dengan demikian, opsi C paling mencerminkan nasionalisme karena menyatukan warga dari berbagai pilihan politik untuk mewujudkan kepentingan bersama tanpa mengutamakan perbedaan kelompok.\nJawaban: C."
+ },
+ {
+  "id": "S10-005",
+  "paket": 10,
+  "no": 5,
+  "bagian": "TWK",
+  "soal": "Desa pesisir berencana menata kawasan wisata. Pelaku wisata menginginkan lahan parkir, sedangkan nelayan membutuhkan lahan tersebut untuk mengangkut hasil tangkapan. Sikap pemuda yang paling mencerminkan nasionalisme dalam menjaga persatuan adalah…",
+  "opsi": {
+   "A": "Mendukung penyediaan lahan parkir untuk meningkatkan kunjungan wisata.",
+   "B": "Mengajak pelaku wisata mengatur penggunaan lahan sesuai jumlah pengunjung.",
+   "C": "Memfasilitasi kesepakatan penggunaan lahan agar kebutuhan kedua kelompok terpenuhi.",
+   "D": "Meminta pemerintah desa menentukan penggunaan lahan setelah menerima aspirasi warga.",
+   "E": "Mengajak nelayan dan pelaku wisata mengadakan kegiatan bersama untuk mempererat hubungan."
+  },
+  "kunci": "C",
+  "pembahasan": "Nasionalisme mencerminkan kecintaan terhadap tanah air dengan mengutamakan persatuan dan kepentingan bersama di tengah perbedaan. Dalam kasus tersebut, perbedaan kebutuhan antara pelaku wisata dan nelayan perlu diselesaikan agar tidak menimbulkan konflik antarwarga. Opsi C paling tepat karena mendorong kesepakatan penggunaan lahan yang memperhatikan kebutuhan kedua kelompok. Tindakan ini mencerminkan nasionalisme melalui upaya menjaga persatuan tanpa mengabaikan kepentingan masyarakat. Opsi A mendukung pengembangan wisata, tetapi lebih mengutamakan kepentingan pelaku wisata daripada nelayan. Opsi B menunjukkan upaya mengatur penggunaan lahan, tetapi belum mempertimbangkan kebutuhan nelayan. Opsi D menghargai aspirasi warga, tetapi menyerahkan keputusan kepada pemerintah desa belum tentu membangun kesepakatan antara kedua kelompok. Opsi E menunjukkan upaya mempererat hubungan antarwarga, tetapi belum menyelesaikan perbedaan kepentingan terkait penggunaan lahan. Dengan demikian, opsi C paling mencerminkan nasionalisme karena mengutamakan persatuan melalui penyelesaian perbedaan kepentingan demi kesejahteraan bersama.\nJawaban: C."
+ },
+ {
+  "id": "S10-006",
+  "paket": 10,
+  "no": 6,
+  "bagian": "TWK",
+  "soal": "Pelajar membuat video tari daerah menggunakan AI untuk pembelajaran budaya. Hasilnya menarik, tetapi beberapa gerakan tidak sesuai dengan gerak dasar yang diajarkan sanggar setempat. Sikap yang paling mencerminkan nasionalisme adalah…",
+  "opsi": {
+   "A": "Menjadikan video AI sebagai panduan dan rekaman sanggar sebagai pembanding.",
+   "B": "Menggabungkan gerakan kedua video agar pembelajaran lebih menarik.",
+   "C": "Menampilkan rekaman sanggar setelah siswa mempelajari gerakan AI.",
+   "D": "Menggunakan rekaman sanggar sebagai panduan dan AI sebagai contoh kreasi.",
+   "E": "Menayangkan kedua video dan membebaskan siswa memilih gerakan latihan."
+  },
+  "kunci": "D",
+  "pembahasan": "Nasionalisme mencerminkan kecintaan terhadap budaya bangsa melalui pelestarian warisan budaya di tengah perkembangan teknologi. Dalam kasus tersebut, video AI memiliki gerakan yang berbeda dari rekaman sanggar sehingga berisiko memberikan pemahaman keliru. Oleh karena itu, penggunaan teknologi harus tetap memperhatikan ketepatan penyajian budaya. Opsi D paling tepat karena menjadikan rekaman sanggar sebagai acuan gerakan asli, sedangkan AI digunakan untuk menunjukkan bentuk kreasi digital. Tindakan ini menjaga keaslian budaya tanpa menghambat kreativitas dan inovasi. Opsi A terlihat positif karena menggunakan rekaman sanggar sebagai pembanding, tetapi video AI yang belum akurat tetap dijadikan panduan utama. Opsi B kurang tepat karena penggabungan gerakan dapat mengaburkan ciri khas tarian asli. Opsi C juga positif karena memperkenalkan rekaman sanggar kepada siswa. Namun, siswa berisiko mempelajari gerakan yang keliru terlebih dahulu. Opsi E terlihat demokratis karena memberikan kebebasan memilih gerakan. Akan tetapi, kebebasan tersebut belum menjamin siswa dapat membedakan gerakan asli dan hasil kreasi.\nJawaban: D."
+ },
+ {
+  "id": "S10-007",
+  "paket": 10,
+  "no": 7,
+  "bagian": "TWK",
+  "soal": "Koperasi desa mendapat permintaan beras dari daerah yang kekurangan pasokan. Namun, persediaan desa juga harus mencukupi kebutuhan hingga panen berikutnya. Keputusan koperasi sesuai nilai nasionalisme adalah…",
+  "opsi": {
+   "A": "Menyimpan persediaan desa sambil menunggu hasil panen berikutnya.",
+   "B": "Menjual beras secara bertahap berdasarkan permintaan antardaerah.",
+   "C": "Membagi persediaan untuk warga desa dan daerah lain secara merata.",
+   "D": "Menyalurkan beras ke daerah lain melalui jaringan mitra koperasi.",
+   "E": "Menetapkan cadangan desa sebelum mengirim sisa beras ke daerah lain."
+  },
+  "kunci": "E",
+  "pembahasan": "Nasionalisme menekankan kepentingan bangsa melalui solidaritas antardaerah dan tanggung jawab terhadap kesejahteraan masyarakat. Dalam kasus tersebut, koperasi diminta membantu daerah yang kekurangan beras, sementara persediaan desa harus mencukupi kebutuhan hingga panen berikutnya. Oleh karena itu, kebijakan perlu mempertimbangkan kebutuhan kedua daerah agar tidak menimbulkan kelangkaan baru. Opsi E paling tepat karena menetapkan cadangan desa sebelum menyalurkan sisa beras kepada daerah yang membutuhkan. Tindakan ini mencerminkan solidaritas nasional tanpa mengabaikan kebutuhan masyarakat setempat. Opsi A kurang tepat karena hanya mengutamakan persediaan desa tanpa mempertimbangkan bantuan bagi daerah lain. Opsi B terlihat positif karena penjualan bertahap dapat membantu memenuhi permintaan antardaerah. Namun, langkah tersebut belum memastikan kecukupan cadangan beras bagi warga desa. Opsi C tampak adil karena membagi persediaan secara merata, tetapi belum mempertimbangkan perbedaan kebutuhan kedua daerah. Opsi D juga positif karena jaringan mitra koperasi dapat memperlancar penyaluran beras. Akan tetapi, pengiriman tanpa perhitungan cadangan berisiko mengurangi kebutuhan pangan warga sendiri. Dengan demikian, kebijakan perlu menyeimbangkan kebutuhan masyarakat setempat dengan kepentingan daerah lain.\nJawaban: E."
+ },
+ {
+  "id": "S10-008",
+  "paket": 10,
+  "no": 8,
+  "bagian": "TWK",
+  "soal": "Perdebatan politik di media sosial memicu saling hina bermuatan SARA antarkelompok yang berbeda pilihan. Sikap yang paling mencerminkan Bhinneka Tunggal Ika adalah…",
+  "opsi": {
+   "A": "Mengupayakan dialog antarkelompok agar perselisihan tidak meluas ke masyarakat.",
+   "B": "Menyusun aturan diskusi yang berlaku sama bagi seluruh kelompok pendukung.",
+   "C": "Mengajak setiap kelompok menertibkan komentar pendukung yang menyerang pihak lain.",
+   "D": "Mempertemukan kelompok berbeda pilihan untuk menyepakati penolakan terhadap hinaan SARA.",
+   "E": "Memberikan ruang klarifikasi bagi setiap pihak yang merasa diserang dalam perdebatan."
+  },
+  "kunci": "D",
+  "pembahasan": "Bhinneka Tunggal Ika menekankan persatuan di tengah keberagaman tanpa menghilangkan identitas dan perbedaan setiap kelompok. Dalam kasus tersebut, perbedaan pilihan politik harus tetap dihormati agar tidak menimbulkan permusuhan berdasarkan SARA. Opsi D paling tepat karena mempertemukan kelompok yang berbeda pilihan untuk membangun kesepakatan bersama dalam menolak hinaan SARA. Tindakan ini mencerminkan persatuan karena setiap kelompok tetap dapat mempertahankan pilihan politiknya tanpa merendahkan identitas kelompok lain. Opsi A menunjukkan upaya meredakan perselisihan melalui dialog, tetapi belum secara khusus membangun komitmen bersama untuk menghentikan hinaan SARA. Opsi B mencerminkan perlakuan setara, tetapi penyusunan aturan diskusi belum tentu membangun kebersamaan antarkelompok. Opsi C menunjukkan kepedulian terhadap ketertiban komunikasi, tetapi penertiban dilakukan oleh masing-masing kelompok tanpa membangun kesepakatan lintas kelompok. Opsi E memberikan kesempatan klarifikasi, tetapi belum menjamin terbangunnya persatuan di tengah perbedaan. Dengan demikian, opsi D paling mencerminkan Bhinneka Tunggal Ika karena membangun komitmen bersama untuk menjaga hubungan antarkelompok tanpa menyeragamkan pilihan politik mereka.\nJawaban: D."
+ },
+ {
+  "id": "S10-009",
+  "paket": 10,
+  "no": 9,
+  "bagian": "TWK",
+  "soal": "Penolakan rencana pembangunan gereja di Banyuanyar dan gangguan kegiatan keagamaan di Tawangmangu memicu perhatian publik karena berkaitan dengan kelompok minoritas. Langkah yang perlu diprioritaskan untuk melindungi hak beragama adalah…",
+  "opsi": {
+   "A": "Mendorong mediasi antarpihak untuk meredakan ketegangan masyarakat.",
+   "B": "Mengutamakan kesepakatan warga dalam menyelesaikan persoalan keagamaan.",
+   "C": "Melibatkan tokoh lintas agama untuk menjaga hubungan antarkelompok.",
+   "D": "Menangani keberatan sesuai aturan dan melindungi kegiatan keagamaan yang sah.",
+   "E": "Mempertimbangkan aspirasi masyarakat agar konflik tidak semakin meluas."
+  },
+  "kunci": "D",
+  "pembahasan": "Bhinneka Tunggal Ika menekankan penghormatan terhadap keberagaman agama dan persatuan tanpa membedakan kelompok mayoritas maupun minoritas. Dalam kasus tersebut, penolakan rumah ibadah dan gangguan kegiatan keagamaan berisiko menimbulkan diskriminasi. Oleh karena itu, penyelesaian harus menjunjung keadilan dan menghormati hak beragama. Opsi D paling tepat karena menangani keberatan sesuai aturan sekaligus melindungi kegiatan keagamaan yang sah. Tindakan ini mencerminkan penghormatan terhadap keberagaman tanpa mengabaikan hak masyarakat menyampaikan keberatan. Opsi A terlihat positif karena mediasi dapat meredakan ketegangan, tetapi belum menjamin perlindungan hak beragama. Opsi B kurang tepat karena kesepakatan warga tidak boleh membatasi hak kelompok minoritas yang dijamin hukum. Opsi C juga positif karena keterlibatan tokoh lintas agama dapat memperkuat kerukunan masyarakat. Namun, langkah tersebut belum menjamin perlindungan kegiatan keagamaan yang terganggu. Opsi E menunjukkan kepedulian terhadap aspirasi masyarakat, tetapi belum memastikan keadilan bagi kelompok terdampak. Menjaga kerukunan tidak boleh dilakukan dengan mengorbankan kebebasan beragama.\nJawaban: D."
+ },
+ {
+  "id": "S10-010",
+  "paket": 10,
+  "no": 10,
+  "bagian": "TWK",
+  "soal": "Budi Utomo berkembang melalui kaum terpelajar, sedangkan Sarekat Islam menghimpun massa yang kemudian mengalami perpecahan. Ketika komunitas pemuda lintas daerah berselisih menentukan arah kampanye di media sosial, langkah yang paling mencerminkan pelajaran dari kedua organisasi adalah…",
+  "opsi": {
+   "A": "Melibatkan mahasiswa dalam menyusun materi kampanye berdasarkan kajian bersama.",
+   "B": "Memperluas jaringan relawan agar kampanye menjangkau lebih banyak daerah.",
+   "C": "Mengajak berbagai kelompok menyepakati tujuan dan langkah kampanye bersama.",
+   "D": "Mengutamakan kesepakatan pengurus untuk menjaga keberlanjutan kegiatan kampanye.",
+   "E": "Menyesuaikan program kampanye dengan kebutuhan pemuda di setiap daerah."
+  },
+  "kunci": "C",
+  "pembahasan": "Budi Utomo menunjukkan pentingnya peran kaum terpelajar dalam membangun gerakan yang terorganisasi. Sementara itu, Sarekat Islam memperlihatkan bahwa keterlibatan masyarakat luas dapat memperkuat perjuangan nasional. Namun, perpecahan Sarekat Islam akibat perbedaan pandangan ideologi menunjukkan pentingnya menjaga kesatuan arah perjuangan. Pengalaman kedua organisasi tersebut mengajarkan bahwa gerakan bersama memerlukan partisipasi luas dan kesepakatan tujuan agar tidak mudah terpecah. Opsi C paling tepat karena mengajak berbagai kelompok menyepakati tujuan dan langkah kampanye sehingga perbedaan pandangan dapat diselesaikan tanpa mengabaikan persatuan. Opsi A mencerminkan peran kaum terpelajar seperti dalam Budi Utomo, tetapi belum melibatkan seluruh kelompok yang berselisih dalam menentukan keputusan. Opsi B sejalan dengan perkembangan Sarekat Islam sebagai gerakan massa, tetapi perluasan jaringan belum tentu menyelesaikan perbedaan arah kampanye. Opsi D menunjukkan upaya menjaga keberlanjutan kegiatan, tetapi keputusan yang mengutamakan pengurus belum tentu mengakomodasi aspirasi seluruh kelompok. Opsi E memperhatikan kebutuhan pemuda di berbagai daerah, tetapi penyesuaian program belum menjamin tercapainya kesatuan tujuan. Oleh karena itu, penyelesaian perselisihan dalam komunitas pemuda perlu mengutamakan kesepakatan bersama dengan tetap melibatkan berbagai kelompok.\nJawaban: C."
+ },
+ {
+  "id": "S10-011",
+  "paket": 10,
+  "no": 11,
+  "bagian": "TWK",
+  "soal": "Indische Partij memperjuangkan persatuan berbagai golongan untuk melawan kolonialisme. Dalam gerakan sosial, beberapa komunitas memiliki tuntutan berbeda sehingga sulit menentukan prioritas bersama. Penerapan nilai perjuangan Indische Partij yang paling tepat adalah…",
+  "opsi": {
+   "A": "Mendahulukan tuntutan komunitas yang paling terdampak oleh permasalahan.",
+   "B": "Menyepakati prioritas yang mengakomodasi aspirasi berbagai komunitas demi tujuan bersama.",
+   "C": "Menetapkan tuntutan yang memperoleh dukungan terbanyak dari seluruh komunitas.",
+   "D": "Menggabungkan seluruh tuntutan komunitas menjadi agenda perjuangan yang setara.",
+   "E": "Membagi tanggung jawab perjuangan sesuai kepentingan utama setiap komunitas."
+  },
+  "kunci": "B",
+  "pembahasan": "Indische Partij memperjuangkan persatuan berbagai golongan tanpa membedakan asal keturunan untuk melawan kolonialisme. Semangat perjuangannya menekankan pentingnya mengutamakan kepentingan bersama di tengah perbedaan. Dalam kasus tersebut, setiap komunitas perlu menyepakati prioritas agar gerakan memiliki tujuan yang sama. Opsi B paling tepat karena mengakomodasi berbagai aspirasi sekaligus menjaga persatuan dalam mencapai tujuan bersama. Opsi A menunjukkan kepedulian terhadap kelompok terdampak, tetapi belum mewakili kepentingan seluruh komunitas. Opsi C menggunakan dukungan mayoritas, tetapi belum tentu memperhatikan aspirasi kelompok lain. Opsi D menghargai seluruh tuntutan, tetapi menyamakan prioritas dapat menyulitkan penentuan arah perjuangan. Opsi E menunjukkan pembagian tanggung jawab, tetapi fokus pada kepentingan masing-masing dapat melemahkan persatuan. Dengan demikian, nilai perjuangan Indische Partij tercermin melalui upaya menyatukan berbagai kepentingan demi tujuan bersama. Oleh karena itu, opsi B paling mencerminkan nilai tersebut karena mengutamakan persatuan dan kepentingan bersama tanpa mengesampingkan aspirasi berbagai golongan.\nJawaban: B."
+ },
+ {
+  "id": "S10-012",
+  "paket": 10,
+  "no": 12,
+  "bagian": "TWK",
+  "soal": "Platform belajar karya pemuda Indonesia mulai diminati pengguna luar negeri. Sebagian pengelola mengusulkan seluruh materi diubah ke bahasa Inggris agar jangkauannya lebih luas. Kebijakan yang dapat menjaga identitas nasional sekaligus menjangkau pengguna global adalah…",
+  "opsi": {
+   "A": "Menyajikan materi berbahasa Inggris dengan ringkasan dalam bahasa Indonesia.",
+   "B": "Menjadikan bahasa Indonesia sebagai versi utama dengan pilihan bahasa asing.",
+   "C": "Mengelompokkan materi berdasarkan bahasa yang paling diminati setiap pengguna.",
+   "D": "Menyertakan istilah bahasa Indonesia dalam materi untuk memperkenalkan identitas bangsa.",
+   "E": "Mempertahankan pengumuman berbahasa Indonesia dengan materi utama berbahasa Inggris."
+  },
+  "kunci": "B",
+  "pembahasan": "Sumpah Pemuda menegaskan komitmen menjunjung bahasa Indonesia sebagai bahasa persatuan dan identitas bangsa. Semangat tersebut tetap relevan di tengah perkembangan teknologi dan komunikasi global. Dalam kasus tersebut, perluasan jangkauan platform tidak seharusnya menggeser kedudukan bahasa Indonesia. Oleh karena itu, kebijakan bahasa perlu menjaga identitas nasional sekaligus mendukung komunikasi internasional. Opsi B paling tepat karena mempertahankan bahasa Indonesia sebagai versi utama tanpa membatasi akses pengguna asing. Kebijakan ini mencerminkan kebanggaan terhadap bahasa persatuan sekaligus keterbukaan terhadap perkembangan global. Opsi A terlihat positif karena menyediakan ringkasan bahasa Indonesia, tetapi materi utamanya tetap berbahasa Inggris. Opsi C kurang tepat karena mengutamakan popularitas bahasa tanpa mempertimbangkan kedudukan bahasa persatuan. Opsi D juga positif karena memperkenalkan identitas bangsa melalui istilah bahasa Indonesia. Namun, penyisipan istilah belum menunjukkan peran bahasa Indonesia sebagai bahasa utama dalam platform. Opsi E terlihat baik karena mempertahankan bahasa Indonesia dalam pengumuman, tetapi penggunaannya menjadi terbatas pada informasi pendukung.\nJawaban: B."
+ },
+ {
+  "id": "S10-013",
+  "paket": 10,
+  "no": 13,
+  "bagian": "TWK",
+  "soal": "Petisi digital menolak rancangan undang-undang mendapat dukungan luas. Sebagian warga menuntut hasil petisi langsung menentukan keputusan DPR. Berdasarkan prinsip kedaulatan rakyat dalam Pasal 1 ayat (2) UUD 1945, tindakan yang tepat adalah…",
+  "opsi": {
+   "A": "Menyerahkan petisi kepada DPR untuk dipertimbangkan dalam pembahasan.",
+   "B": "Menunda pembahasan hingga seluruh kelompok menyampaikan aspirasinya.",
+   "C": "Menyusun usulan pengganti rancangan undang-undang bersama perwakilan warga.",
+   "D": "Mengadakan jajak pendapat publik sebelum DPR mengambil keputusan.",
+   "E": "Meminta penyusun rancangan undang-undang menjelaskan kebijakan dalam forum terbuka."
+  },
+  "kunci": "A",
+  "pembahasan": "Pasal 1 ayat (2) UUD 1945 menegaskan bahwa kedaulatan berada di tangan rakyat dan dilaksanakan menurut Undang-Undang Dasar. Ketentuan ini menunjukkan bahwa aspirasi rakyat harus dihormati melalui mekanisme konstitusional. Dalam kasus tersebut, petisi digital merupakan bentuk partisipasi masyarakat, tetapi tidak dapat langsung menggantikan kewenangan DPR. Opsi A paling tepat karena menyalurkan aspirasi masyarakat kepada DPR untuk dipertimbangkan dalam pembahasan. Tindakan ini mencerminkan pelaksanaan kedaulatan rakyat melalui lembaga perwakilan sesuai UUD 1945. Opsi B terlihat positif karena memberi ruang partisipasi, tetapi penundaan pembahasan tidak selalu diperlukan. Opsi C juga positif karena menyusun alternatif kebijakan, tetapi belum memastikan usulan tersebut masuk dalam proses legislasi. Opsi D terlihat demokratis karena melibatkan pandangan publik, tetapi jajak pendapat tidak menggantikan mekanisme pembentukan undang-undang. Opsi E menunjukkan keterbukaan karena mendorong penjelasan kepada masyarakat. Namun, forum tersebut belum memastikan aspirasi warga menjadi pertimbangan dalam pembahasan DPR. Dengan demikian, kedaulatan rakyat harus diwujudkan melalui partisipasi yang sesuai dengan kewenangan lembaga negara.\nJawaban: A."
+ },
+ {
+  "id": "S10-014",
+  "paket": 10,
+  "no": 14,
+  "bagian": "TWK",
+  "soal": "Satgas TNI menggagalkan penyelundupan narkotika di perbatasan Indonesia–Malaysia. Sebagian warga menilai TNI perlu menangani seluruh perkara karena menemukan pelakunya. Berdasarkan Pasal 30 UUD 1945, pembagian peran yang tepat adalah…",
+  "opsi": {
+   "A": "Menugaskan TNI melakukan penyidikan karena kasus ditemukan saat patroli perbatasan.",
+   "B": "Mengalihkan pengamanan perbatasan kepada Polri selama proses penyidikan berlangsung.",
+   "C": "Mempertahankan pengamanan TNI dan menyerahkan perkara kepada penyidik berwenang.",
+   "D": "Membentuk tim TNI dan Polri untuk membagi kewenangan penyidikan perkara.",
+   "E": "Menentukan kewenangan penanganan berdasarkan lokasi penangkapan dan tingkat ancaman."
+  },
+  "kunci": "C",
+  "pembahasan": "Pasal 30 ayat (3) UUD 1945 mengatur tugas TNI dalam mempertahankan dan menjaga kedaulatan negara. Sementara itu, ayat (4) menegaskan peran Polri dalam menjaga keamanan, ketertiban, dan menegakkan hukum. Dalam kasus tersebut, pengamanan perbatasan dan penyidikan tindak pidana harus dilaksanakan sesuai kewenangan masing-masing. Opsi C paling tepat karena TNI tetap menjalankan pengamanan perbatasan, sedangkan perkara diserahkan kepada penyidik yang berwenang. Pembagian ini mencerminkan pelaksanaan tugas pertahanan dan keamanan sesuai ketentuan hukum. Opsi A kurang tepat karena keberhasilan TNI menemukan pelaku tidak otomatis memberikan kewenangan penyidikan narkotika. Opsi B terlihat positif karena melibatkan Polri dalam penanganan perkara, tetapi tidak mengharuskan pengalihan tugas pengamanan perbatasan. Opsi D juga positif karena mendorong kerja sama antarlembaga. Namun, kewenangan penyidikan tidak dapat dibagi hanya berdasarkan pembentukan tim bersama. Opsi E kurang tepat karena lokasi penangkapan dan tingkat ancaman bukan satu-satunya dasar penentuan kewenangan penanganan. Kewenangan setiap lembaga harus tetap mengacu pada ketentuan perundang-undangan. Dengan demikian, opsi C paling sesuai dengan Pasal 30 UUD 1945 karena membedakan fungsi pengamanan wilayah dan penegakan hukum.\nJawaban: C."
+ },
+ {
+  "id": "S10-015",
+  "paket": 10,
+  "no": 15,
+  "bagian": "TWK",
+  "soal": "Greenpeace membentangkan spanduk kritik terkait krisis iklim dan kebijakan pemerintah Prabowo di Bundaran HI. Berdasarkan Pasal 28E ayat (3) dan Pasal 28J ayat (2) UUD 1945, sikap yang paling tepat terhadap aksi tersebut adalah…",
+  "opsi": {
+   "A": "Memfasilitasi dialog agar tuntutan tersampaikan tanpa mengganggu fasilitas umum.",
+   "B": "Mengutamakan pengamanan kawasan sebelum memberikan ruang penyampaian aspirasi.",
+   "C": "Menghormati tuntutan lingkungan dengan mengarahkan demonstrasi ke lokasi alternatif.",
+   "D": "Melindungi hak menyampaikan kritik dengan memperhatikan keselamatan dan ketertiban.",
+   "E": "Mengizinkan aksi selama pelaksanaannya telah disepakati bersama aparat keamanan."
+  },
+  "kunci": "D",
+  "pembahasan": "Aksi Greenpeace di Bundaran HI merupakan bentuk penyampaian kritik terhadap penanganan krisis iklim oleh pemerintah. Pasal 28E ayat (3) UUD 1945 menjamin hak setiap orang untuk berserikat, berkumpul, dan mengeluarkan pendapat. Namun, Pasal 28J ayat (2) menegaskan bahwa pelaksanaan hak tersebut tetap tunduk pada pembatasan yang ditetapkan undang-undang demi menghormati hak orang lain serta menjaga keamanan dan ketertiban umum. Kedua pasal tersebut menunjukkan bahwa kebebasan berpendapat harus dijamin tanpa mengabaikan keselamatan masyarakat. Opsi D paling tepat karena menyeimbangkan perlindungan hak menyampaikan kritik dengan kewajiban menjaga keselamatan dan ketertiban sesuai hukum. Opsi A menawarkan dialog yang positif, tetapi dialog tidak boleh dijadikan pengganti wajib bagi hak menyampaikan pendapat di muka umum. Opsi B menekankan pengamanan kawasan, tetapi berisiko menempatkan kebebasan berpendapat sebagai hak yang baru diberikan setelah pengamanan selesai. Opsi C menghormati tuntutan lingkungan, tetapi pemindahan lokasi demonstrasi harus memiliki dasar hukum dan alasan yang dapat dipertanggungjawabkan. Opsi E memperhatikan koordinasi keamanan, tetapi pelaksanaan hak berpendapat tidak bergantung pada persetujuan aparat semata. Oleh karena itu, penanganan demonstrasi harus dilakukan secara proporsional dengan mempertimbangkan hak peserta aksi dan keselamatan masyarakat. Dengan demikian, penerapan UUD 1945 menuntut keseimbangan antara kebebasan berpendapat dan tanggung jawab dalam menjalankan hak konstitusional.\nJawaban: D."
+ },
+ {
+  "id": "S10-016",
+  "paket": 10,
+  "no": 16,
+  "bagian": "TWK",
+  "soal": "Video yang diduga hasil rekayasa AI menyebut bantuan sosial dihentikan. Pejabat terkait membantah, tetapi sejumlah warga belum menerima bantuan. Tindakan yang paling mencerminkan kemampuan awal bela negara dalam menghadapi situasi tersebut adalah…",
+  "opsi": {
+   "A": "Mencocokkan isi video dengan laporan warga sebelum menyampaikan klarifikasi kepada masyarakat.",
+   "B": "Menjadikan bantahan pejabat sebagai acuan sambil memeriksa data penerima bantuan.",
+   "C": "Menelusuri sumber video untuk memastikan penyebab keterlambatan penyaluran bantuan.",
+   "D": "Memeriksa keaslian video dan status penyaluran bantuan berdasarkan bukti masing-masing.",
+   "E": "Memastikan penyebab keterlambatan sebelum menilai kebenaran video yang beredar."
+  },
+  "kunci": "D",
+  "pembahasan": "Kemampuan awal bela negara mencakup kecakapan berpikir kritis dalam menghadapi ancaman nonmiliter, termasuk penyebaran informasi palsu. Pada kasus tersebut, keterlambatan penerimaan bantuan tidak otomatis membuktikan bahwa program bantuan sosial telah dihentikan. Bantahan pejabat juga perlu dibedakan dari bukti mengenai keaslian video dan kondisi penyaluran bantuan. Opsi D paling tepat karena memisahkan pemeriksaan keaslian video dengan status bantuan berdasarkan bukti yang relevan untuk masing-masing persoalan. Opsi A berupaya mengklarifikasi informasi, tetapi laporan warga mengenai keterlambatan belum dapat membuktikan keaslian video. Opsi B mempertimbangkan keterangan resmi dan data penerima, tetapi belum memastikan apakah video tersebut benar-benar berasal dari pejabat terkait. Opsi C menekankan penelusuran sumber video, padahal keaslian video tidak dapat digunakan untuk menentukan penyebab keterlambatan bantuan. Opsi E memperhatikan kondisi penyaluran, tetapi penyebab keterlambatan tidak dapat dijadikan dasar untuk menentukan keaslian video. Kedua persoalan tersebut membutuhkan pemeriksaan yang berbeda agar masyarakat tidak menarik kesimpulan berdasarkan informasi yang belum teruji. Dalam konteks bela negara, kemampuan memilah fakta dan menghindari kesimpulan keliru merupakan bagian dari kesiapsiagaan menghadapi ancaman disinformasi.\nJawaban: D."
+ },
+ {
+  "id": "S10-017",
+  "paket": 10,
+  "no": 17,
+  "bagian": "TWK",
+  "soal": "Nelayan di perairan perbatasan menemukan rumpon ilegal yang diduga terkait penangkapan ikan oleh kapal asing. Ketika sejumlah nelayan ingin membongkarnya sendiri, tindakan bela negara yang tepat adalah…",
+  "opsi": {
+   "A": "Mengajak nelayan lain mengawasi area rumpon secara bergantian hingga petugas datang.",
+   "B": "Mengoordinasikan pembongkaran rumpon melalui kesepakatan nelayan dan aparat desa.",
+   "C": "Mencatat lokasi rumpon dan melaporkannya kepada petugas perikanan",
+   "D": "Menelusuri asal rumpon bersama pemilik kapal agar diketahui pihak yang bertanggung jawab.",
+   "E": "Mengimbau kapal nelayan menjauhi lokasi rumpon agar aktivitas menangkap ikan tetap aman."
+  },
+  "kunci": "C",
+  "pembahasan": "Bela negara mencerminkan kesadaran warga untuk menjaga kedaulatan wilayah dan melindungi sumber daya alam Indonesia. Keberadaan rumpon ilegal di perairan perbatasan dapat mengancam kelestarian sumber daya ikan serta merugikan nelayan Indonesia. Dalam menghadapi kondisi tersebut, masyarakat perlu berpartisipasi sesuai kemampuan tanpa mengambil alih kewenangan aparat. Opsi C paling tepat karena mencatat lokasi rumpon dapat menghasilkan informasi lokasi yang mendukung pengawasan dan penertiban oleh petugas perikanan. Tindakan tersebut mencerminkan kesadaran berbangsa dan bernegara melalui kontribusi nyata dalam menjaga kekayaan laut Indonesia. Opsi A menunjukkan kepedulian terhadap wilayah perairan, tetapi pengawasan mandiri di sekitar rumpon dapat menimbulkan risiko keselamatan. Opsi B mengedepankan kesepakatan bersama, tetapi persetujuan nelayan dan aparat desa tidak memberikan kewenangan untuk melakukan pembongkaran rumpon ilegal. Opsi D bertujuan mengidentifikasi pihak yang bertanggung jawab, tetapi penelusuran langsung oleh nelayan berpotensi menimbulkan risiko dan melampaui kewenangannya. Opsi E mengutamakan keselamatan nelayan, tetapi tindakan menghindari lokasi belum mendukung penyelesaian pelanggaran yang terjadi. Nilai bela negara menuntut keberanian berkontribusi dengan tetap menghormati hukum dan kewenangan lembaga negara. Dengan demikian, perlindungan wilayah perbatasan dapat diwujudkan melalui keterlibatan aktif masyarakat dalam mendukung pengawasan sumber daya nasional.\nJawaban: C."
+ },
+ {
+  "id": "S10-018",
+  "paket": 10,
+  "no": 18,
+  "bagian": "TWK",
+  "soal": "Menjelang kapal patroli bertugas, komponen buatan dalam negeri yang akan dipasang belum lolos uji keselamatan. Padahal, proyek ditargetkan mengutamakan produk lokal. Keputusan yang paling mencerminkan bela negara adalah…",
+  "opsi": {
+   "A": "Memasang komponen lokal secara terbatas sambil melanjutkan proses pengujian keselamatan.",
+   "B": "Mengutamakan komponen lokal dengan memperketat pengawasan selama masa awal operasi.",
+   "C": "Memilih komponen impor dari produsen berpengalaman agar pengerjaan tidak tertunda.",
+   "D": "Menjadikan hasil uji keselamatan sebagai dasar penentuan komponen yang layak dipasang.",
+   "E": "Mendampingi produsen lokal menyempurnakan komponen agar target pengadaan dapat terpenuhi."
+  },
+  "kunci": "D",
+  "pembahasan": "Bela negara mencakup tanggung jawab menjaga kedaulatan dan kesiapan pertahanan Indonesia. Pengembangan komponen dalam negeri merupakan langkah penting untuk memperkuat kemandirian industri pertahanan nasional. Namun, kecintaan terhadap produk lokal tidak boleh mengabaikan keselamatan dan keandalan peralatan pertahanan. Opsi D paling tepat karena kelayakan komponen ditentukan oleh hasil pengujian, bukan semata-mata asal produk atau target pengadaan. Prinsip tersebut memastikan peralatan yang digunakan tidak membahayakan personel maupun mengganggu operasi pertahanan. Opsi A mendukung penggunaan produk lokal, tetapi pemasangan komponen yang belum lolos uji tetap berisiko. Opsi B mencerminkan dukungan terhadap industri nasional, tetapi pengawasan tambahan tidak menggantikan standar keselamatan. Opsi C mempertimbangkan pengalaman produsen, tetapi reputasi dan asal impor tidak otomatis menjamin kelayakan tanpa pengujian. Opsi E mendukung pengembangan industri dalam negeri, tetapi penyempurnaan komponen belum memastikan kelayakannya untuk segera dipasang. Dalam konteks bela negara, kepentingan pertahanan harus diutamakan melalui keputusan yang bertanggung jawab dan berdasarkan standar keselamatan. Dengan demikian, cinta tanah air bukan hanya diwujudkan dengan mengutamakan produk nasional, tetapi juga memastikan kontribusinya benar-benar memperkuat pertahanan negara.\nJawaban: D."
+ },
+ {
+  "id": "S10-019",
+  "paket": 10,
+  "no": 19,
+  "bagian": "TWK",
+  "soal": "Di tengah kebakaran hutan dan lahan di Kalimantan Tengah, sebuah posko membutuhkan relawan distribusi bantuan, sedangkan jalur menuju titik api berbahaya. Sikap rela berkorban yang sesuai adalah…",
+  "opsi": {
+   "A": "Menggalang dana untuk kebutuhan posko melalui jaringan komunitas dan rekan kerja.",
+   "B": "Menunda kegiatan pribadi untuk membantu distribusi bantuan sesuai arahan petugas posko.",
+   "C": "Menawarkan diri membantu pemadaman langsung dengan perlengkapan yang dimiliki komunitas.",
+   "D": "Membuat laporan visual mengenai bencana agar semakin banyak pihak bersedia membantu.",
+   "E": "Menyediakan sarana transportasi bagi relawan untuk mendekati lokasi kebakaran hutan."
+  },
+  "kunci": "B",
+  "pembahasan": "Rela berkorban merupakan sikap mendahulukan kepentingan bangsa dan masyarakat di atas kepentingan pribadi dengan tetap mempertimbangkan keselamatan. Dalam kasus tersebut, posko membutuhkan relawan untuk menyalurkan bantuan kepada warga terdampak karhutla. Opsi B paling tepat karena menunda kegiatan pribadi untuk membantu distribusi bantuan menunjukkan kesediaan mengorbankan waktu dan tenaga demi kepentingan masyarakat. Tindakan ini juga bertanggung jawab karena dilakukan sesuai arahan petugas posko untuk menghindari jalur berbahaya. Opsi A menunjukkan kepedulian melalui penggalangan dana, tetapi belum secara langsung menjawab kebutuhan relawan distribusi bantuan. Opsi C menunjukkan keberanian, tetapi membantu pemadaman tanpa koordinasi dan perlengkapan khusus dapat membahayakan keselamatan. Opsi D membantu meningkatkan kepedulian masyarakat, tetapi tidak langsung memenuhi kebutuhan tenaga di posko. Opsi E mendukung mobilitas relawan, tetapi mendekati lokasi kebakaran yang berbahaya justru meningkatkan risiko keselamatan. Dengan demikian, sikap rela berkorban paling tepat diwujudkan melalui kesediaan mendahulukan kepentingan masyarakat dengan tetap memperhatikan keselamatan dan arahan petugas.\nJawaban: B."
+ },
+ {
+  "id": "S10-020",
+  "paket": 10,
+  "no": 20,
+  "bagian": "TWK",
+  "soal": "Dalam sidang BPUPKI, Soekarno menekankan semangat gotong royong. Kini, program pengumpulan limbah elektronik antar-RT terkendala tempat penyimpanan terbatas dan adanya baterai bocor. Penerapan semangat gotong royong dalam BPUPKI yang paling tepat untuk mengatasi masalah tersebut adalah…",
+  "opsi": {
+   "A": "Membagi ruang penyimpanan berdasarkan jumlah limbah yang dikumpulkan setiap RT.",
+   "B": "Mengatur jadwal pengumpulan agar penggunaan tempat penyimpanan lebih teratur.",
+   "C": "Mengoordinasikan pengangkutan limbah bersama melalui pengelola yang berizin.",
+   "D": "Menggalang dana antar-RT untuk menambah kapasitas tempat penyimpanan limbah.",
+   "E": "Memisahkan baterai bocor sebelum melanjutkan kegiatan pengumpulan limbah elektronik."
+  },
+  "kunci": "C",
+  "pembahasan": "Dalam sidang BPUPKI, Soekarno mengemukakan gotong royong sebagai semangat bekerja demi kepentingan bersama. Nilai ini menekankan kerja sama dan tanggung jawab dalam menyelesaikan persoalan masyarakat. Dalam kasus tersebut, keterbatasan penyimpanan dan baterai bocor membutuhkan penanganan bersama yang aman. Opsi C paling tepat karena mengoordinasikan pengangkutan antar-RT melalui pengelola limbah berizin. Langkah ini mengurangi penumpukan sekaligus memastikan limbah berbahaya ditangani pihak yang berwenang. Opsi A terlihat adil karena membagi ruang penyimpanan, tetapi belum mengatasi keterbatasan tempat dan risiko baterai bocor. Opsi B juga positif karena mengatur jadwal, tetapi belum menyelesaikan persoalan limbah yang sudah terkumpul. Opsi D menunjukkan kebersamaan melalui penggalangan dana untuk menambah fasilitas. Namun, penambahan ruang belum menjamin penanganan baterai bocor secara aman. Opsi E terlihat baik karena memisahkan limbah berisiko sebelum pengumpulan dilanjutkan. Akan tetapi, pemisahan tersebut belum menyelesaikan keterbatasan tempat penyimpanan. Dengan demikian, opsi C paling mencerminkan gotong royong karena mengutamakan kerja sama dan penyelesaian masalah secara bertanggung jawab.\nJawaban: C."
+ },
+ {
+  "id": "S10-021",
+  "paket": 10,
+  "no": 21,
+  "bagian": "TWK",
+  "soal": "Perhatikan pernyataan berikut!\n1. Mempertahankan hasil seleksi selama tidak ditemukan kekeliruan dalam proses penilaian.\n2. Mempertimbangkan jaminan pendampingan dari pejabat sebagai nilai tambahan bagi calon penerima.\n3. Mendokumentasikan arahan di luar prosedur melalui mekanisme pengawasan internal.\n4. Membuka penilaian lanjutan bagi calon rekomendasi pejabat untuk memastikan kelayakannya.\n5. Menyampaikan dasar penetapan dan mekanisme keberatan yang berlaku bagi seluruh pemohon.\n6. Menyesuaikan daftar penerima dengan kemudahan pendampingan agar pelaksanaan program lebih efektif.\n\nSeorang pejabat daerah meminta panitia memasukkan kerabatnya sebagai penerima bantuan UMKM, padahal dinyatakan tidak lolos seleksi. Tindakan panitia yang mencerminkan integritas ditunjukkan oleh pernyataan…",
+  "opsi": {
+   "A": "1, 2, dan 5.",
+   "B": "1, 3, dan 4.",
+   "C": "2, 3, dan 6.",
+   "D": "1, 3, dan 5.",
+   "E": "3, 5, dan 6."
+  },
+  "kunci": "D",
+  "pembahasan": "Integritas menuntut pejabat publik bersikap jujur, adil, dan bertanggung jawab tanpa mengutamakan kepentingan pribadi maupun hubungan kedekatan. Permintaan pejabat untuk meloloskan kerabat dan sahabat yang tidak memenuhi syarat mencerminkan praktik favoritisme yang berpotensi mengarah pada nepotisme. Pernyataan 1 tepat karena penetapan penerima berdasarkan hasil seleksi yang sah menjamin perlakuan adil bagi seluruh pemohon. Pernyataan 3 tepat karena pencatatan intervensi melalui mekanisme pengawasan menunjukkan akuntabilitas dan upaya mencegah penyalahgunaan kewenangan. Pernyataan 5 tepat karena penjelasan dasar penetapan melalui saluran resmi mencerminkan transparansi dalam pengambilan keputusan. Pernyataan 2 tidak tepat karena rekomendasi pribadi pejabat tidak boleh menjadi nilai tambahan di luar kriteria seleksi. Pernyataan 4 tidak tepat karena dapat menimbulkan perlakuan istimewa. Apalagi, calon tersebut telah dinyatakan tidak lolos berdasarkan seleksi yang sah. Pernyataan 6 tidak tepat karena menggeser kriteria kelayakan yang telah ditetapkan. Efektivitas program tidak boleh dijadikan alasan untuk mengakomodasi kepentingan pejabat di luar prosedur. Dalam konteks integritas, setiap pemohon harus memperoleh kesempatan berdasarkan ketentuan yang sama. Panitia juga perlu menjaga independensi meskipun menghadapi tekanan dari pejabat yang memiliki kedudukan lebih tinggi.\nJawaban: D."
+ },
+ {
+  "id": "S10-022",
+  "paket": 10,
+  "no": 22,
+  "bagian": "TWK",
+  "soal": "Hoegeng Iman Santoso dikenal menolak pemberian terkait jabatannya. Sikap ini menjadi teladan bagi kepala dinas yang ditawari fasilitas liburan oleh sahabatnya setelah menyelesaikan kontrak dengan instansi. Penerapan nilai integritas Hoegeng yang paling tepat adalah…",
+  "opsi": {
+   "A": "Menjaga batas hubungan pribadi dan kedinasan dengan tidak mengambil fasilitas dari mitra instansi.",
+   "B": "Menjaga objektivitas dengan memastikan fasilitas tidak memengaruhi penilaian terhadap hasil kontrak.",
+   "C": "Menjaga kepatutan dengan menunda penerimaan fasilitas hingga seluruh evaluasi kontrak selesai.",
+   "D": "Menjaga kepentingan bersama dengan mengalihkan fasilitas kepada anggota tim dinas.",
+   "E": "Menjaga transparansi dengan mencatat penerimaan fasilitas melalui mekanisme administrasi instansi."
+  },
+  "kunci": "A",
+  "pembahasan": "Hoegeng Iman Santoso dikenal sebagai tokoh yang menjunjung tinggi kejujuran dan menolak pemberian yang berkaitan dengan jabatannya. Keteladanan tersebut mencerminkan integritas, yaitu menjaga kepercayaan publik dengan tidak memanfaatkan jabatan untuk memperoleh keuntungan pribadi. Dalam kasus tersebut, hubungan persahabatan tidak menghilangkan potensi benturan kepentingan karena pemberi fasilitas pernah menjalin kontrak dengan instansi kepala dinas. Selesainya kontrak juga tidak otomatis menghapus hubungan pemberian dengan jabatan penerimanya. Opsi A paling tepat karena menjaga batas hubungan pribadi dan kedinasan dengan tidak menerima fasilitas yang berpotensi memengaruhi independensi pejabat. Opsi B menekankan objektivitas dalam penilaian, tetapi keputusan yang tidak terpengaruh belum menghilangkan persoalan penerimaan keuntungan dari mitra instansi. Opsi C menunjukkan kehati-hatian, tetapi menunda penerimaan hingga evaluasi selesai tidak menghapus potensi benturan kepentingan. Opsi D menghindari keuntungan pribadi, tetapi pengalihan fasilitas kepada anggota tim tetap tidak menyelesaikan persoalan pemberian dari pihak yang memiliki hubungan kedinasan. Opsi E mencerminkan transparansi, tetapi pencatatan secara administratif tidak otomatis menjadikan penerimaan fasilitas tersebut sesuai dengan prinsip integritas. Dalam jabatan publik, pemberian perlu dinilai berdasarkan hubungan dengan pemberi dan potensi konflik kepentingan, bukan hanya waktu atau pihak yang menikmatinya.\nJawaban: A."
+ },
+ {
+  "id": "S10-023",
+  "paket": 10,
+  "no": 23,
+  "bagian": "TWK",
+  "soal": "Ki Hadjar Dewantara dikenal hidup sederhana dengan menggunakan perabot bekas. Keteladanan ini relevan bagi kepala sekolah yang ingin mengganti perabot layak pakai, padahal buku siswa masih kurang. Sikap yang paling mencerminkan nilai kesederhanaan tersebut adalah…",
+  "opsi": {
+   "A": "Memastikan setiap pengadaan mengikuti prosedur agar penggunaan anggaran dapat dipertanggungjawabkan.",
+   "B": "Menata kembali prioritas anggaran dengan mendahulukan kebutuhan utama dalam kegiatan pendidikan.",
+   "C": "Membandingkan harga perabot dari beberapa penyedia agar pembelian lebih hemat dan efisien.",
+   "D": "Melibatkan guru dan komite sekolah dalam menyepakati rencana pengeluaran untuk fasilitas sekolah.",
+   "E": "Menyampaikan kondisi anggaran secara terbuka kepada mitra untuk menjaga kepercayaan terhadap sekolah."
+  },
+  "kunci": "B",
+  "pembahasan": "Ki Hadjar Dewantara dikenal menjunjung tinggi integritas, terutama nilai kesederhanaan dan tanggung jawab. Kebiasaannya memilih perabot bekas yang masih layak menunjukkan bahwa manfaat barang lebih penting daripada kemewahan. Keteladanan tersebut mengajarkan pentingnya membedakan kebutuhan dengan keinginan serta menghindari pemborosan. Dalam kasus tersebut, pembaruan ruang kepala sekolah bukan kebutuhan mendesak karena perabot masih baik, sedangkan buku siswa belum mencukupi. Opsi B paling tepat karena mendahulukan kebutuhan pendidikan mencerminkan kesederhanaan dan tanggung jawab dalam penggunaan anggaran. Opsi A menunjukkan kepatuhan terhadap prosedur, tetapi belum memastikan anggaran digunakan sesuai prioritas kebutuhan. Opsi C mencerminkan penghematan, tetapi membeli barang murah tetap menjadi pemborosan apabila barang lama masih layak. Opsi D menunjukkan keterbukaan dalam pengambilan keputusan, tetapi kesepakatan bersama belum tentu menghasilkan prioritas yang tepat. Opsi E mencerminkan kejujuran melalui transparansi anggaran, tetapi belum menyelesaikan persoalan kebutuhan yang harus didahulukan. Dalam konteks integritas, kesederhanaan berarti mengutamakan manfaat dan kepentingan bersama daripada kenyamanan pribadi.\nJawaban: B."
+ },
+ {
+  "id": "S10-024",
+  "paket": 10,
+  "no": 24,
+  "bagian": "TWK",
+  "soal": "Perhatikan pernyataan berikut!\n1. Menampilkan prestasi lulusan Indonesia untuk meningkatkan kepercayaan dunia industri.\n2. Mengkaji kesenjangan keterampilan lulusan berdasarkan kebutuhan dunia industri.\n3. Memperluas kerja sama perusahaan untuk meningkatkan kesempatan kerja lulusan.\n4. Mengembangkan pelatihan sesuai keterampilan yang masih perlu ditingkatkan.\n5. Mengevaluasi peningkatan kompetensi lulusan setelah mengikuti program pelatihan.\n6. Mengadakan forum motivasi untuk meningkatkan kesiapan lulusan menghadapi persaingan.\n\nKemampuan lulusan muda Indonesia dikritik karena dinilai belum sesuai kebutuhan industri. Sebagian pemuda menganggap kritik tersebut sebagai bentuk kurangnya cinta tanah air. Tindakan yang menunjukkan cinta tanah air melalui upaya perbaikan kualitas lulusan ditunjukkan oleh…",
+  "opsi": {
+   "A": "1, 2, dan 4.",
+   "B": "2, 3, dan 5.",
+   "C": "2, 4, dan 5.",
+   "D": "1, 4, dan 5.",
+   "E": "4, 5, dan 6."
+  },
+  "kunci": "C",
+  "pembahasan": "Cinta tanah air dapat diwujudkan dengan menanggapi kritik secara objektif demi kemajuan kualitas sumber daya manusia Indonesia. Dalam kasus tersebut, kritik terhadap lulusan perlu disertai upaya nyata untuk mengatasi kesenjangan keterampilan. Oleh karena itu, diperlukan evaluasi dan langkah perbaikan yang sesuai dengan kebutuhan industri. Pernyataan 2 tepat karena pengkajian keterampilan membantu mengidentifikasi kekurangan kompetensi lulusan. Pernyataan 4 tepat karena pelatihan yang sesuai kebutuhan dapat mengatasi kekurangan tersebut. Pernyataan 5 tepat karena evaluasi hasil pelatihan menunjukkan perkembangan kemampuan lulusan. Pernyataan 1 terlihat positif karena menampilkan prestasi dapat meningkatkan kepercayaan industri, tetapi belum mengatasi kesenjangan keterampilan. Pernyataan 3 juga positif karena kerja sama perusahaan memperluas kesempatan kerja. Namun, langkah tersebut belum secara langsung meningkatkan kompetensi lulusan. Pernyataan 6 menunjukkan kepedulian karena motivasi dapat meningkatkan kesiapan mental lulusan. Akan tetapi, dorongan motivasi belum cukup untuk memperbaiki kekurangan keterampilan. Dengan demikian, kritik yang membangun harus diarahkan pada peningkatan kualitas lulusan secara nyata. Pernyataan 2, 4, dan 5 paling mencerminkan cinta tanah air melalui evaluasi dan perbaikan kompetensi generasi muda.\nJawaban: C."
+ },
+ {
+  "id": "S10-025",
+  "paket": 10,
+  "no": 25,
+  "bagian": "TWK",
+  "soal": "(1) Kebakaran hutan dan lahan gambut di wilayah tropis memicu pelepasan emisi gas rumah kaca dalam skala masif yang mempercepat laju perubahan iklim global. (2) Lapisan gambut tebal di bawah permukaan tanah menyimpan cadangan karbon padat yang terbentuk melalui proses pelapukan vegetasi selama ribuan tahun. (3) Pembakaran nirsempurna pada biomassa basah melepaskan gas karbon monoksida serta senyawa metana dengan konsentrasi tinggi langsung ke atmosfer. (4) Asap pekat yang membubung tinggi terbawa sirkulasi angin lintas benua sehingga memperluas sebaran partikel aerosol penyerap radiasi termal matahari. (5) Akumulasi polutan udara tersebut menahan pantulan panas di lapisan troposfer dan mengganggu stabilitas iklim bumi secara berkepanjangan.\n\nGagasan utama paragraf di atas adalah ...",
+  "opsi": {
+   "A": "Cadangan karbon padat pada lapisan gambut tropis yang terlepas akibat proses pembakaran vegetasi basah.",
+   "B": "Pembakaran nirsempurna biomassa hutan yang menghasilkan konsentrasi gas metana dan karbon monoksida.",
+   "C": "Pelepasan emisi gas rumah kaca akibat kebakaran hutan dan gambut yang mempercepat perubahan iklim global.",
+   "D": "Peran sirkulasi angin lintas benua dalam memperluas jangkauan sebaran partikel aerosol penyerap panas.",
+   "E": "Tertahannya pantulan radiasi termal matahari di atmosfer bumi akibat akumulasi asap pekat kebakaran."
+  },
+  "kunci": "C",
+  "pembahasan": "Paragraf ini kalimat utama berada di awal paragraf (kalimat 1). Kalimat tersebut menyatakan pernyataan umum bahwa kebakaran hutan dan lahan gambut memicu emisi gas rumah kaca masif yang mempercepat perubahan iklim global. Kalimat (2) hingga (5) merupakan kalimat penjelas yang menguraikan mekanisme pelepasan karbon, jenis gas yang dihasilkan, jalur penyebaran asap, serta proses penahanan panas di atmosfer.\nJawaban: C"
+ },
+ {
+  "id": "S10-026",
+  "paket": 10,
+  "no": 26,
+  "bagian": "TWK",
+  "soal": "(1) Tumpukan busana berbahan serat sintetis tak terpakai di tempat pemrosesan akhir membutuhkan waktu ratusan tahun agar dapat terurai secara alami oleh tanah. (2) Pelepasan miliaran partikel mikroplastik saat pencucian limbah pakaian sintetis meracuni biota perairan serta merusak keseimbangan rantai makanan laut. (3) Rembesan zat pewarna sintetis dari buangan garmen pabrik mencemari sumber air tanah dan menurunkan derajat kesehatan warga di kawasan bantaran sungai. (4) Pembusukan gunungan sisa serat pakaian organik di ruang terbuka menghasilkan emisi gas metana yang memperburuk kualitas udara kawasan permukiman. (5) Lonjakan volume timbunan residu tekstil yang dibuang setiap pergantian tren mode membebani kapasitas operasional dan anggaran kebersihan pemerintah daerah. (6) Akumulasi limbah pakaian bekas konsumsi masyarakat memicu rentetan krisis ekologis dan beban tata kelola lingkungan yang kian mencemaskan.\n\nKalimat utama paragraf di atas ditunjukkan pada nomor ...",
+  "opsi": {
+   "A": "(1)",
+   "B": "(2)",
+   "C": "(4)",
+   "D": "(5)",
+   "E": "(6)"
+  },
+  "kunci": "E",
+  "pembahasan": "Paragraf ini dibangun dengan memaparkan premis-premis khusus terlebih dahulu sebelum ditutup dengan pernyataan umum di akhir paragraf. Kalimat (1) sampai (5) merupakan kalimat penjelas (khusus) yang memerinci titik kerusakan lingkungan dan beban biaya secara sektoral: tanah (kalimat 1), biota perairan (kalimat 2), air tanah (kalimat 3), kualitas udara (kalimat 4), dan beban APBD/anggaran kebersihan (kalimat 5). Kalimat (6) merupakan kalimat utama (umum) karena memayungi seluruh rincian tersebut ke dalam dua pilar pokok: \"rentetan krisis ekologis\" (mencakup tanah, air, laut, udara) dan \"beban tata kelola lingkungan\" (mencakup kapasitas TPA dan anggaran dinas kebersihan).\nJawaban: E"
+ },
+ {
+  "id": "S10-027",
+  "paket": 10,
+  "no": 27,
+  "bagian": "TWK",
+  "soal": "(1) Anomali iklim global menurunkan produktivitas komoditas pangan pokok akibat pergeseran kalender tanam dan cuaca ekstrem yang sulit diprediksi. (2) Keterbatasan ketersediaan lahan pertanian subur mempersempit peluang ekstensifikasi konvensional guna mengimbangi laju pertumbuhan populasi penduduk. (3) Pemanfaatan teknologi pertanian presisi berbasis sensor tanah dan pemantauan satelit mampu meningkatkan efisiensi input pupuk serta air irigasi secara terukur. (4) Biaya modal pengadaan perangkat teknologi mutakhir tersebut masih berada di luar jangkauan kemampuan mayoritas petani kecil di pedesaan. (5) Kesiapan pendampingan teknis dan skema pembiayaan terjangkau menjadi prasyarat krusial agar transformasi teknologi agrikultur dapat diterapkan secara massal.\n\nKesimpulan yang paling tepat berdasarkan paragraf di atas adalah ...",
+  "opsi": {
+   "A": "Keberhasilan teknologi presisi menjaga stabilitas pangan bergantung pada fasilitasi akses bagi petani kecil.",
+   "B": "Keberhasilan teknologi presisi memitigasi krisis iklim menuntut penghentian total metode tanam konvensional.",
+   "C": "Keberhasilan teknologi presisi menaikkan produksi pangan otomatis menuntaskan defisit lahan pertanian subur.",
+   "D": "Keberhasilan teknologi presisi di sektor pertanian bertumpu pada kesiapan modal mandiri kelompok petani kecil.",
+   "E": "Keberhasilan teknologi presisi mempertahankan ketahanan pangan mensyaratkan percepatan ekstensifikasi lahan."
+  },
+  "kunci": "A",
+  "pembahasan": "Kesimpulan yang sah harus menyintesis premis masalah (krisis iklim dan sempitnya lahan), premis solusi (pertanian presisi), serta prasyarat keberhasilannya (bantuan teknis dan biaya bagi petani kecil). Opsi A tepat karena memadukan fungsi teknologi presisi terhadap pangan dengan syarat keterjangkauan bagi petani kecil.\nJawaban: A"
+ },
+ {
+  "id": "S10-028",
+  "paket": 10,
+  "no": 28,
+  "bagian": "TWK",
+  "soal": "Restorasi naskah kuno nusantara memerlukan metode pembersihan serat kertas yang presisi guna menghindari kerapuhan fisik dokumen. Tim filolog melakukan serangkaian pengujian laboratorium untuk membuktikan bahwa manuskrip keagamaan abad ke-16 tersebut benar-benar otentik dan bukan karya reproduksi modern. Melalui pengamatan terhadap karakteristik tinta berbahan alami, para peneliti membedah usia tulisan tangan dengan akurasi tinggi. Hasil analisis spektroskopi kemudian dipadukan dengan telaah linguistik perbandingan naskah sejenis di kawasan Asia Tenggara. Tahap sintesis data filologis ini diharapkan mampu merekonstruksi dinamika transmisi keilmuan masa lampau secara tepercaya.\n\nBerdasarkan paragraf di atas, kata bercetak tebal yang penulisannya tidak baku adalah ...",
+  "opsi": {
+   "A": "Metode",
+   "B": "Otentik",
+   "C": "Karakteristik",
+   "D": "Analisis",
+   "E": "Sintesis"
+  },
+  "kunci": "B",
+  "pembahasan": "Kata bercetak tebal yang penulisannya salah adalah otentik. Berdasarkan Kamus Besar Bahasa Indonesia (KBBI), kata otentik merupakan bentuk tidak baku. Kata serapan yang baku bahasa Inggris (authentic) diserap ke dalam bahasa Indonesia menjadi autentik yang bermakna asli, sah, atau dapat dipercaya.\nJawaban: B"
+ },
+ {
+  "id": "S10-029",
+  "paket": 10,
+  "no": 29,
+  "bagian": "TWK",
+  "soal": "(1) Sistem transportasi publik berbasis rel perkotaan terbukti mampu memangkas durasi perjalanan komuter secara terukur. (2) Integrasi antarmoda transportasi di kawasan stasiun transit dapat mengurangi ketergantungan masyarakat pada penggunaan kendaraan pribadi. (3) Dalam studi kelayakan infrastruktur perkotaan mengungkapkan bahwa tata kelola ruang terpadu meningkatkan aksesibilitas warga. (4) Penerapan tarif terintegrasi berbasis tiket digital memudahkan perpindahan antarlini angkutan umum tanpa biaya tambahan. (5) Peningkatan kualitas fasilitas pejalan kaki di sekitar stasiun mendorong mobilitas aktif masyarakat dalam kehidupan sehari-hari.\n\nKalimat yang tidak efektif pada teks di atas ditunjukkan oleh nomor ...",
+  "opsi": {
+   "A": "(1)",
+   "B": "(2)",
+   "C": "(3)",
+   "D": "(4)",
+   "E": "(5)"
+  },
+  "kunci": "C",
+  "pembahasan": "Kalimat (3) tidak efektif karena kehilangan subjek akibat penempatan preposisi di awal kalimat yang dipadukan dengan kata kerja transitif. Kalimat (3) yaitu “Dalam studi kelayakan infrastruktur perkotaan” = Keterangan (K), “mengungkapkan” = Predikat (P), “bahwa tata kelola ruang terpadu meningkatkan aksesibilitas warga” = Objek (O). Kalimat ini tidak memiliki unsur Subjek (S) karena kata dalam mengaburkan kedudukan nomina studi kelayakan.\nJawaban: C"
+ },
+ {
+  "id": "S10-030",
+  "paket": 10,
+  "no": 30,
+  "bagian": "TWK",
+  "soal": "(1) Penerapan teknologi kecerdasan buatan dalam sistem diagnosis medis mulai diadopsi oleh sejumlah rumah sakit rujukan di kota-kota besar. (2) Algoritma pemelajaran mesin tersebut terbukti mampu mempercepat analisis citra radiologi dan mendeteksi anomali sel secara presisi. (3) Pemanfaatan perangkat lunak mutakhir berbasis komputasi awan di berbagai fasilitas kesehatan daerah, membutuhkan infrastruktur jaringan internet pita lebar yang stabil. (4) Selain itu, dokter penanggung jawab tetap memegang wewenang penuh dalam menentukan rekomendasi terapi lanjutan bagi pasien. (5) Oleh sebab itu, integrasi teknologi canggih ini diposisikan murni sebagai sarana penunjang klinis, bukan sebagai pengganti peran tenaga medis.\n\nPenggunaan tanda baca yang salah pada teks di atas ditunjukkan pada kalimat nomor ...",
+  "opsi": {
+   "A": "(1)",
+   "B": "(2)",
+   "C": "(3)",
+   "D": "(4)",
+   "E": "(5)"
+  },
+  "kunci": "C",
+  "pembahasan": "Kesalahan tanda baca terdapat pada kalimat (3), yaitu penyisipan tanda koma (,) sebelum kata membutuhkan. Pola Struktur Kalimat (3) yaitu “Pemanfaatan perangkat lunak mutakhir berbasis komputasi awan di berbagai fasilitas kesehatan daerah” = Subjek (S), “membutuhkan” = Predikat (P), “infrastruktur jaringan internet pita lebar yang stabil” = Objek (O). Tanda koma tidak boleh digunakan untuk memisahkan unsur Subjek dan Predikat dalam struktur klausa tunggal, sekalipun subjeknya berupa frasa nomina yang sangat panjang.\nJawaban: C"
+ },
+ {
+  "id": "S10-031",
+  "paket": 10,
+  "no": 31,
+  "bagian": "TIU",
+  "soal": "REPLIKA : TIRUAN = ...",
+  "opsi": {
+   "A": "Kronologi : Peristiwa",
+   "B": "Hipotesis : Pengujian",
+   "C": "Kendala : Hambatan",
+   "D": "Prototipe : Produksi",
+   "E": "Arsip : Penyimpanan"
+  },
+  "kunci": "C",
+  "pembahasan": "Replika dan tiruan memiliki hubungan persamaan makna. Hubungan yang sama terdapat pada kendala dan hambatan, yaitu sesuatu yang menghalangi kelancaran suatu kegiatan.\nJawaban: C"
+ },
+ {
+  "id": "S10-032",
+  "paket": 10,
+  "no": 32,
+  "bagian": "TIU",
+  "soal": "Infeksi virus menimbulkan demam dan batuk.\nHubungan objek pada kalimat tersebut sama dengan...",
+  "opsi": {
+   "A": "Gigitan nyamuk menyebabkan gatal dan bentol.",
+   "B": "Kecelakaan jalan melibatkan mobil dan motor.",
+   "C": "Resep dokter berisi sirup dan kapsul.",
+   "D": "Cuaca dingin memerlukan jaket dan selimut.",
+   "E": "Olahraga pagi membutuhkan sepatu dan kaus."
+  },
+  "kunci": "A",
+  "pembahasan": "Demam dan batuk merupakan dua gejala atau reaksi tubuh yang ditimbulkan oleh infeksi virus. Hal yang sama terdapat pada gatal dan bentol yang merupakan dua gejala atau reaksi tubuh yang ditimbulkan oleh gigitan nyamuk.\nJawaban: A"
+ },
+ {
+  "id": "S10-033",
+  "paket": 10,
+  "no": 33,
+  "bagian": "TIU",
+  "soal": "Penggunaan teknologi digital dalam pembelajaran dapat meningkatkan pemahaman siswa karena menyediakan akses terhadap berbagai sumber informasi dan media pembelajaran interaktif. Oleh karena itu, semakin sering siswa menggunakan teknologi digital dalam pembelajaran, semakin tinggi tingkat pemahaman mereka.\n\nManakah pernyataan yang MEMPERLEMAH argumen di atas?",
+  "opsi": {
+   "A": "Teknologi digital dapat membantu siswa memperoleh informasi dengan lebih cepat.",
+   "B": "Banyak sekolah mulai menyediakan fasilitas komputer dan akses internet.",
+   "C": "Media pembelajaran interaktif dapat membuat kegiatan belajar lebih menarik.",
+   "D": "Beberapa siswa lebih menyukai pembelajaran menggunakan buku cetak.",
+   "E": "Penggunaan teknologi digital secara berlebihan dapat mengurangi konsentrasi siswa sehingga menghambat pemahaman materi."
+  },
+  "kunci": "E",
+  "pembahasan": "Jawaban yang tepat adalah E. Hal ini karena pernyataan tersebut memperlemah argumen bahwa semakin sering siswa menggunakan teknologi digital dalam pembelajaran, semakin tinggi tingkat pemahaman mereka. Penggunaan teknologi digital secara berlebihan justru dapat mengurangi konsentrasi siswa sehingga menghambat pemahaman materi. Dengan demikian, penggunaan teknologi digital yang semakin sering tidak selalu berbanding lurus dengan peningkatan pemahaman siswa. Oleh karena itu, pilihan E merupakan pernyataan yang paling tepat untuk memperlemah argumen tersebut.\nJawaban: E"
+ },
+ {
+  "id": "S10-034",
+  "paket": 10,
+  "no": 34,
+  "bagian": "TIU",
+  "soal": "Semua pasien yang menjalani pemeriksaan rutin mendapatkan pemantauan kesehatan. Semua pasien yang mendapatkan pemantauan kesehatan memperoleh catatan perkembangan kondisi tubuh.\n\nKesimpulan:\n1. Beberapa pasien yang tidak memperoleh catatan perkembangan kondisi tubuh menjalani pemeriksaan rutin.\n2. Semua pasien yang menjalani pemeriksaan rutin memperoleh catatan perkembangan kondisi tubuh.",
+  "opsi": {
+   "A": "Hanya kesimpulan (1) yang tepat.",
+   "B": "Hanya kesimpulan (2) yang tepat.",
+   "C": "Kesimpulan (1) dan (2) tidak relevan.",
+   "D": "Kesimpulan (1) saja atau (2) saja tepat.",
+   "E": "Baik kesimpulan (1) maupun (2) tidak ada yang tepat."
+  },
+  "kunci": "B",
+  "pembahasan": "Berdasarkan pernyataan pertama, semua pasien yang menjalani pemeriksaan rutin pasti mendapatkan pemantauan kesehatan. Selanjutnya, berdasarkan pernyataan kedua, semua pasien yang mendapatkan pemantauan kesehatan pasti memperoleh catatan perkembangan kondisi tubuh. Dengan demikian, dapat disimpulkan bahwa semua pasien yang menjalani pemeriksaan rutin memperoleh catatan perkembangan kondisi tubuh, sehingga kesimpulan (2) tepat. Sementara itu, kesimpulan (1) tidak tepat karena bertentangan dengan informasi dalam pernyataan, yaitu pasien yang menjalani pemeriksaan rutin justru dipastikan memperoleh catatan perkembangan kondisi tubuh. Oleh karena itu, jawaban yang benar adalah B, hanya kesimpulan (2) yang tepat.\nJawaban: B"
+ },
+ {
+  "id": "S10-035",
+  "paket": 10,
+  "no": 35,
+  "bagian": "TIU",
+  "soal": "Semua daerah yang memiliki ruang terbuka hijau yang luas memiliki kualitas udara yang lebih baik. Semua daerah yang memiliki kualitas udara yang lebih baik memberikan lingkungan yang nyaman bagi masyarakat.\n\nKesimpulan dari kedua premis di atas adalah ...",
+  "opsi": {
+   "A": "Semua daerah yang memberikan lingkungan nyaman memiliki ruang terbuka hijau yang luas.",
+   "B": "Semua daerah yang memiliki ruang terbuka hijau yang luas memberikan lingkungan yang nyaman bagi masyarakat.",
+   "C": "Sebagian daerah yang memiliki ruang terbuka hijau tidak memiliki kualitas udara yang baik.",
+   "D": "Semua daerah yang memiliki kualitas udara baik tidak memiliki ruang terbuka hijau.",
+   "E": "Tidak ada daerah yang memiliki ruang terbuka hijau memberikan lingkungan nyaman."
+  },
+  "kunci": "B",
+  "pembahasan": "Berdasarkan premis pertama, semua daerah yang memiliki ruang terbuka hijau yang luas pasti memiliki kualitas udara yang lebih baik. Selanjutnya, berdasarkan premis kedua, semua daerah yang memiliki kualitas udara yang lebih baik pasti memberikan lingkungan yang nyaman bagi masyarakat. Dengan demikian, dapat disimpulkan bahwa semua daerah yang memiliki ruang terbuka hijau yang luas memberikan lingkungan yang nyaman bagi masyarakat. Kesimpulan tersebut merupakan hubungan logis dari kedua premis yang diberikan. Oleh karena itu, jawaban yang benar adalah B, semua daerah yang memiliki ruang terbuka hijau yang luas memberikan lingkungan yang nyaman bagi masyarakat.\nJawaban: B"
+ },
+ {
+  "id": "S10-036",
+  "paket": 10,
+  "no": 36,
+  "bagian": "TIU",
+  "soal": "Argumen 1: Penggunaan kantong belanja yang dapat digunakan kembali dapat mengurangi sampah plastik.\nArgumen 2: Penanaman pohon di kawasan perkotaan dapat membantu mengurangi suhu lingkungan.\n\nFakta di lapangan: Sebuah pusat perbelanjaan menerapkan kebijakan penggunaan tas belanja pakai ulang dan mencatat adanya penurunan jumlah kantong plastik sekali pakai yang digunakan oleh pengunjung.\n\nSimpulan mengenai fakta tersebut adalah ...",
+  "opsi": {
+   "A": "Memperkuat argumen 1.",
+   "B": "Memperkuat argumen 2.",
+   "C": "Memperlemah argumen 1.",
+   "D": "Memperlemah argumen 2.",
+   "E": "Fakta tidak relevan dengan argumen 1 maupun 2."
+  },
+  "kunci": "A",
+  "pembahasan": "Fakta di lapangan menunjukkan bahwa penerapan kebijakan penggunaan tas belanja pakai ulang di sebuah pusat perbelanjaan diikuti oleh penurunan jumlah kantong plastik sekali pakai yang digunakan oleh pengunjung. Hal tersebut membuktikan bahwa penggunaan kantong belanja yang dapat digunakan kembali dapat membantu mengurangi penggunaan plastik sekali pakai sehingga berpotensi mengurangi jumlah sampah plastik. Dengan demikian, fakta tersebut mendukung pernyataan pada argumen 1. Oleh karena itu, jawaban yang benar adalah A, memperkuat argumen 1.\nJawaban: A"
+ },
+ {
+  "id": "S10-037",
+  "paket": 10,
+  "no": 37,
+  "bagian": "TIU",
+  "soal": "Hasil dari $4\\frac{1}{3}+6\\frac{10}{15}-18\\times \\frac{1}{6}$ adalah ...",
+  "opsi": {
+   "A": "5",
+   "B": "7",
+   "C": "8",
+   "D": "9",
+   "E": "11"
+  },
+  "kunci": "C",
+  "pembahasan": "$4\\frac{1}{3}=4+\\frac{1}{3}$\n$6\\frac{10}{15}\\ =6+\\frac{10}{15}$\n$= 6+\\frac{2}{3}$\nSehingga penyelesaiannya menjadi\n$4\\frac{1}{3}+6\\frac{10}{15}-18\\times \\frac{1}{6}$ = $4+\\frac{1}{3}+6+\\frac{2}{3}-\\cancel{18}\\times \\frac{1}{\\cancel6}$\n= $10+\\frac{3}{3}-3$\n= 7 + 1\n= 8\nJawaban: C"
+ },
+ {
+  "id": "S10-038",
+  "paket": 10,
+  "no": 38,
+  "bagian": "TIU",
+  "soal": "Estimasi terdekat dari hasil perhitungan $\\frac{683\\times 54}{23}$ berada pada nilai ....",
+  "opsi": {
+   "A": "1.000",
+   "B": "1.200",
+   "C": "1.400",
+   "D": "1.600",
+   "E": "1.800"
+  },
+  "kunci": "D",
+  "pembahasan": "$\\frac{683\\times 54}{23}$\nGunakan pendekatan:\nKarena: 23 × 30 = 690, maka:\n$\\frac{683}{23}$ $\\approx$ 29,7 (mendekati 30)\nSehingga:\n$\\frac{683\\times 54}{23}$ $\\approx$ 30 × 54\n$\\approx$ 1.620\n\nCek lebih teliti: 683 × 54 = $\\frac{36.882}{23}$ $\\approx$ 1.603,6\nNilai yang paling mendekati adalah 1.600.\nJawaban: D"
+ },
+ {
+  "id": "S10-039",
+  "paket": 10,
+  "no": 39,
+  "bagian": "TIU",
+  "soal": "Perhatikan tabel berikut.\n\nNilai suku ke-44 adalah ....",
+  "opsi": {
+   "A": "132",
+   "B": "136",
+   "C": "139",
+   "D": "140",
+   "E": "144"
+  },
+  "kunci": "B",
+  "pembahasan": "Perhatikan hubungan antara nomor suku ($n$) dan nilainya:\nSuku ke-2 → 3(2) + 4 = 10\nSuku ke-5 → 3(5) + 4 = 19\nSuku ke-9 → 3(9) + 4 = 31\nSuku ke-14 → 3(14) + 4 = 46\nSuku ke-20 → 3(20) + 4 = 64\nSuku ke-27 → 3(27) + 4 = 85\nSuku ke-35 → 3(35) + 4 = 109\n\nJadi, polanya adalah $U_{n}=3n+4$\nMaka untuk suku ke-44:\n$U_{44}$ = 3(44) + 4\n= 132 + 4\n= 136\nJawaban: B",
+  "gambar": [
+   "/soal-img/6bf4cd5b2db64349a63361f2aed27544.png"
+  ]
+ },
+ {
+  "id": "S10-040",
+  "paket": 10,
+  "no": 40,
+  "bagian": "TIU",
+  "soal": "Perhatikan pola bilangan pada tabel di bawah ini!\n\nNilai yang tepat untuk mengisi tanda tanya (?) adalah ....",
+  "opsi": {
+   "A": "132",
+   "B": "143",
+   "C": "154",
+   "D": "165",
+   "E": "176"
+  },
+  "kunci": "D",
+  "pembahasan": "Perhatikan bilangan pada setiap baris. Bilangan pada kolom B diperoleh dari bilangan pada kolom A yang dikuadratkan, lalu dijumlahkan dengan empat kali bilangan pada kolom A.\n\nMaka, nilai yang tepat untuk mengisi tanda tanya (?) adalah 165.\nJawaban: D",
+  "gambar": [
+   "/soal-img/ca1a1d9ffe0c4391bfdf811d5b4dd6be.png"
+  ],
+  "gambar_pembahasan": [
+   "/soal-img/53b923fadc4b47f49cd1bb5a35fb70d4.png"
+  ]
+ },
+ {
+  "id": "S10-041",
+  "paket": 10,
+  "no": 41,
+  "bagian": "TIU",
+  "soal": "Perhatikan pola bilangan pada tabel berikut!\n\nNilai $x$ yang tepat adalah ....",
+  "opsi": {
+   "A": "39",
+   "B": "45",
+   "C": "48",
+   "D": "54",
+   "E": "69"
+  },
+  "kunci": "A",
+  "pembahasan": "Amati pola pada setiap baris. Angka pada kolom ketiga diperoleh dari:\n(angka pertama × angka kedua) − (angka pertama + angka kedua)\nBaris kedua:\n8 × 5 − (8 + 5) = 40 − 13\n= 27\n\nBaris ketiga:\n7 × 12 − (7 + 12) = 84 − 19\n= 65\n\nMaka pada baris pertama:\n$x$ = 6 × 9 − (6 + 9)\n= 54 − 15\n= 39\nJadi, $x$ = 39.\nJawaban: A",
+  "gambar": [
+   "/soal-img/29cd44958bd741ebaa495dcf549d27f2.png"
+  ]
+ },
+ {
+  "id": "S10-042",
+  "paket": 10,
+  "no": 42,
+  "bagian": "TIU",
+  "soal": "Sebuah pabrik minuman mengemas botol ke dalam beberapa kardus secara merata. Pasangan pembagian yang menghasilkan jumlah botol pada setiap kardus yang sama adalah ....",
+  "opsi": {
+   "A": "1.260 ÷ 28 sama dengan 1.380 ÷ 30",
+   "B": "1.152 ÷ 24 sama dengan 1.536 ÷ 32",
+   "C": "1.350 ÷ 25 sama dengan 1.820 ÷ 35",
+   "D": "1.440 ÷ 32 sama dengan 1.715 ÷ 35",
+   "E": "1.296 ÷ 27 sama dengan 1.564 ÷ 34"
+  },
+  "kunci": "B",
+  "pembahasan": "Jumlah botol per kardus ditentukan dengan membagi jumlah botol dengan jumlah kardus. Pilihan yang tepat adalah pasangan yang menghasilkan nilai pembagian yang sama.\nA. 1.260 ÷ 28 = 45, sedangkan 1.380 ÷ 30 = 46 → tidak sama\nB. 1.152 ÷ 24 = 48, sedangkan 1.536 ÷ 32 = 48 → sama\nC. 1.350 ÷ 25 = 54, sedangkan 1.820 ÷ 35 = 52 → tidak sama\nD. 1.440 ÷ 32 = 45, sedangkan 1.715 ÷ 35 = 49 → tidak sama\nE. 1.296 ÷ 27 = 48, sedangkan 1.564 ÷ 34 = 46 → tidak sama\nJawaban: B"
+ },
+ {
+  "id": "S10-043",
+  "paket": 10,
+  "no": 43,
+  "bagian": "TIU",
+  "soal": "Panitia seminar menata kursi dalam beberapa baris dengan jumlah kursi yang sama pada setiap baris. Pasangan susunan yang menghasilkan total kursi yang sama adalah ....",
+  "opsi": {
+   "A": "24 × 45 sama dengan 30 × 35",
+   "B": "28 × 36 sama dengan 32 × 30",
+   "C": "36 × 35 sama dengan 42 × 30",
+   "D": "27 × 48 sama dengan 32 × 40",
+   "E": "45 × 32 sama dengan 36 × 42"
+  },
+  "kunci": "C",
+  "pembahasan": "Total kursi ditentukan dengan mengalikan banyak baris dengan banyak kursi per baris. Pilihan yang tepat adalah pasangan perkalian yang menghasilkan nilai yang sama.\nA. 24 × 45 = 1.080, sedangkan 30 × 35 = 1.050 → tidak sama\nB. 28 × 36 = 1.008, sedangkan 32 × 30 = 960 → tidak sama\nC. 36 × 35 = 1.260, sedangkan 42 × 30 = 1.260 → sama\nD. 27 × 48 = 1.296, sedangkan 32 × 40 = 1.280 → tidak sama\nE. 45 × 32 = 1.440, sedangkan 36 × 42 = 1.512 → tidak sama\nJawaban: C"
+ },
+ {
+  "id": "S10-044",
+  "paket": 10,
+  "no": 44,
+  "bagian": "TIU",
+  "soal": "Bagian katering membandingkan beberapa hasil perhitungan porsi makanan. Pasangan operasi yang menghasilkan nilai yang sama adalah ....",
+  "opsi": {
+   "A": "780 ÷ 13 sama dengan 12 × 6",
+   "B": "1.120 ÷ 16 sama dengan 15 × 5",
+   "C": "990 ÷ 18 sama dengan 12 × 5",
+   "D": "1.080 ÷ 15 sama dengan 9 × 8",
+   "E": "1.260 ÷ 14 sama dengan 16 × 6"
+  },
+  "kunci": "D",
+  "pembahasan": "Hitung masing-masing operasi.\nA. 780 ÷ 13 = 60, sedangkan 12 × 6 = 72 → tidak sama\nB. 1.120 ÷ 16 = 70, sedangkan 15 × 5 = 75 → tidak sama\nC. 990 ÷ 18 = 55, sedangkan 12 × 5 = 60 → tidak sama\nD. 1.080 ÷ 15 = 72, dan 9 × 8 = 72 → sama\nE. 1.260 ÷ 14 = 90, sedangkan 16 × 6 = 96 → tidak sama\nJawaban: D"
+ },
+ {
+  "id": "S10-045",
+  "paket": 10,
+  "no": 45,
+  "bagian": "TIU",
+  "soal": "Tangki bensin sebuah mobil mula-mula terisi 15% dari kapasitasnya. Setelah diisi hingga 55%, bensin yang dimasukkan adalah 20 liter. Berapa liter bensin yang harus dimasukkan jika tangki tersebut ingin diisi dari 15% hingga 90% kapasitasnya?",
+  "opsi": {
+   "A": "30 liter",
+   "B": "32,5 liter",
+   "C": "35 liter",
+   "D": "37,5 liter",
+   "E": "45 liter"
+  },
+  "kunci": "D",
+  "pembahasan": "Diketahui:\nDari 15% menjadi 55% berarti bertambah 55% − 15% = 40%\nPertambahan 40% = 20 liter\nDitanya: Dari 15% menjadi 90% berarti bertambah 90% − 15% = 75%\n\nGunakan perbandingan senilai:\n$\\frac{40\\%}{75\\%}=\\frac{20}{x}$\n$x =\\frac{20\\times 75}{40}$\n$=\\frac{1.500}{40}$\n= 37,5\nJadi, bensin yang harus dimasukkan adalah 37,5 liter.\nJawaban: D",
+  "gambar_pembahasan": [
+   "/soal-img/e188704abf4f481c9666af8494b59fa4.png"
+  ]
+ },
+ {
+  "id": "S10-046",
+  "paket": 10,
+  "no": 46,
+  "bagian": "TIU",
+  "soal": "Sebuah kolam renang dilengkapi tiga pompa, yaitu Pompa P, Pompa Q, dan Pompa R. Pompa P dapat mengisi penuh kolam dalam 4 jam, sedangkan Pompa Q dapat mengisi penuh dalam 12 jam. Sementara itu, Pompa R dapat menguras kolam yang penuh dalam 6 jam.\nMula-mula kolam dalam keadaan kosong. Pompa P, Pompa Q, dan Pompa R dinyalakan bersamaan. Berapa total waktu yang diperlukan sejak awal hingga kolam terisi penuh?",
+  "opsi": {
+   "A": "4 jam",
+   "B": "4,5 jam",
+   "C": "5 jam",
+   "D": "6 jam",
+   "E": "7 jam"
+  },
+  "kunci": "D",
+  "pembahasan": "Waktu masing-masing pompa mengisi 1 kolam penuh\nPompa P: 4 jam\nPompa Q: 12 jam\nPompa R: 6 jam (lajunya bernilai negatif karena menguras kolam)\nKetiga pompa bekerja bersamaan dengan laju gabungan:\n\n$\\frac{1}{W_{k}}=\\frac{1}{W_{P}}+\\frac{1}{W_{Q}}-\\frac{1}{W_{R}}$\n$=\\frac{1}{4}+\\frac{1}{12}-\\frac{1}{6}$\n$=\\frac{3}{12}+\\frac{1}{12}-\\frac{2}{12}$\n$=\\frac{2}{12}$\n$=\\frac{1}{6}$\nTotal waktu yang diperlukan sejak awal hingga kolam terisi penuh adalah 6 jam.\nJawaban: D"
+ },
+ {
+  "id": "S10-047",
+  "paket": 10,
+  "no": 47,
+  "bagian": "TIU",
+  "soal": "Dua kereta diuji dengan kecepatan dan waktu tempuh tertentu. Perhatikan data pada tabel berikut!\n\nPertanyaan:\nBerapa lama waktu tempuh Kereta A?\n\nPilihlah informasi yang dapat digunakan untuk menjawab pertanyaan tersebut!\n(1) Kereta A menempuh jarak yang sama dengan Kereta B.\n(2) Kereta A tiba di stasiun tujuan pukul 14.30.",
+  "opsi": {
+   "A": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
+   "B": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
+   "C": "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+   "D": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.",
+   "E": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
+  },
+  "kunci": "A",
+  "pembahasan": "Waktu tempuh diperoleh dari jarak dibagi kecepatan: $t=\\frac{s}{v}$\nPernyataan (1): Kereta A menempuh jarak yang sama dengan Kereta B.\n$s_{A}\\ =s_{B}$\n= 120 × 3\n= 360 km\n$t_{A}\\ =\\frac{360}{80}$\n= 4,5 jam\nJadi, pernyataan (1) SAJA cukup.\n\nPernyataan (2): Kereta A tiba di stasiun tujuan pukul 14.30.\nWaktu tiba tidak memberi tahu waktu berangkat maupun jarak yang ditempuh Kereta A, sehingga lama perjalanan tidak dapat ditentukan.\nJadi, pernyataan (2) SAJA tidak cukup.\nJawaban: A",
+  "gambar": [
+   "/soal-img/c749f1db3aa849c08f78c074696bb3fc.png"
+  ]
+ },
+ {
+  "id": "S10-048",
+  "paket": 10,
+  "no": 48,
+  "bagian": "TIU",
+  "soal": "Berapakah nilai dari 2$a$ + 5$b$?\nPutuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.\n(1) $a$ + $b$ = 7\n(2) 4$a$ + 10$b$ = 36",
+  "opsi": {
+   "A": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
+   "B": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
+   "C": "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+   "D": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.",
+   "E": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
+  },
+  "kunci": "B",
+  "pembahasan": "Pernyataan (1): $a$ + $b$ = 7\nDiperoleh $a$ = 7 − $b$. Substitusikan ke bentuk yang ditanyakan:\n2$a$ + 5$b$ = 2(7 − $b$) + 5$b$\n= 14 − 2$b$ + 5$b$\n= 14 + 3$b$\nKarena nilai $b$ belum diketahui, nilai 2$a$ + 5$b$ belum dapat ditentukan. Jadi, pernyataan (1) saja tidak cukup.\n\nPernyataan (2): 4$a$ + 10$b$ = 36\nKedua ruas dibagi 2, sehingga diperoleh:\n2$a$ + 5$b$ = 18\nNilai yang ditanyakan sudah pasti, yaitu 18. Jadi, pernyataan (2) saja cukup.\nDengan demikian, pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.\nJawaban: B"
+ },
+ {
+  "id": "S10-049",
+  "paket": 10,
+  "no": 49,
+  "bagian": "TIU",
+  "soal": "Sebuah kantor pos sedang menyelesaikan pekerjaan pengiriman paket. Dua tim memiliki jumlah petugas dan waktu penyelesaian yang berbeda seperti pada tabel berikut.\n\nPertanyaan Utama:\nApakah Tim Pengemasan dapat menyelesaikan pekerjaannya dalam waktu paling lama 7 hari?\n\nPilihlah informasi yang dapat digunakan untuk menjawab pertanyaan tersebut!\n(1) Tim Pengemasan terdiri atas 15 petugas dan setiap petugas memiliki kecepatan kerja yang sama dengan petugas Tim Penyortiran.\n(2) Jumlah pekerjaan kedua tim sama.",
+  "opsi": {
+   "A": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
+   "B": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
+   "C": "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+   "D": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.",
+   "E": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
+  },
+  "kunci": "C",
+  "pembahasan": "Diketahui Tim Penyortiran terdiri atas 12 petugas dan dapat menyelesaikan pekerjaan dalam 10 hari.\nPernyataan (1): Jumlah petugas dan kecepatan kerja Tim Pengemasan diketahui, tetapi belum diketahui apakah jumlah pekerjaannya sama dengan Tim Penyortiran. Jika jumlah pekerjaannya berbeda, waktu penyelesaiannya juga berbeda.\nJadi, pernyataan (1) saja tidak cukup.\n\nPernyataan (2): Jumlah pekerjaan kedua tim sama, tetapi jumlah petugas Tim Pengemasan dan kecepatan kerjanya belum diketahui.\nJadi, pernyataan (2) saja tidak cukup.\n\nPernyataan (1) dan (2) bersama-sama:\n\nJumlah pekerjaan sama dan kecepatan tiap petugas sama, sehingga digunakan perbandingan berbalik nilai:\n$t\\ =\\frac{12\\times 10}{15}$\n$=\\frac{120}{15}$\n= 8 hari\nKarena 8 > 7, Tim Pengemasan tidak dapat menyelesaikan pekerjaan dalam waktu paling lama 7 hari.\nPertanyaan dapat dijawab dengan pasti, sehingga pernyataan (1) dan (2) bersama-sama cukup.\nJawaban: C",
+  "gambar": [
+   "/soal-img/a1226620abcc4a249f7ee76ee77fb2ca.png"
+  ],
+  "gambar_pembahasan": [
+   "/soal-img/fb2dfdcc25704710826f20db26ee2826.png"
+  ]
+ },
+ {
+  "id": "S10-050",
+  "paket": 10,
+  "no": 50,
+  "bagian": "TIU",
+  "soal": "Sebuah gudang ekspedisi menggunakan sejumlah robot penyortir dengan kemampuan kerja yang sama untuk memilah paket. Jika jumlah robot ditambah 5 unit, apakah seluruh paket dapat disortir dalam waktu kurang dari 10 jam?\n\nPilihlah informasi yang dapat digunakan untuk menjawab pertanyaan tersebut!\n(1) Saat ini gudang menggunakan 15 robot penyortir yang dapat menyelesaikan penyortiran seluruh paket dalam waktu 16 jam.\n(2) Terdapat 4.800 paket yang harus disortir.",
+  "opsi": {
+   "A": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
+   "B": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
+   "C": "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+   "D": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.",
+   "E": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
+  },
+  "kunci": "A",
+  "pembahasan": "Pernyataan (1):\nSaat ini terdapat 15 robot yang menyelesaikan pekerjaan dalam 16 jam. Jika ditambah 5 robot, maka:\n\nSemakin banyak robot, waktu yang dibutuhkan semakin sedikit, sehingga digunakan perbandingan berbalik nilai:\n$x\\ =\\frac{15\\times 16}{20}$\n$=\\frac{240}{20}$\n= 12 jam\nKarena 12 > 10, seluruh paket tidak dapat disortir dalam waktu kurang dari 10 jam.\nPertanyaan dapat dijawab dengan pasti, sehingga pernyataan (1) saja cukup.\n\nPernyataan (2):\nInformasi ini hanya menunjukkan jumlah paket, tanpa informasi jumlah robot, kapasitas, maupun waktu kerja.\nPernyataan (2) saja tidak cukup.\nSehingga, pernyataan (1) SAJA cukup, sedangkan pernyataan (2) SAJA tidak cukup.\nJawaban: A",
+  "gambar_pembahasan": [
+   "/soal-img/d97b6744024947e29817694487006678.png"
+  ]
+ },
+ {
+  "id": "S10-051",
+  "paket": 10,
+  "no": 51,
+  "bagian": "TIU",
+  "soal": "Panitia seminar nasional sedang menyusun rencana anggaran perjalanan narasumber. Dua komponen yang dicatat adalah biaya transportasi dan akomodasi.\n\nPertanyaan Utama:\nBerapakah jumlah anggaran Transportasi dan Akomodasi?\n\nPilihlah informasi yang dapat digunakan untuk menjawab pertanyaan tersebut!\n(1) Anggaran Akomodasi sebesar Rp8.500.000,00.\n(2) Anggaran Transportasi 40% lebih kecil daripada anggaran Akomodasi.",
+  "opsi": {
+   "A": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
+   "B": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
+   "C": "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+   "D": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.",
+   "E": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
+  },
+  "kunci": "C",
+  "pembahasan": "Nilai yang ditanya: total anggaran Transportasi dan Akomodasi ($x$ + $y$).\n\nPernyataan (1):\nAnggaran Akomodasi sebesar Rp8.500.000,00, tetapi anggaran Transportasi belum diketahui. Jadi, total anggaran belum dapat ditentukan.\nPernyataan (1) saja tidak cukup.\n\nPernyataan (2):\nAnggaran Transportasi 40% lebih kecil daripada anggaran Akomodasi, sehingga:\n\nTransportasi = (100% − 40%) × Akomodasi\n= 60% × Akomodasi\nNamun, nilai Akomodasi belum diketahui. Jadi, total anggaran belum dapat ditentukan.\nPernyataan (2) saja tidak cukup.\n\nPernyataan (1) dan (2) bersama-sama:\nTransportasi = 60% × Rp8.500.000\n= Rp5.100.000\nTotal anggaran = Rp8.500.000 + Rp5.100.000\n= Rp13.600.000\nJadi, kedua pernyataan bersama-sama cukup untuk menentukan total anggaran.\nJawaban: C",
+  "gambar": [
+   "/soal-img/532c567e2507403b9a66105d5da1cb35.png"
+  ]
+ },
+ {
+  "id": "S10-052",
+  "paket": 10,
+  "no": 52,
+  "bagian": "TIU",
+  "soal": "Sebuah tangki penampungan air dapat diisi menggunakan beberapa pompa. Setiap pompa memiliki debit yang sama. Data pengisian Tangki A dan Tangki B ditunjukkan pada tabel berikut.\n\nPertanyaan Utama:\nApakah Tangki B dapat terisi penuh dalam waktu kurang dari 20 menit?\n\nPilihlah informasi yang dapat digunakan untuk menjawab pertanyaan tersebut!\n(1) Tangki B diisi menggunakan 6 pompa.\n(2) Kapasitas Tangki A dan Tangki B sama.",
+  "opsi": {
+   "A": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
+   "B": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
+   "C": "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+   "D": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.",
+   "E": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
+  },
+  "kunci": "C",
+  "pembahasan": "Yang ditanyakan: Apakah Tangki B dapat terisi penuh dalam waktu kurang dari 20 menit ($t<20$)?\n\nPernyataan (1): Tangki B diisi menggunakan 6 pompa.\nNamun, belum diketahui apakah kapasitas Tangki B sama dengan Tangki A, sehingga waktu pengisian Tangki B belum dapat ditentukan.\nPernyataan (1) saja tidak cukup.\n\nPernyataan (2): Kapasitas Tangki A dan Tangki B sama.\nNamun, jumlah pompa untuk Tangki B belum diketahui, sehingga waktu pengisian Tangki B belum dapat ditentukan.\nPernyataan (2) saja tidak cukup.\n\nPernyataan (1) dan (2) bersama-sama:\nKarena debit setiap pompa sama dan kapasitas kedua tangki sama, digunakan perbandingan berbalik nilai:\n\n4 × 30 = 6 × $t$\n120 = 6$t$\n\n$t$ = 20 menit\nWaktu pengisian Tangki B tepat 20 menit, sehingga tidak kurang dari 20 menit. Artinya, Tangki B tidak dapat terisi penuh dalam waktu kurang dari 20 menit.\nPertanyaan dapat dijawab dengan pasti (jawabannya “tidak”), sehingga kedua pernyataan harus digunakan bersama-sama.\nJawaban: C",
+  "gambar": [
+   "/soal-img/62335ec32c8148d1a9a71297926277d6.png"
+  ]
+ },
+ {
+  "id": "S10-053",
+  "paket": 10,
+  "no": 53,
+  "bagian": "TIU",
+  "soal": "Dalam sebuah lomba presentasi, lima tim akan tampil secara bergiliran. Setiap tim membawakan bidang sebagai berikut.\n\nUrutan penampilan mengikuti ketentuan berikut.\n(1) Tim pada urutan ketiga dan kelima membawakan bidang yang sama.\n(2) Tim Camar tampil pada urutan ketiga.\n(3) Tim Merpati tampil tepat setelah Tim Elang, sedangkan Tim Kenari tampil sebelum Tim Rajawali.\nUrutan penampilan tim yang tepat adalah ....",
+  "opsi": {
+   "A": "Rajawali – Kenari – Camar – Elang – Merpati",
+   "B": "Kenari – Rajawali – Camar – Merpati – Elang",
+   "C": "Kenari – Elang – Camar – Rajawali – Merpati",
+   "D": "Kenari – Rajawali – Camar – Elang – Merpati",
+   "E": "Kenari – Rajawali – Merpati – Elang – Camar"
+  },
+  "kunci": "D",
+  "pembahasan": "• Tim Camar tampil pada urutan ketiga dan membawakan bidang Seni. Karena tim pada urutan ketiga dan kelima harus membawakan bidang yang sama, urutan kelima juga harus ditempati tim bidang Seni.\n• Tim bidang Seni selain Camar adalah Merpati, sehingga Merpati tampil pada urutan kelima.\n• Merpati tampil tepat setelah Elang, maka Elang tampil pada urutan keempat.\n• Tersisa Kenari dan Rajawali untuk urutan pertama dan kedua. Karena Kenari tampil sebelum Rajawali,\nKenari berada pada urutan pertama dan Rajawali pada urutan kedua.\nJadi, urutannya adalah:\n\nKenari – Rajawali – Camar – Elang – Merpati\nJawaban: D",
+  "gambar": [
+   "/soal-img/a3aa0fbb167645f9a8a05d7b61ef4700.png"
+  ],
+  "gambar_pembahasan": [
+   "/soal-img/5d78b510750c47808e2f8f8d968e038d.png"
+  ]
+ },
+ {
+  "id": "S10-054",
+  "paket": 10,
+  "no": 54,
+  "bagian": "TIU",
+  "soal": "Enam pegawai, yaitu Rina, Bayu, Citra, Dimas, Eka, dan Fajar, duduk mengelilingi sebuah meja bundar dengan posisi menghadap ke tengah.\nDiketahui bahwa:\n(1) Bayu duduk berhadapan dengan Eka.\n(2) Citra duduk tepat di antara Eka dan Fajar.\nJika Rina duduk tepat di sebelah kiri Bayu, pernyataan berikut yang benar adalah ....",
+  "opsi": {
+   "A": "Dimas duduk berhadapan dengan Bayu.",
+   "B": "Fajar duduk bersebelahan dengan Eka.",
+   "C": "Dimas duduk tepat di antara Rina dan Eka.",
+   "D": "Rina duduk bersebelahan dengan Citra.",
+   "E": "Citra duduk berhadapan dengan Fajar."
+  },
+  "kunci": "C",
+  "pembahasan": "Informasi yang diberikan:\n(1) Bayu duduk berhadapan dengan Eka.\n(2) Citra duduk tepat di antara Eka dan Fajar.\nRina duduk tepat di sebelah kiri Bayu.\nSusunannya menjadi sebagai berikut:\n\nKemudian sesuaikan dengan tiap pernyataan:\nA. Dimas duduk berhadapan dengan Bayu. (Salah, Bayu berhadapan dengan Eka)\nB. Fajar duduk bersebelahan dengan Eka. (Salah, Fajar duduk di antara Citra dan Bayu)\nC. Dimas duduk tepat di antara Rina dan Eka. (Benar)\nD. Rina duduk bersebelahan dengan Citra. (Salah, Rina berhadapan dengan Citra)\nE. Citra duduk berhadapan dengan Fajar. (Salah, Citra berhadapan dengan Rina)\nJawaban: C",
+  "gambar_pembahasan": [
+   "/soal-img/49cedfac96d7469e987c11e266aed8df.png"
+  ]
+ },
+ {
+  "id": "S10-055",
+  "paket": 10,
+  "no": 55,
+  "bagian": "TIU",
+  "soal": "Dalam sebuah lomba lari, lima pelari, yaitu Ardi, Bima, Cahyo, Doni, dan Eko, mencapai garis finis pada waktu yang berbeda.\nDiketahui bahwa:\n(1) Bima mencapai garis finis lebih dahulu daripada Doni.\n(2) Ardi mencapai garis finis lebih dahulu daripada Bima.\n(3) Cahyo mencapai garis finis lebih dahulu daripada Eko.\n(4) Ardi mencapai garis finis lebih dahulu daripada Cahyo.\nPelari manakah yang mencapai garis finis paling awal?",
+  "opsi": {
+   "A": "Bima",
+   "B": "Cahyo",
+   "C": "Doni",
+   "D": "Eko",
+   "E": "Ardi"
+  },
+  "kunci": "E",
+  "pembahasan": "Al Faiz Panah\n\nArdi mencapai garis finis lebih dahulu daripada Bima dan Cahyo. Karena Bima lebih dahulu daripada Doni dan Cahyo lebih dahulu daripada Eko, Ardi juga pasti lebih dahulu daripada Doni dan Eko.\nDengan demikian, tidak ada pelari yang mencapai garis finis sebelum Ardi, sehingga Ardi pasti paling awal (meskipun urutan pelari lainnya tidak dapat dipastikan seluruhnya).\nJadi, pelari yang mencapai garis finis paling awal adalah Ardi.\nJawaban: E",
+  "gambar_pembahasan": [
+   "/soal-img/72408d7e83ce4d1496c5f03024391152.png"
+  ]
+ },
+ {
+  "id": "S10-056",
+  "paket": 10,
+  "no": 56,
+  "bagian": "TIU",
+  "soal": "Seorang kontraktor membutuhkan sedikitnya 300 kg semen untuk sebuah proyek renovasi. Tersedia lima jenis kemasan semen dengan berat dan harga sebagai berikut.\n\nDengan ketentuan:\n(1) Total semen yang dibeli minimal 300 kg.\n(2) Kelebihan semen dari kebutuhan maksimal 20 kg.\n(3) Jika terdapat beberapa kombinasi yang memenuhi ketentuan, dipilih kombinasi dengan total harga paling rendah.\nManakah kombinasi kemasan semen yang memenuhi seluruh ketentuan dengan biaya paling rendah?",
+  "opsi": {
+   "A": "5 kemasan Q dan 3 kemasan R",
+   "B": "2 kemasan P, 4 kemasan R, dan 2 kemasan S",
+   "C": "3 kemasan R dan 3 kemasan T",
+   "D": "3 kemasan S dan 3 kemasan T",
+   "E": "1 kemasan P, 2 kemasan R, dan 4 kemasan S"
+  },
+  "kunci": "E",
+  "pembahasan": "Semen yang dibutuhkan minimal 300 kg, sedangkan kelebihan maksimal 20 kg. Maka, total semen harus berada pada rentang:\n300 kg $\\le$ total semen $\\le$ 320 kg\n\nA. 5 kemasan Q dan 3 kemasan R\nTotal semen:\n5(25) + 3(40) = 125 + 120\n= 245 kg\nKarena 245 < 300, jumlah semen tidak mencukupi. Tidak memenuhi ketentuan.\n\nB. 2 kemasan P, 4 kemasan R, dan 2 kemasan S\nTotal semen:\n2(20) + 4(40) + 2(50) = 40 + 160 + 100\n= 300 kg (memenuhi ketentuan)\nTotal harga:\n2(52.000) + 4(100.000) + 2(122.000) = 104.000 + 400.000 + 244.000\n= Rp748.000\n\nC. 3 kemasan R dan 3 kemasan T\nTotal semen:\n3(40) + 3(60) = 120 + 180\n= 300 kg (memenuhi ketentuan)\nTotal harga:\n3(100.000) + 3(150.000) = 300.000 + 450.000\n= Rp750.000\n\nD. 3 kemasan S dan 3 kemasan T\nTotal semen:\n3(50) + 3(60) = 150 + 180\n= 330 kg\nKelebihan semen: 330 − 300 = 30 kg. Karena 30 kg > 20 kg, tidak memenuhi ketentuan.\n\nE. 1 kemasan P, 2 kemasan R, dan 4 kemasan S\nTotal semen:\n1(20) + 2(40) + 4(50) = 20 + 80 + 200\n= 300 kg (memenuhi ketentuan)\nTotal harga:\n\n1(52.000) + 2(100.000) + 4(122.000) = 52.000 + 200.000 + 488.000\n= Rp740.000\n\nDari pilihan yang memenuhi ketentuan, total harganya adalah:\n$B$ = Rp748.000\n$C$ = Rp750.000\n$E$ = Rp740.000\nSehingga, harga terendah adalah Rp740.000 yang diperoleh dari 1 kemasan P, 2 kemasan R, dan 4 kemasan S.\nJawaban: E",
+  "gambar": [
+   "/soal-img/b6af9adff56448fca949132d5e684bd6.png"
+  ]
+ },
+ {
+  "id": "S10-057",
+  "paket": 10,
+  "no": 57,
+  "bagian": "TIU",
+  "soal": "Perhatikan gambar berikut!",
+  "opsi": {
+   "A": "(lihat gambar)",
+   "B": "(lihat gambar)",
+   "C": "(lihat gambar)",
+   "D": "(lihat gambar)",
+   "E": "(lihat gambar)"
+  },
+  "kunci": "D",
+  "pembahasan": "Bagi setiap kotak menjadi 9 petak (3 × 3) dan beri nomor 1–9 dari kiri atas ke kanan bawah. Lalu, perhatikan posisi kedua bangun pada setiap gambar.\n\nKeterangan: petak biru = segitiga kecil bergaris, petak jingga = segitiga besar.\n\nPola segitiga kecil bergaris: selalu berpindah 3 petak atau turun satu baris. Jika sudah berada di baris paling bawah, bangun kembali ke baris paling atas.\n1 → 4 → 7 → 1 → 4\n\nPola segitiga besar: selalu berpindah 2 petak dengan arah tetap menghadap ke kiri. Setelah petak 9, hitungan kembali ke petak 1.\n9 → 2 → 4 → 6 → 8\n\nJadi, pada gambar (5) segitiga kecil bergaris berada di petak 4 (tengah kiri) dan segitiga besar menghadap ke kiri berada di petak 8 (bawah tengah).\n\nJawaban: D",
+  "gambar": [
+   "/soal-img/c01bd193808044b5a0fdd8386574acfa.png"
+  ],
+  "gambar_opsi": {
+   "A": "/soal-img/f5ce419660224dd98951fe6527f008c7.png",
+   "B": "/soal-img/a1f7c47040f24152a5930bf5993374c0.png",
+   "C": "/soal-img/0a8e1f010a0c4f0392bdb35cc2d3886c.png",
+   "D": "/soal-img/a311961195f54a40a328b9f3ac87b465.png",
+   "E": "/soal-img/bbdd07febf474430b9130a2c8b88ccfe.png"
+  },
+  "gambar_pembahasan": [
+   "/soal-img/77935fb78464444aae2b3283d821c555.png",
+   "/soal-img/c660b9bc7c794cfea794ddbb27e9488e.png"
+  ]
+ },
+ {
+  "id": "S10-058",
+  "paket": 10,
+  "no": 58,
+  "bagian": "TIU",
+  "soal": "Perhatikan gambar berikut!",
+  "opsi": {
+   "A": "(lihat gambar)",
+   "B": "(lihat gambar)",
+   "C": "(lihat gambar)",
+   "D": "(lihat gambar)",
+   "E": "(lihat gambar)"
+  },
+  "kunci": "D",
+  "pembahasan": "Jika kita perhatikan pola objek di setiap gambar, seperti pada alur di atas, yang mana setiap gambar mengalami rotasi 90° searah jarum jam setiap langkahnya dan dicerminkan, untuk pola pencerminan setiap gambar memiliki pola sendiri yaitu cermin secara vertikal – horizontal – vertikal, dan seterusnya.\n\nSehingga gambar yang tepat untuk gambar (5) adalah\n\nJawaban: D",
+  "gambar": [
+   "/soal-img/1e36cdf2d4734dc7a8062520a964fb87.png"
+  ],
+  "gambar_opsi": {
+   "A": "/soal-img/94c09c2dabaa47699e14ce96521e0d99.png",
+   "B": "/soal-img/8a8ff75fc4ab4e54ba160b7cac56034e.png",
+   "C": "/soal-img/41b4333a6949449f806dd88a93b60269.png",
+   "D": "/soal-img/4902210f02094555bdc80ff27a3316b0.png",
+   "E": "/soal-img/705dc4c0c52647a6bb627636ea761fa8.png"
+  },
+  "gambar_pembahasan": [
+   "/soal-img/274bf075ac3941948bdf8236ba08ea58.png",
+   "/soal-img/fad6237589ca4d948acec980cb50e6f0.png"
+  ]
+ },
+ {
+  "id": "S10-059",
+  "paket": 10,
+  "no": 59,
+  "bagian": "TIU",
+  "soal": "Perhatikan gambar berikut!",
+  "opsi": {
+   "A": "(lihat gambar)",
+   "B": "(lihat gambar)",
+   "C": "(lihat gambar)",
+   "D": "(lihat gambar)",
+   "E": "(lihat gambar)"
+  },
+  "kunci": "E",
+  "pembahasan": "Dari gambar (1) ke (2) memiliki pola sebagai berikut\n\nDengan pola yang sama gambar (3) ke (4)\n\nJawaban: E",
+  "gambar": [
+   "/soal-img/48b682efa9f04f36893fd74d3f97d07f.png"
+  ],
+  "gambar_opsi": {
+   "A": "/soal-img/4db72518375d41d787a68656b17ca3a2.png",
+   "B": "/soal-img/d77642b7dcfc4ca4a343decef40c5505.png",
+   "C": "/soal-img/cd6b59a983734ab794b1d2853242b7f9.png",
+   "D": "/soal-img/4b5aa5906f724b6eb126e84c26fa4f7e.png",
+   "E": "/soal-img/45c7c41621334cecbca858e9874538ec.png"
+  },
+  "gambar_pembahasan": [
+   "/soal-img/7ff6ff440f8b48ea83d536a011ed90b9.png",
+   "/soal-img/b1d09a9e4b3f41de8093a70f0fba6b40.png"
+  ]
+ },
+ {
+  "id": "S10-060",
+  "paket": 10,
+  "no": 60,
+  "bagian": "TIU",
+  "soal": "Perhatikan gambar berikut!",
+  "opsi": {
+   "A": "(lihat gambar)",
+   "B": "(lihat gambar)",
+   "C": "(lihat gambar)",
+   "D": "(lihat gambar)",
+   "E": "(lihat gambar)"
+  },
+  "kunci": "C",
+  "pembahasan": "Perhatikan kedua garis diagonal di dalam setiap segi enam, lalu periksa titik sudut yang menjadi ujung garis tersebut. Pada opsi A, B, D, dan E terdapat garis yang berujung di titik C, sedangkan opsi C tidak. Sehingga gambar yang paling beda adalah C\n\nJawaban: C",
+  "gambar_opsi": {
+   "A": "/soal-img/a267eca9bcbe4420b11248c5902a9874.png",
+   "B": "/soal-img/06d8ab5e2265409b9fbdd7f1200e84e8.png",
+   "C": "/soal-img/32636ebea0f7471eb25ecff033a1a8c4.png",
+   "D": "/soal-img/d6567a67ae7a451bb5195477b5c14e53.png",
+   "E": "/soal-img/0aa764e0ff314c51a3a557c6306d650b.png"
+  },
+  "gambar_pembahasan": [
+   "/soal-img/857f43cf6cdf4c09a7df3782ff9ccf9a.png"
+  ]
+ },
+ {
+  "id": "S10-061",
+  "paket": 10,
+  "no": 61,
+  "bagian": "TIU",
+  "soal": "Perhatikan gambar berikut!",
+  "opsi": {
+   "A": "(lihat gambar)",
+   "B": "(lihat gambar)",
+   "C": "(lihat gambar)",
+   "D": "(lihat gambar)",
+   "E": "(lihat gambar)"
+  },
+  "kunci": "E",
+  "pembahasan": "Bagi setiap gambar menjadi bagian atas dan bagian bawah menggunakan garis mendatar di tengah (garis merah putus-putus). Lalu, bandingkan bagian bawah dengan bagian atas.\n\nHuruf bagian atas dicerminkan secara horizontal menghasilkan huruf bagian bawah, kecuali pada gambar E yang bagian bawahnya merupakan hasil rotasi 180°, bukan pencerminan. Jadi, gambar yang berbeda dari yang lain adalah gambar E.\nJawaban: E",
+  "gambar_opsi": {
+   "A": "/soal-img/fc89958d20894090be7b5821355b5454.png",
+   "B": "/soal-img/3bd5cb21a62649988e9052f762a34712.png",
+   "C": "/soal-img/e5fb06a256f1433ba005bacdcd33d9fd.png",
+   "D": "/soal-img/adcd50de2ce842cdb88031a43bf2f8f6.png",
+   "E": "/soal-img/9d29decb70af4c4ab64bc6ac0c214f46.png"
+  },
+  "gambar_pembahasan": [
+   "/soal-img/e8ae863f679d4b58b64948738a2f8ae1.png"
+  ]
+ },
+ {
+  "id": "S10-062",
+  "paket": 10,
+  "no": 62,
+  "bagian": "TIU",
+  "soal": "Perhatikan gambar berikut!",
+  "opsi": {
+   "A": "(lihat gambar)",
+   "B": "(lihat gambar)",
+   "C": "(lihat gambar)",
+   "D": "(lihat gambar)",
+   "E": "(lihat gambar)"
+  },
+  "kunci": "B",
+  "pembahasan": "Bagi setiap kotak menjadi 9 petak (3 × 3), lalu perhatikan perpindahan setiap bangun dari gambar (1) ke gambar (2):\n• Objek tanda silang (×) turun 1 petak.\n• Objek botol naik 1 petak.\n• Objek L naik 1 petak dan diputar 90° berlawanan arah jarum jam.\n• Objek segi enam naik 2 petak (dari baris bawah ke baris atas).\n\nTerapkan aturan yang sama pada gambar (3). Jadi, gambar yang tepat untuk gambar (4) adalah\n\nJawaban: B",
+  "gambar": [
+   "/soal-img/75c0a59abc374158abce6c414b633bde.png"
+  ],
+  "gambar_opsi": {
+   "A": "/soal-img/fc360b2d8b9f4ca39edde873a8180014.png",
+   "B": "/soal-img/5c833b6dcf9948e3bca159f0d37c291e.png",
+   "C": "/soal-img/a3842cd0d9d04aa88a1399fc2143f523.png",
+   "D": "/soal-img/b863e4694cfd46e1b7afb6bf978357c6.png",
+   "E": "/soal-img/7973ee8ba85049b6a37bfa2f1195d655.png"
+  },
+  "gambar_pembahasan": [
+   "/soal-img/adb490696e0f41cda715c5f25f5d7dd6.png",
+   "/soal-img/5b8b4d791a0b41eabc161269b19c822b.png"
+  ]
+ },
+ {
+  "id": "S10-063",
+  "paket": 10,
+  "no": 63,
+  "bagian": "TIU",
+  "soal": "Perhatikan gambar berikut!",
+  "opsi": {
+   "A": "(lihat gambar)",
+   "B": "(lihat gambar)",
+   "C": "(lihat gambar)",
+   "D": "(lihat gambar)",
+   "E": "(lihat gambar)"
+  },
+  "kunci": "C",
+  "pembahasan": "Mengikuti pola yang tersedia pada gambar, sehingga gambar yang tepat untuk mengisi gambar yang kosong adalah\n\nJawaban: C",
+  "gambar": [
+   "/soal-img/05f10c7ff7af4795b21fda1bedbb561e.png"
+  ],
+  "gambar_opsi": {
+   "A": "/soal-img/d6096db635e54e0984b87f9fe9999573.png",
+   "B": "/soal-img/d89aa98ca3c040b7a5d6081cabe590cb.png",
+   "C": "/soal-img/f14b317fe3894cd691ccdab6c9402ddb.png",
+   "D": "/soal-img/f0ab1aca90bd49889690c7a901b0ff74.png",
+   "E": "/soal-img/63d307d84d544562a84a581f949d57ba.png"
+  },
+  "gambar_pembahasan": [
+   "/soal-img/0530e9d59b0a4ea595ea74b90b082353.png",
+   "/soal-img/95b5782348034e48b345939f1fa63908.png"
+  ]
+ },
+ {
+  "id": "S10-064",
+  "paket": 10,
+  "no": 64,
+  "bagian": "TIU",
+  "soal": "Perhatikan gambar berikut!",
+  "opsi": {
+   "A": "(lihat gambar)",
+   "B": "(lihat gambar)",
+   "C": "(lihat gambar)",
+   "D": "(lihat gambar)",
+   "E": "(lihat gambar)"
+  },
+  "kunci": "B",
+  "pembahasan": "Perhatikan pola jumlah objek yang ada pada gambar, sehingga gambar yang tepat untuk mengisi gambar yang kosong adalah\n\nJawaban: B",
+  "gambar": [
+   "/soal-img/1f24200de75f4a3cb1efc93adf0e08b0.png"
+  ],
+  "gambar_opsi": {
+   "A": "/soal-img/e7b85463cdb34ec49276d08a419f4d3f.png",
+   "B": "/soal-img/8fbdc0e353834e1c808e606bc0008aa2.png",
+   "C": "/soal-img/91e5230de9e54e53b15ed0c7b898223c.png",
+   "D": "/soal-img/4686c7757d4846949367d67b55650d84.png",
+   "E": "/soal-img/b93a5070bc364b3eae5839993631c9f5.png"
+  },
+  "gambar_pembahasan": [
+   "/soal-img/3b6b100403ff46f89aa553c784cee6df.png",
+   "/soal-img/60f461e22543457ebf88e3bf2f0d2afd.png"
+  ]
+ },
+ {
+  "id": "S10-065",
+  "paket": 10,
+  "no": 65,
+  "bagian": "TIU",
+  "soal": "Perhatikan gambar berikut!",
+  "opsi": {
+   "A": "(lihat gambar)",
+   "B": "(lihat gambar)",
+   "C": "(lihat gambar)",
+   "D": "(lihat gambar)",
+   "E": "(lihat gambar)"
+  },
+  "kunci": "E",
+  "pembahasan": "Dari gambar soal memiliki pola rotasi setiap bentuk objek per barisnya sebagai berikut\n\nSehingga gambar yang tepat untuk mengisi gambar yang kosong adalah\n\nJawaban: E",
+  "gambar": [
+   "/soal-img/97c14e7f3db64da59fe5167022c8fbf6.png"
+  ],
+  "gambar_opsi": {
+   "A": "/soal-img/7a93a728fcdf4526a1f72c5caae824e4.png",
+   "B": "/soal-img/08202b7c00ba49b0944d430e96dfefe6.png",
+   "C": "/soal-img/b84d2abd48aa49918d6200e98ea801f3.png",
+   "D": "/soal-img/fecfb6c68b9c4808a773eacd01751881.png",
+   "E": "/soal-img/67488ba78a6a43798e64a5e7a1b32a9b.png"
+  },
+  "gambar_pembahasan": [
+   "/soal-img/d8330aea749e46c4b19ca1ec0a13da01.png",
+   "/soal-img/74bb597bd58a479e976f2868a552b048.png"
+  ]
+ },
+ {
+  "id": "S10-066",
+  "paket": 10,
+  "no": 66,
+  "bagian": "TKP",
+  "soal": "Anda menangani pendaftaran puskesmas. Seorang warga mengeluh nomor antreannya terlewati, sedangkan catatan pemanggilan menunjukkan nomornya sudah dipanggil. Warga mengaku berada di ruang tunggu sejak awal. Sikap Anda adalah .... (Pelayanan Publik)",
+  "opsi": {
+   "A": "Memeriksa catatan pemanggilan lalu menjelaskan hasilnya kepada warga untuk menentukan tindak lanjut.",
+   "B": "Menawarkan nomor antrean baru agar warga memperoleh kepastian untuk kembali mengikuti pendaftaran.",
+   "C": "Menyarankan warga menunggu antrean lebih lengang agar petugas dapat membantu menyelesaikan keluhannya.",
+   "D": "Mencocokkan catatan pemanggilan dengan keterangan warga sebelum menentukan kelanjutan antreannya secara adil.",
+   "E": "Menghubungi petugas pemanggilan agar memberikan penjelasan langsung mengenai nomor antrean warga tersebut."
+  },
+  "kunci": "D",
+  "pembahasan": "SKOR JAWABAN:\n\nSituasi ini menguji ketelitian dan keadilan dalam menangani keluhan. D mendapat skor 5 karena mempertimbangkan catatan layanan dan keterangan warga sebelum menentukan penyelesaian. A mendapat skor 4 karena melakukan pemeriksaan, tetapi catatan pemanggilan belum tentu menjelaskan penyebab warga terlewati. E mendapat skor 3 karena membantu memperoleh penjelasan, tetapi belum memastikan penyelesaian keluhan. B mendapat skor 2 karena memberikan kepastian antrean baru, tetapi berpotensi membuat warga mengulang proses sebelum masalahnya diperiksa. C mendapat skor 1 karena menunda penanganan berdasarkan kelonggaran pelayanan.",
+  "poin": {
+   "D": 5,
+   "A": 4,
+   "E": 3,
+   "B": 2,
+   "C": 1
+  },
+  "gambar_pembahasan": [
+   "/soal-img/51118a9a7bc84672a189557d58bd7d19.jpg"
+  ]
+ },
+ {
+  "id": "S10-067",
+  "paket": 10,
+  "no": 67,
+  "bagian": "TKP",
+  "soal": "Anda melayani pengaduan beasiswa. Seorang pelamar memiliki bukti unggah sebelum tenggat, tetapi berkasnya tidak muncul dalam sistem. Penilaian segera dimulai dan ia khawatir kehilangan kesempatan. Sikap Anda adalah .... (Pelayanan Publik)",
+  "opsi": {
+   "A": "Membantu pelamar mengirim ulang berkas melalui akun yang sama agar kembali tercatat.",
+   "B": "Mengajukan pemeriksaan bukti unggah kepada pengelola agar status pendaftaran diputuskan berdasarkan hasil verifikasi.",
+   "C": "Mendampingi pelamar membuat laporan kendala melalui pusat bantuan resmi pengelola sistem beasiswa.",
+   "D": "Menyarankan pelamar menyiapkan kembali dokumennya sebagai antisipasi apabila tersedia pembukaan pendaftaran berikutnya.",
+   "E": "Memprioritaskan pelaporan gangguan kepada pengelola agar berkas pelamar segera diperiksa sebelum penilaian."
+  },
+  "kunci": "B",
+  "pembahasan": "SKOR JAWABAN:\n\nSituasi ini menguji perlindungan kesempatan pengguna layanan ketika terjadi kendala sistem. B mendapat skor 5 karena menjadikan bukti unggah sebagai dasar pemeriksaan status pendaftaran, tanpa langsung menjanjikan kelulusan administrasi. E mendapat skor 4 karena mendorong pemeriksaan segera, tetapi belum secara tegas mengarahkan penetapan status berdasarkan bukti ketepatan waktu. C mendapat skor 3 karena membantu pengaduan melalui jalur resmi. A mendapat skor 2 karena pengunggahan ulang belum menyelesaikan persoalan waktu pengiriman awal. D mendapat skor 1 karena mengarahkan pelamar pada kesempatan berikutnya sebelum haknya pada pendaftaran sekarang diperiksa.",
+  "poin": {
+   "B": 5,
+   "E": 4,
+   "C": 3,
+   "A": 2,
+   "D": 1
+  },
+  "gambar_pembahasan": [
+   "/soal-img/2e298949cc344733bfe22914a1166d2e.jpg"
+  ]
+ },
+ {
+  "id": "S10-068",
+  "paket": 10,
+  "no": 68,
+  "bagian": "TKP",
+  "soal": "Anda melayani penyaluran bantuan. Seorang penerima yang sulit berjalan datang bersama anaknya, padahal ketentuan memungkinkan pengambilan melalui perwakilan terverifikasi. Ia tetap datang karena khawatir bantuannya dibatalkan. Sikap Anda adalah .... (Pelayanan Publik)",
+  "opsi": {
+   "A": "Menyarankan penerima datang pada jam yang lebih sepi agar proses pengambilan terasa nyaman.",
+   "B": "Menyediakan tempat duduk dekat loket agar penerima lebih mudah mengikuti proses pengambilan bantuan.",
+   "C": "Mendampingi penerima menyelesaikan pengambilan saat ini agar kesulitan bergeraknya tidak menghambat pelayanan.",
+   "D": "Memberikan informasi tentang pengambilan melalui perwakilan untuk digunakan penerima pada penyaluran bantuan berikutnya.",
+   "E": "Memfasilitasi verifikasi anaknya sebagai perwakilan agar penerima dapat beristirahat selama proses pengambilan bantuan."
+  },
+  "kunci": "E",
+  "pembahasan": "SKOR JAWABAN:\n\nSituasi ini menguji kemampuan menyesuaikan pelayanan dengan kondisi penerima. E mendapat skor 5 karena menggunakan mekanisme yang tersedia untuk mengurangi beban fisik penerima dengan tetap menjaga verifikasi. C mendapat skor 4 karena memberikan pendampingan langsung, tetapi penerima masih perlu mengikuti proses yang sebenarnya dapat diwakilkan. B mendapat skor 3 karena memberikan kenyamanan selama menunggu. D mendapat skor 2 karena informasinya bermanfaat, tetapi penerapannya ditunda hingga penyaluran berikutnya. A mendapat skor 1 karena perubahan waktu kedatangan belum mengatasi kesulitan bergerak dan kekhawatiran penerima.",
+  "poin": {
+   "E": 5,
+   "C": 4,
+   "B": 3,
+   "D": 2,
+   "A": 1
+  },
+  "gambar_pembahasan": [
+   "/soal-img/a94339c5a8864908a8bacce7e279a312.jpg"
+  ]
+ },
+ {
+  "id": "S10-069",
+  "paket": 10,
+  "no": 69,
+  "bagian": "TKP",
+  "soal": "Anda menerima keluhan warga tentang air yang belum mengalir setelah perbaikan dinyatakan selesai. Tim teknis menyebut jaringan utama sudah normal, tetapi beberapa rumah masih terdampak. Sikap Anda adalah .... (Pelayanan Publik)",
+  "opsi": {
+   "A": "Memberikan nomor pengaduan dan jadwal pembaruan informasi agar warga dapat mengikuti perkembangan penanganan.",
+   "B": "Mengarahkan warga menghubungi tim teknis secara langsung agar kondisi rumahnya dapat dijelaskan lebih rinci.",
+   "C": "Menyampaikan bahwa jaringan utama sudah normal dan meminta warga mencoba kembali secara berkala.",
+   "D": "Menghimpun lokasi rumah terdampak untuk meminta pemeriksaan lanjutan yang sesuai dengan sebaran keluhan.",
+   "E": "Meminta tim teknis memeriksa kembali wilayah tersebut berdasarkan laporan bahwa gangguan masih berlangsung."
+  },
+  "kunci": "D",
+  "pembahasan": "SKOR JAWABAN:\n\nSituasi ini menguji ketanggapan terhadap perbedaan antara laporan penyelesaian dan kondisi pengguna layanan. D mendapat skor 5 karena memberikan data lokasi yang membantu tim teknis mengarahkan pemeriksaan secara tepat. E mendapat skor 4 karena sudah meminta tindak lanjut, tetapi informasi wilayah yang umum belum memperjelas sebaran gangguan. A mendapat skor 3 karena memberikan kepastian komunikasi, tetapi belum mendorong pemeriksaan penyebab. B mendapat skor 2 karena menghubungkan warga dengan petugas teknis, tetapi memindahkan beban koordinasi kepada warga. C mendapat skor 1 karena belum menindaklanjuti bukti bahwa sebagian rumah masih mengalami gangguan.",
+  "poin": {
+   "D": 5,
+   "E": 4,
+   "A": 3,
+   "B": 2,
+   "C": 1
+  },
+  "gambar_pembahasan": [
+   "/soal-img/bc4a5da5a61d4a908d0866b6e4882aa9.jpg"
+  ]
+ },
+ {
+  "id": "S10-070",
+  "paket": 10,
+  "no": 70,
+  "bagian": "TKP",
+  "soal": "Saat survei kepuasan layanan, seorang warga mengaku memberi nilai tinggi karena khawatir penilaian buruk akan mempersulit pengurusan dokumennya. Sikap Anda adalah .... (Pelayanan Publik)",
+  "opsi": {
+   "A": "Menjelaskan bahwa penilaian warga tidak memengaruhi proses pelayanan.",
+   "B": "Menawarkan pengisian survei setelah seluruh proses pelayanan selesai.",
+   "C": "Mendampingi warga mengisi survei sesuai pengalaman pelayanan mereka.",
+   "D": "Menyarankan warga menyampaikan masukan melalui perwakilan kelompok masyarakat.",
+   "E": "Menerima penilaian warga sebagai bentuk apresiasi terhadap pelayanan."
+  },
+  "kunci": "A",
+  "pembahasan": "SKOR JAWABAN:\n\nSituasi ini menguji kemampuan petugas membangun rasa aman bagi masyarakat dalam menilai pelayanan. Penilaian perlu mencerminkan pengalaman warga agar dapat menjadi dasar perbaikan layanan. A mendapat skor 5 karena langsung menjawab kekhawatiran warga dengan menjelaskan bahwa penilaiannya tidak memengaruhi proses pelayanan. Penjelasan tersebut mendorong warga memberikan masukan secara jujur tanpa merasa terancam. B mendapat skor 4 karena pengisian setelah pelayanan selesai dapat mengurangi kekhawatiran terhadap pengurusan dokumen saat itu. Namun, langkah tersebut belum meluruskan anggapan bahwa penilaian buruk dapat memengaruhi pelayanan berikutnya. C mendapat skor 3 karena pendampingan dapat membantu warga menyampaikan penilaian sesuai pengalamannya. Akan tetapi, kehadiran petugas belum tentu mengurangi rasa takut apabila kekhawatiran warga tidak dijawab terlebih dahulu. D mendapat skor 2 karena menyediakan jalur penyampaian masukan melalui perwakilan masyarakat. Cara ini belum membangun keberanian warga untuk menilai secara langsung dan dapat mengurangi keutuhan informasi yang disampaikan. E mendapat skor 1 karena menerima nilai tinggi sebagai apresiasi mengabaikan pengakuan warga bahwa penilaiannya didasari kekhawatiran. Akibatnya, hasil survei berisiko tidak mencerminkan kualitas pelayanan yang sebenarnya.",
+  "poin": {
+   "A": 5,
+   "B": 4,
+   "C": 3,
+   "D": 2,
+   "E": 1
+  },
+  "gambar_pembahasan": [
+   "/soal-img/64facb17706b482a8aed0abe0bc1e38b.jpg"
+  ]
+ },
+ {
+  "id": "S10-071",
+  "paket": 10,
+  "no": 71,
+  "bagian": "TKP",
+  "soal": "Anda bertugas di terminal. Perubahan jalur membuat beberapa bus tidak melewati rumah sakit, tetapi papan informasi belum diperbarui. Sejumlah penumpang sudah menunggu bus berdasarkan informasi lama. Sikap Anda adalah .... (Pelayanan Publik)",
+  "opsi": {
+   "A": "Mengarahkan penumpang menanyakan jalur terbaru kepada pengemudi sebelum memutuskan bus yang akan dinaiki.",
+   "B": "Menempatkan petunjuk sementara tentang jalur pengganti di titik tunggu setelah memastikan informasi operasionalnya.",
+   "C": "Menyampaikan perubahan jalur dan pilihan perjalanan pengganti melalui pengeras suara berdasarkan informasi operasional terbaru.",
+   "D": "Mendampingi penumpang yang kebingungan untuk menentukan bus pengganti sesuai tujuan perjalanan masing-masing penumpang.",
+   "E": "Mencatat keluhan penumpang sebagai bahan usulan perbaikan papan informasi kepada pengelola terminal."
+  },
+  "kunci": "B",
+  "pembahasan": "SKOR JAWABAN:\n\nSituasi ini menguji ketepatan penyampaian informasi saat layanan berubah. B mendapat skor 5 karena menyediakan petunjuk terverifikasi yang dapat dibaca penumpang di lokasi munculnya kesalahpahaman. C mendapat skor 4 karena segera menjangkau banyak penumpang, tetapi pengumuman dapat terlewat oleh penumpang yang baru datang. D mendapat skor 3 karena membantu secara langsung, tetapi jangkauannya terbatas pada penumpang yang didampingi. A mendapat skor 2 karena mengarahkan pada sumber informasi, tetapi menambah langkah bagi penumpang. E mendapat skor 1 karena berfokus pada perbaikan berikutnya saat kebutuhan informasi sudah mendesak.",
+  "poin": {
+   "B": 5,
+   "C": 4,
+   "D": 3,
+   "A": 2,
+   "E": 1
+  },
+  "gambar_pembahasan": [
+   "/soal-img/37bc5515aacc47e581ad1b3a59356343.jpg"
+  ]
+ },
+ {
+  "id": "S10-072",
+  "paket": 10,
+  "no": 72,
+  "bagian": "TKP",
+  "soal": "Anda mengoordinasikan pelatihan bersama dua kampus yang membutuhkan perangkat pinjaman pada waktu bersamaan, sedangkan jumlahnya terbatas. Sikap Anda adalah .... (Jejaring Kerja)",
+  "opsi": {
+   "A": "Membagi perangkat secara merata agar kedua kampus tetap memperoleh dukungan pelaksanaan pelatihan.",
+   "B": "Mendahulukan kampus yang mengajukan permintaan lebih awal berdasarkan urutan peminjaman perangkat tersebut.",
+   "C": "Meminta masing-masing kampus mencari tambahan perangkat agar pelatihan berjalan sesuai jadwal semula.",
+   "D": "Mengusulkan jadwal peminjaman bergiliran kepada kedua kampus sebelum pelatihan dimulai.",
+   "E": "Memetakan kebutuhan sesi bersama kedua kampus untuk menyusun jadwal peminjaman perangkat bergantian."
+  },
+  "kunci": "E",
+  "pembahasan": "SKOR JAWABAN:\n\nSituasi ini menguji kemampuan mengoptimalkan sumber daya melalui kerja sama. E mendapat skor 5 karena penyusunan jadwal didasarkan pada kebutuhan nyata kedua kampus. D mendapat skor 4 karena menawarkan pengaturan bersama, tetapi kebutuhan setiap sesi belum dipetakan. A mendapat skor 3 karena memberikan bagian yang setara, meskipun jumlahnya belum tentu mencukupi kebutuhan pelatihan. B mendapat skor 2 karena mengutamakan urutan permintaan sebelum mencari pengaturan yang menguntungkan kedua pihak. C mendapat skor 1 karena memindahkan penyelesaian keterbatasan kepada masing-masing kampus.",
+  "poin": {
+   "E": 5,
+   "D": 4,
+   "A": 3,
+   "B": 2,
+   "C": 1
+  },
+  "gambar_pembahasan": [
+   "/soal-img/c11d949627e248e9ae8a218e3f97ab44.jpg"
+  ]
+ },
+ {
+  "id": "S10-073",
+  "paket": 10,
+  "no": 73,
+  "bagian": "TKP",
+  "soal": "Anda mengelola forum antarsekolah, tetapi peserta enggan berbagi praktik pembelajaran karena khawatir keunggulan sekolahnya ditiru. Sikap Anda adalah .... (Jejaring Kerja)",
+  "opsi": {
+   "A": "Membagikan praktik pembelajaran sekolah Anda terlebih dahulu untuk membangun kepercayaan peserta forum.",
+   "B": "Menyepakati pertukaran praktik secara timbal balik dengan batas informasi yang disetujui peserta.",
+   "C": "Mengundang narasumber eksternal untuk memberikan contoh manfaat berbagi pengalaman bagi kemajuan sekolah.",
+   "D": "Mengganti pembahasan dengan topik pendidikan umum agar peserta lebih nyaman mengikuti forum.",
+   "E": "Membatasi pertukaran pada sekolah yang sudah akrab agar kegiatan berbagi segera berjalan."
+  },
+  "kunci": "B",
+  "pembahasan": "SKOR JAWABAN:\n\nSituasi ini menguji kemampuan membangun kepercayaan dan hubungan yang saling menguntungkan. B mendapat skor 5 karena mengatasi kekhawatiran peserta melalui kesepakatan tentang timbal balik dan batas informasi. A mendapat skor 4 karena memberikan teladan keterbukaan, tetapi belum memastikan peserta lain merasa aman untuk berbagi. C mendapat skor 3 karena menunjukkan manfaat kerja sama, tetapi kekhawatiran peserta belum ditangani secara langsung. E mendapat skor 2 karena memulai pertukaran dalam lingkup terbatas, tetapi belum memperluas kepercayaan antarsekolah. D mendapat skor 1 karena menghindari persoalan sehingga tujuan pertukaran praktik pembelajaran belum tercapai.",
+  "poin": {
+   "B": 5,
+   "A": 4,
+   "C": 3,
+   "E": 2,
+   "D": 1
+  },
+  "gambar_pembahasan": [
+   "/soal-img/c07fa090fde9484d8056d190ca3e5701.jpg"
+  ]
+ },
+ {
+  "id": "S10-074",
+  "paket": 10,
+  "no": 74,
+  "bagian": "TKP",
+  "soal": "Anda ingin menggandeng komunitas usaha untuk program magang siswa, tetapi pengurus khawatir pendampingan akan menambah beban anggota. Sikap Anda adalah .... (Jejaring Kerja)",
+  "opsi": {
+   "A": "Menyusun skema pendampingan bersama pengurus dengan menyesuaikan kebutuhan siswa dan kapasitas anggota.",
+   "B": "Mengurangi jumlah peserta magang agar beban pendampingan anggota komunitas menjadi lebih ringan.",
+   "C": "Menjelaskan manfaat program bagi komunitas agar pengurus tertarik mempertimbangkan kembali tawaran kemitraan.",
+   "D": "Mengalihkan tawaran kepada komunitas lain agar pelaksanaan program mengikuti rencana yang disusun.",
+   "E": "Mengusulkan masa percobaan terbatas agar pengurus dapat mengevaluasi beban pendampingan sebelum melanjutkan."
+  },
+  "kunci": "A",
+  "pembahasan": "SKOR JAWABAN:\n\nSituasi ini menguji kemampuan membangun kemitraan dengan mempertimbangkan kebutuhan kedua pihak. A mendapat skor 5 karena merancang kerja sama berdasarkan kapasitas mitra dan kebutuhan siswa. E mendapat skor 4 karena menawarkan pengujian terbatas, tetapi pengaturan beban belum dibahas sejak awal. B mendapat skor 3 karena mencoba mengurangi beban, meskipun jumlah peserta belum tentu menjadi penyebab utama kekhawatiran. C mendapat skor 2 karena menekankan manfaat tanpa menjawab kendala pendampingan. D mendapat skor 1 karena beralih sebelum menjajaki penyesuaian bersama calon mitra.",
+  "poin": {
+   "A": 5,
+   "E": 4,
+   "B": 3,
+   "C": 2,
+   "D": 1
+  },
+  "gambar_pembahasan": [
+   "/soal-img/4326dff81130459380df25a74005bbf9.jpg"
+  ]
+ },
+ {
+  "id": "S10-075",
+  "paket": 10,
+  "no": 75,
+  "bagian": "TKP",
+  "soal": "Anda menjadi penghubung program antarlembaga, tetapi keputusan sering tertunda karena perwakilan mitra harus meminta persetujuan pimpinan yang sulit dijadwalkan. Sikap Anda adalah .... (Jejaring Kerja)",
+  "opsi": {
+   "A": "Menyampaikan usulan melalui surat resmi agar pimpinan mitra dapat memberikan keputusan tertulis.",
+   "B": "Mengusulkan jadwal persetujuan berkala kepada perwakilan mitra agar keputusan program lebih terencana.",
+   "C": "Melanjutkan persiapan berdasarkan persetujuan perwakilan mitra agar pelaksanaan program mengikuti jadwal semula.",
+   "D": "Menyepakati alur persetujuan bersama perwakilan mitra agar keputusan diperoleh sesuai kebutuhan program.",
+   "E": "Mengirim pengingat secara berkala kepada perwakilan mitra agar permintaan keputusan mendapat perhatian."
+  },
+  "kunci": "D",
+  "pembahasan": "SKOR JAWABAN:\n\nSituasi ini menguji kemampuan membangun koordinasi antarlembaga dengan tetap menghormati kewenangan pengambilan keputusan. D mendapat skor 5 karena menyepakati alur persetujuan bersama mitra sehingga cara pengajuan dan tindak lanjut keputusan menjadi jelas tanpa mengambil alih kewenangan pimpinan. B mendapat skor 4 karena membuat pengambilan keputusan lebih terencana, tetapi belum mengatur tindak lanjut apabila pimpinan kembali sulit tersedia. A mendapat skor 3 karena menyediakan dasar pengajuan yang terdokumentasi, tetapi belum langsung mengatasi hambatan persetujuan. E mendapat skor 2 karena menjaga komunikasi, tetapi belum memperbaiki proses yang menyebabkan keputusan tertunda. C mendapat skor 1 karena bertumpu pada keputusan yang belum disahkan pimpinan sehingga berisiko mengganggu pelaksanaan program.",
+  "poin": {
+   "D": 5,
+   "B": 4,
+   "A": 3,
+   "E": 2,
+   "C": 1
+  },
+  "gambar_pembahasan": [
+   "/soal-img/b6cd1ff69eea4595afcb892679859160.jpg"
+  ]
+ },
+ {
+  "id": "S10-076",
+  "paket": 10,
+  "no": 76,
+  "bagian": "TKP",
+  "soal": "Anda sedang mengawasi ujian, pada saat yang sama kepala sekolah meminta Anda segera datang untuk membahas perubahan jadwal. Pengawas pengganti belum berada di ruangan, sedangkan ujian masih berlangsung. Sikap Anda adalah .... (Profesionalisme)",
+  "opsi": {
+   "A": "Menitipkan pengawasan kepada guru di ruang sebelah agar dapat segera memenuhi panggilan.",
+   "B": "Menyelesaikan pengawasan terlebih dahulu lalu menjelaskan alasan keterlambatan kepada kepala sekolah.",
+   "C": "Meminta pembahasan ditunda sampai ujian selesai karena Anda masih bertanggung jawab mengawasi.",
+   "D": "Menghubungi kepala sekolah untuk mengatur pengganti sebelum Anda meninggalkan ruang ujian.",
+   "E": "Memberikan petunjuk kepada peserta untuk melanjutkan ujian selama Anda memenuhi panggilan."
+  },
+  "kunci": "D",
+  "pembahasan": "SKOR JAWABAN:\n\nSituasi ini menguji tanggung jawab ketika dua kewajiban berbenturan. D mendapat skor 5 karena mengupayakan pemenuhan panggilan melalui penggantian pengawas yang jelas. C mendapat skor 4 karena menjaga pengawasan dan mengomunikasikan kendala, tetapi langsung mengusulkan penundaan sebelum mencari kemungkinan penggantian. B mendapat skor 3 karena menyelesaikan kewajiban utama, tetapi pemberi tugas belum memperoleh informasi saat membutuhkan kehadiran Anda. A mendapat skor 2 karena menambah beban guru yang juga sedang mengawasi ruang lain. E mendapat skor 1 karena petunjuk kepada peserta tidak menggantikan fungsi pengawasan.",
+  "poin": {
+   "D": 5,
+   "C": 4,
+   "B": 3,
+   "A": 2,
+   "E": 1
+  },
+  "gambar_pembahasan": [
+   "/soal-img/cd649a1d121242d7b1cd28972834cfa0.jpg"
+  ]
+ },
+ {
+  "id": "S10-077",
+  "paket": 10,
+  "no": 77,
+  "bagian": "TKP",
+  "soal": "Anda menjadi penilai wawancara penerimaan tenaga kontrak. Saat pembagian peserta, nama kerabat dekat Anda masuk dalam daftar penilaian. Hubungan tersebut belum diketahui anggota panitia lain. Sikap Anda adalah .... (Profesionalisme)",
+  "opsi": {
+   "A": "Meminta penilai lain memeriksa kembali skor kerabat setelah Anda menyelesaikan proses wawancara.",
+   "B": "Menyiapkan catatan penilaian lebih terperinci agar objektivitas skor kerabat dapat diperiksa panitia.",
+   "C": "Memberikan pertanyaan yang lebih mendalam kepada kerabat agar kelayakannya dapat dibuktikan secara meyakinkan.",
+   "D": "Mengungkapkan hubungan tersebut kepada ketua panitia dan meminta pendampingan penilai lain selama wawancara.",
+   "E": "Mengungkapkan hubungan tersebut kepada ketua panitia dan mengusulkan pengalihan peserta kepada penilai lain."
+  },
+  "kunci": "E",
+  "pembahasan": "SKOR JAWABAN:\n\nSituasi ini menguji pengelolaan konflik kepentingan. E mendapat skor 5 karena membuka informasi yang relevan dan mengupayakan pemisahan hubungan pribadi dari penilaian. D mendapat skor 4 karena transparan serta menyediakan pengawasan tambahan, tetapi Anda masih terlibat menilai kerabat. A mendapat skor 3 karena membuka pemeriksaan skor, tetapi pengaruh hubungan pribadi saat wawancara belum dicegah. B mendapat skor 2 karena dokumentasi yang rinci belum mengatasi hubungan yang belum diungkapkan. C mendapat skor 1 karena memberikan perlakuan berbeda untuk membuktikan objektivitas justru dapat mengganggu kesetaraan penilaian.",
+  "poin": {
+   "E": 5,
+   "D": 4,
+   "A": 3,
+   "B": 2,
+   "C": 1
+  },
+  "gambar_pembahasan": [
+   "/soal-img/1e3bc369ec4f43d9b8525cf6f1eb6e87.jpg"
+  ]
+ },
+ {
+  "id": "S10-078",
+  "paket": 10,
+  "no": 78,
+  "bagian": "TKP",
+  "soal": "Anda menjadi teknisi pemeriksa peralatan acara. Panitia meminta peralatan segera dinyatakan siap karena tamu mulai datang, padahal satu pengujian keselamatan wajib belum selesai. Sikap Anda adalah .... (Profesionalisme)",
+  "opsi": {
+   "A": "Meminta panitia menentukan kelanjutan penggunaan setelah Anda menjelaskan pengujian yang belum selesai.",
+   "B": "Mengusulkan penggunaan bertahap dengan pengawasan teknisi selama pengujian keselamatan masih berlangsung.",
+   "C": "Menyampaikan status belum layak digunakan beserta perkiraan penyelesaian agar panitia menyesuaikan acara.",
+   "D": "Menghentikan persiapan penggunaan dan meminta penanggung jawab teknis mengambil alih komunikasi dengan panitia.",
+   "E": "Menjelaskan bahwa penggunaan perlu menunggu hasil pengujian dan memprioritaskan penyelesaian pemeriksaan tersebut."
+  },
+  "kunci": "C",
+  "pembahasan": "SKOR JAWABAN:\n\nSituasi ini menguji keteguhan menjaga standar kerja di bawah tekanan waktu. C mendapat skor 5 karena memberikan status kesiapan yang jujur sekaligus informasi waktu untuk penyesuaian acara. E mendapat skor 4 karena mempertahankan pengujian wajib, tetapi belum memberi perkiraan yang membantu panitia mengatur kegiatan. D mendapat skor 3 karena menjaga penghentian penggunaan, tetapi mengalihkan komunikasi yang masih dapat Anda lakukan. A mendapat skor 2 karena menyerahkan keputusan kelayakan kepada panitia meskipun persyaratan teknis belum terpenuhi. B mendapat skor 1 karena pengawasan saat penggunaan tidak menggantikan pengujian wajib.",
+  "poin": {
+   "C": 5,
+   "E": 4,
+   "D": 3,
+   "A": 2,
+   "B": 1
+  },
+  "gambar_pembahasan": [
+   "/soal-img/ff6edb2aeb1f4e3b8e91432a004100c9.jpg"
+  ]
+ },
+ {
+  "id": "S10-079",
+  "paket": 10,
+  "no": 79,
+  "bagian": "TKP",
+  "soal": "Anda ditugaskan berpasangan dengan rekan yang baru berselisih secara pribadi dengan Anda. Pekerjaan membutuhkan koordinasi harian, tetapi komunikasi di antara kalian mulai terasa kaku. Sikap Anda adalah .... (Profesionalisme)",
+  "opsi": {
+   "A": "Mengajak rekan menyepakati pembagian tugas dan cara koordinasi dengan tetap menjaga komunikasi yang sopan.",
+   "B": "Mengusulkan pembagian pekerjaan secara terpisah agar masing-masing dapat berkonsentrasi pada tanggung jawabnya.",
+   "C": "Meminta anggota tim lain menjadi penghubung agar pertukaran informasi pekerjaan tetap berjalan lancar.",
+   "D": "Menyampaikan informasi pekerjaan secara tertulis dan menanggapi kebutuhan koordinasi rekan dengan tetap sopan.",
+   "E": "Mengajukan pergantian pasangan kerja agar penyelesaian tugas dapat berlangsung dalam suasana yang nyaman."
+  },
+  "kunci": "A",
+  "pembahasan": "SKOR JAWABAN:\n\nSituasi ini menguji kemampuan menjaga hubungan kerja ketika terdapat persoalan pribadi. A mendapat skor 5 karena secara aktif membangun kesepakatan koordinasi yang diperlukan dalam pekerjaan bersama. D mendapat skor 4 karena mempertahankan komunikasi profesional, tetapi belum menyepakati cara kerja untuk mengatasi kekakuan yang muncul. C mendapat skor 3 karena menjaga aliran informasi melalui bantuan pihak lain, tetapi menambah ketergantungan pada perantara. B mendapat skor 2 karena mengurangi interaksi pada pekerjaan yang justru membutuhkan koordinasi harian. E mendapat skor 1 karena mengupayakan pergantian sebelum mencoba mengelola hubungan kerja secara profesional.",
+  "poin": {
+   "A": 5,
+   "D": 4,
+   "C": 3,
+   "B": 2,
+   "E": 1
+  },
+  "gambar_pembahasan": [
+   "/soal-img/a0b8979575fb4bb19488174887035790.jpg"
+  ]
+ },
+ {
+  "id": "S10-080",
+  "paket": 10,
+  "no": 80,
+  "bagian": "TKP",
+  "soal": "Anda diminta menjadi operator siaran langsung kegiatan kantor minggu depan. Anda terbiasa mengoperasikan komputer, tetapi belum pernah menangani siaran langsung. Rekan berpengalaman tersedia untuk membantu persiapan. Sikap Anda adalah .... (Profesionalisme)",
+  "opsi": {
+   "A": "Meminta rekan berpengalaman menjadi operator utama sementara Anda membantu kebutuhan teknis selama kegiatan.",
+   "B": "Mempelajari pengoperasian lalu melakukan simulasi bersama rekan untuk menguji kesiapan sebelum kegiatan.",
+   "C": "Menerima penugasan dan menyiapkan panduan singkat sebagai pegangan saat kegiatan mulai berlangsung.",
+   "D": "Mengikuti arahan rekan selama persiapan agar langkah pengoperasian dapat dipelajari sebelum kegiatan dimulai.",
+   "E": "Mengusulkan operator dari unit lain agar pelaksanaan ditangani pegawai yang sudah lebih terbiasa."
+  },
+  "kunci": "B",
+  "pembahasan": "SKOR JAWABAN:\n\nSituasi ini menguji kemauan belajar dan kemampuan memastikan kesiapan kerja. B mendapat skor 5 karena menggabungkan pembelajaran dengan simulasi untuk mengetahui kemampuan dan kendala sebelum acara. D mendapat skor 4 karena memanfaatkan pendampingan, tetapi mengikuti arahan belum memastikan kemampuan menjalankan tugas secara mandiri. A mendapat skor 3 karena tetap terlibat dan belajar, tetapi tanggung jawab utama dialihkan sebelum kemampuan Anda dikembangkan. E mendapat skor 2 karena mencari tenaga yang kompeten tanpa terlebih dahulu memanfaatkan waktu persiapan. C mendapat skor 1 karena panduan singkat belum cukup membuktikan kesiapan untuk tugas yang belum pernah dilakukan.",
+  "poin": {
+   "B": 5,
+   "D": 4,
+   "A": 3,
+   "E": 2,
+   "C": 1
+  },
+  "gambar_pembahasan": [
+   "/soal-img/cb6931c2e52f42bda43abbacc63d2e51.jpg"
+  ]
+ },
+ {
+  "id": "S10-081",
+  "paket": 10,
+  "no": 81,
+  "bagian": "TKP",
+  "soal": "Desain materi kegiatan yang Anda buat sudah memenuhi isi dan format yang disepakati. Menjelang batas pengiriman ke percetakan, rekan mengusulkan perubahan hiasan yang membutuhkan banyak waktu. Sikap Anda adalah .... (Profesionalisme)",
+  "opsi": {
+   "A": "Mengajukan tambahan waktu kepada percetakan agar usulan perubahan tampilan dapat dikerjakan lebih lengkap.",
+   "B": "Mengirim desain yang telah memenuhi kesepakatan dan menyimpan usulan hiasan untuk pengembangan berikutnya.",
+   "C": "Mengubah bagian hiasan yang paling terlihat agar masukan rekan tetap terakomodasi sebelum pengiriman.",
+   "D": "Meminta rekan menyelesaikan perubahan hiasan sementara Anda menyiapkan dokumen untuk proses pencetakan.",
+   "E": "Menunda pengiriman sampai tim mencapai kesepakatan mengenai tampilan yang paling menarik untuk digunakan."
+  },
+  "kunci": "B",
+  "pembahasan": "SKOR JAWABAN:\n\nSituasi ini menguji kemampuan membedakan kebutuhan utama dari penyempurnaan tambahan. B mendapat skor 5 karena menjaga tenggat ketika hasil sudah memenuhi standar yang disepakati. C mendapat skor 4 karena berusaha menampung masukan secara terbatas, tetapi perubahan tambahan tetap membutuhkan pemeriksaan ulang menjelang pengiriman. A mendapat skor 3 karena mengomunikasikan kebutuhan waktu, tetapi perpanjangan diajukan untuk perubahan yang tidak mendesak. D mendapat skor 2 karena pembagian pekerjaan belum memastikan perubahan dapat selesai dan diperiksa tepat waktu. E mendapat skor 1 karena menempatkan kesepakatan estetika tambahan di atas jadwal yang sudah ditetapkan.",
+  "poin": {
+   "B": 5,
+   "C": 4,
+   "A": 3,
+   "D": 2,
+   "E": 1
+  },
+  "gambar_pembahasan": [
+   "/soal-img/c1de024db62f40f7ba47bc3303f55478.jpg"
+  ]
+ },
+ {
+  "id": "S10-082",
+  "paket": 10,
+  "no": 82,
+  "bagian": "TKP",
+  "soal": "Anda menyadari telah menempelkan label tujuan yang tertukar pada dua paket perlengkapan pelatihan. Kendaraan pengiriman baru berangkat dan masih dapat dihubungi. Pelatihan berlangsung besok pagi. Sikap Anda adalah .... (Profesionalisme)",
+  "opsi": {
+   "A": "Melaporkan kesalahan kepada atasan dan meminta arahan mengenai langkah perbaikan pengiriman yang diperlukan.",
+   "B": "Menyiapkan pengiriman pengganti agar kedua lokasi tetap memperoleh perlengkapan sebelum kegiatan pelatihan dimulai.",
+   "C": "Mengabari penerima tentang kemungkinan kekeliruan agar paket diperiksa dengan teliti ketika tiba di lokasi.",
+   "D": "Menghubungi petugas pengiriman untuk memeriksa label dan mengoordinasikan koreksi tujuan sebelum paket tiba.",
+   "E": "Menghubungi petugas pengiriman untuk menahan penyerahan paket sampai Anda memastikan kembali rincian tujuan."
+  },
+  "kunci": "D",
+  "pembahasan": "SKOR JAWABAN:\n\nSituasi ini menguji kecepatan bertanggung jawab ketika kesalahan masih dapat diperbaiki. D mendapat skor 5 karena langsung mengupayakan koreksi pada proses pengiriman yang sedang berlangsung. E mendapat skor 4 karena mencegah penyerahan yang keliru, tetapi penyelesaian tujuan belum langsung dikoordinasikan. A mendapat skor 3 karena menunjukkan keterbukaan, tetapi menunggu arahan dapat mempersempit kesempatan perbaikan. B mendapat skor 2 karena berusaha menjaga pelatihan tetap berjalan, tetapi berpotensi menambah biaya sebelum pengiriman awal dikoreksi. C mendapat skor 1 karena membebankan pemeriksaan kepada penerima saat kesalahan dapat ditangani lebih awal.",
+  "poin": {
+   "D": 5,
+   "E": 4,
+   "A": 3,
+   "B": 2,
+   "C": 1
+  },
+  "gambar_pembahasan": [
+   "/soal-img/990fe8b195ff419b8a0f8e62a8afe80c.jpg"
+  ]
+ },
+ {
+  "id": "S10-083",
+  "paket": 10,
+  "no": 83,
+  "bagian": "TKP",
+  "soal": "Anda bersedia menggantikan jadwal rekan yang berhalangan. Namun, permintaan serupa terus berulang hingga mengganggu waktu penyelesaian tugas Anda sendiri. Koordinator belum mengetahui dampaknya. Sikap Anda adalah .... (Profesionalisme)",
+  "opsi": {
+   "A": "Membatasi bantuan pada waktu luang agar tugas utama Anda tetap memperoleh perhatian yang cukup.",
+   "B": "Meminta rekan mencari pengganti lain agar kesempatan membantu dapat dibagi kepada anggota lainnya.",
+   "C": "Meneruskan bantuan sambil menambah waktu kerja pribadi agar tanggung jawab Anda tetap dapat diselesaikan.",
+   "D": "Membicarakan batas bantuan dengan rekan berdasarkan jadwal tugas dan kapasitas kerja yang Anda miliki.",
+   "E": "Mengajukan peninjauan pembagian jadwal kepada koordinator dengan menjelaskan dampaknya terhadap penyelesaian tugas Anda."
+  },
+  "kunci": "E",
+  "pembahasan": "SKOR JAWABAN:\n\nSituasi ini menguji pengelolaan kapasitas kerja dan tanggung jawab terhadap tugas utama. E mendapat skor 5 karena membawa persoalan berulang kepada pihak yang dapat memperbaiki pembagian jadwal. D mendapat skor 4 karena menetapkan batas bantuan secara terbuka, tetapi penyesuaian masih terbatas pada kesepakatan antarrekan. A mendapat skor 3 karena menjaga kapasitas pribadi, tetapi belum memperjelas pengaturan penggantian. B mendapat skor 2 karena memindahkan pencarian pengganti tanpa menyelesaikan pola pembagian jadwal. C mendapat skor 1 karena mempertahankan pengaturan yang sudah mengganggu pekerjaan dengan mengandalkan tambahan waktu pribadi.",
+  "poin": {
+   "E": 5,
+   "D": 4,
+   "A": 3,
+   "B": 2,
+   "C": 1
+  },
+  "gambar_pembahasan": [
+   "/soal-img/f3184e9170374388b318538f376e3c3d.jpg"
+  ]
+ },
+ {
+  "id": "S10-084",
+  "paket": 10,
+  "no": 84,
+  "bagian": "TKP",
+  "soal": "Anda membantu menyiapkan rencana penempatan pegawai yang belum disahkan. Seorang rekan dekat meminta kepastian apakah namanya dipindahkan karena sedang mempertimbangkan kontrak tempat tinggal. Sikap Anda adalah .... (Profesionalisme)",
+  "opsi": {
+   "A": "Menyarankan rekan menunggu pengumuman dan membantu menyiapkan pertimbangan tempat tinggal berdasarkan kondisi saat ini.",
+   "B": "Menyampaikan gambaran arah penempatan agar rekan dapat mempersiapkan pilihan tempat tinggal lebih awal.",
+   "C": "Menjelaskan status rencana dan mengarahkan kebutuhan kepastian kepada pejabat yang berwenang memberikan informasi.",
+   "D": "Menjelaskan bahwa rencana belum disahkan dan menyarankan rekan menunggu informasi melalui pengumuman resmi.",
+   "E": "Menanyakan kepada anggota tim lain informasi apa yang sebaiknya disampaikan untuk membantu rekan tersebut."
+  },
+  "kunci": "C",
+  "pembahasan": "SKOR JAWABAN:\n\nSituasi ini menguji kemampuan menjaga batas informasi sekaligus merespons kebutuhan rekan secara profesional. C mendapat skor 5 karena menjaga kerahasiaan isi rencana dan menunjukkan jalur yang berwenang menangani kebutuhan kepastian. D mendapat skor 4 karena menjaga informasi, tetapi belum menawarkan saluran untuk menyampaikan kebutuhan yang mendesak. A mendapat skor 3 karena menunjukkan kepedulian, tetapi bantuan pribadi belum menjawab sumber ketidakpastian. E mendapat skor 2 karena pendapat anggota tim belum tentu memberikan kewenangan untuk membuka informasi. B mendapat skor 1 karena membagikan arah keputusan yang belum disahkan dapat memengaruhi keputusan pribadi rekan secara keliru.",
+  "poin": {
+   "C": 5,
+   "D": 4,
+   "A": 3,
+   "E": 2,
+   "B": 1
+  },
+  "gambar_pembahasan": [
+   "/soal-img/9650f032ba9944bbaa7e1c52108e62b7.jpg"
+  ]
+ },
+ {
+  "id": "S10-085",
+  "paket": 10,
+  "no": 85,
+  "bagian": "TKP",
+  "soal": "Anda menjadi koordinator tim yang beranggotakan seorang pegawai senior. Hasil pekerjaannya beberapa kali tidak memenuhi kriteria yang disepakati, tetapi anggota lain enggan mengoreksi karena menghormati pengalamannya. Sikap Anda adalah .... (Profesionalisme)",
+  "opsi": {
+   "A": "Membahas contoh ketidaksesuaian secara pribadi dengan pegawai tersebut untuk menyepakati perbaikan yang diperlukan.",
+   "B": "Mengingatkan kembali kriteria hasil kerja kepada tim agar pegawai tersebut dapat menyesuaikan pekerjaannya.",
+   "C": "Meminta anggota berpengalaman mendampingi pekerjaannya agar kekurangan dapat diperbaiki melalui kerja bersama.",
+   "D": "Membicarakan hasil kerjanya secara pribadi dan meminta peningkatan kualitas sesuai kriteria yang disepakati.",
+   "E": "Menyesuaikan pembagian tugas agar pegawai tersebut menangani bagian yang memerlukan pemeriksaan lebih sederhana."
+  },
+  "kunci": "A",
+  "pembahasan": "SKOR JAWABAN:\n\nSituasi ini menguji objektivitas dalam menjaga mutu sekaligus menghormati rekan kerja. A mendapat skor 5 karena umpan balik didasarkan pada contoh yang jelas dan menghasilkan kesepakatan perbaikan. D mendapat skor 4 karena menyampaikan koreksi secara pribadi berdasarkan kriteria, tetapi arah perbaikannya belum dibuat spesifik. B mendapat skor 3 karena menegaskan standar secara umum, tetapi persoalan berulang mungkin tidak terselesaikan melalui pengingat kepada tim. C mendapat skor 2 karena menyediakan dukungan, tetapi belum membahas kekurangan secara langsung dengan pegawai terkait. E mendapat skor 1 karena mengubah penugasan sebelum memberikan umpan balik dan kesempatan memperbaiki hasil kerja.",
+  "poin": {
+   "A": 5,
+   "D": 4,
+   "B": 3,
+   "C": 2,
+   "E": 1
+  },
+  "gambar_pembahasan": [
+   "/soal-img/e37592c26aeb411da1b2f3ac6ab7b145.jpg"
+  ]
+ },
+ {
+  "id": "S10-086",
+  "paket": 10,
+  "no": 86,
+  "bagian": "TKP",
+  "soal": "Anda mendampingi pelaksanaan MBG di wilayah yang terbiasa mengonsumsi sagu. Sebagian siswa kurang menerima menu berbahan nasi, sedangkan tim ingin mempertahankan standar gizi. Sikap Anda adalah .... (Sosial Budaya)",
+  "opsi": {
+   "A": "Mengajak siswa mengenal manfaat menu yang tersedia sambil menampung tanggapan tentang kebiasaan makan.",
+   "B": "Mengusulkan pengenalan menu baru secara bertahap agar siswa memiliki waktu untuk menyesuaikan diri.",
+   "C": "Meminta sekolah membiasakan siswa mengonsumsi menu yang tersedia agar pembagian makanan lebih seragam.",
+   "D": "Mengusulkan pilihan pangan setempat kepada tim gizi agar menu sesuai kebutuhan dan kebiasaan siswa.",
+   "E": "Menyediakan penjelasan kepada orang tua agar mereka membantu meningkatkan penerimaan siswa terhadap menu."
+  },
+  "kunci": "D",
+  "pembahasan": "SKOR JAWABAN:\n\nSituasi ini menguji kepekaan terhadap kebiasaan budaya dalam pelaksanaan program. D mendapat skor 5 karena membuka penyesuaian pangan lokal melalui pihak yang berwenang menjaga standar gizi. A mendapat skor 4 karena membangun komunikasi dua arah, tetapi penyesuaian menu belum diupayakan. B mendapat skor 3 karena memberi ruang adaptasi. E mendapat skor 2 karena mengandalkan orang tua untuk meningkatkan penerimaan. C mendapat skor 1 karena mengutamakan keseragaman meskipun kebiasaan makan setempat dapat dipertimbangkan.",
+  "poin": {
+   "D": 5,
+   "A": 4,
+   "B": 3,
+   "E": 2,
+   "C": 1
+  },
+  "gambar_pembahasan": [
+   "/soal-img/0bf847e9918c4129ba2544c6c34a0b02.jpg"
+  ]
+ },
+ {
+  "id": "S10-087",
+  "paket": 10,
+  "no": 87,
+  "bagian": "TKP",
+  "soal": "Anda menjadi relawan di pengungsian bencana. Beberapa perempuan enggan menyampaikan kebutuhan pribadi melalui meja layanan terbuka yang dijaga relawan laki-laki. Sikap Anda adalah .... (Sosial Budaya)",
+  "opsi": {
+   "A": "Meminta kepala keluarga menyampaikan kebutuhan anggota keluarganya agar pencatatan bantuan tetap berjalan lancar.",
+   "B": "Menawarkan pendampingan relawan perempuan agar penghuni lebih nyaman menyampaikan kebutuhannya kepada petugas.",
+   "C": "Mengajak penghuni membiasakan komunikasi dengan petugas yang tersedia agar pelayanan dapat berlangsung merata.",
+   "D": "Menyediakan formulir kebutuhan yang dapat diserahkan penghuni kepada petugas ketika antrean mulai lengang.",
+   "E": "Menawarkan pilihan penyampaian secara pribadi dengan petugas yang mereka rasa nyaman untuk diajak berbicara."
+  },
+  "kunci": "E",
+  "pembahasan": "SKOR JAWABAN:\n\nSituasi ini menguji penghormatan terhadap privasi dan kenyamanan masyarakat. E mendapat skor 5 karena memberikan pilihan petugas sekaligus ruang komunikasi yang lebih pribadi. B mendapat skor 4 karena merespons kebutuhan pendampingan, tetapi keterbukaan tempat layanan belum diatasi. D mendapat skor 3 karena menyediakan alternatif tertulis, meskipun penyerahannya masih bergantung pada keadaan antrean. C mendapat skor 2 karena meminta penghuni menyesuaikan diri. A mendapat skor 1 karena kebutuhan pribadi tetap disampaikan melalui perantara yang belum tentu mereka pilih.",
+  "poin": {
+   "E": 5,
+   "B": 4,
+   "D": 3,
+   "C": 2,
+   "A": 1
+  },
+  "gambar_pembahasan": [
+   "/soal-img/dc601e696c334338af5d3bee6a3890b4.jpg"
+  ]
+ },
+ {
+  "id": "S10-088",
+  "paket": 10,
+  "no": 88,
+  "bagian": "TKP",
+  "soal": "Anda mengikuti pemulihan lahan pascakebakaran. Tetua setempat menawarkan pengetahuan tentang tanaman yang cocok, tetapi anggota tim meragukannya karena tidak tercantum dalam panduan teknis. Sikap Anda adalah .... (Sosial Budaya)",
+  "opsi": {
+   "A": "Mengajak tim menelaah pengetahuan tetua bersama tenaga teknis untuk menentukan penerapan yang sesuai.",
+   "B": "Mendahulukan panduan teknis agar pilihan tanaman dapat mengikuti acuan yang sudah digunakan tim.",
+   "C": "Mencatat pengetahuan tetua dan meminta tenaga teknis mempertimbangkannya dalam penyusunan rencana pemulihan.",
+   "D": "Mengundang tetua menjelaskan pengalamannya agar anggota tim mengenal cara masyarakat mengelola lingkungan.",
+   "E": "Memberikan petak tersendiri kepada tetua agar pengetahuan lokal tetap memperoleh ruang dalam kegiatan."
+  },
+  "kunci": "A",
+  "pembahasan": "SKOR JAWABAN:\n\nSituasi ini menguji keterbukaan terhadap pengetahuan lokal. A mendapat skor 5 karena mempertemukan pengalaman masyarakat dengan penilaian teknis dalam menentukan penerapan. C mendapat skor 4 karena menyalurkan pengetahuan lokal untuk dipertimbangkan, tetapi belum membangun pembahasan langsung. D mendapat skor 3 karena meningkatkan pengenalan terhadap pengalaman masyarakat. E mendapat skor 2 karena memberi ruang secara terpisah sebelum kesesuaiannya dibahas. B mendapat skor 1 karena menjadikan ketiadaan dalam panduan sebagai alasan mengesampingkan masukan.",
+  "poin": {
+   "A": 5,
+   "C": 4,
+   "D": 3,
+   "E": 2,
+   "B": 1
+  },
+  "gambar_pembahasan": [
+   "/soal-img/2e17c9d29f46457083cfa83710e1cec6.jpg"
+  ]
+ },
+ {
+  "id": "S10-089",
+  "paket": 10,
+  "no": 89,
+  "bagian": "TKP",
+  "soal": "Anda menjadi panitia festival desa. Seorang anggota perempuan berpengalaman mengoperasikan perangkat suara, tetapi diusulkan mengurus konsumsi karena pekerjaan teknis dianggap lebih cocok untuk laki-laki. Sikap Anda adalah .... (Sosial Budaya)",
+  "opsi": {
+   "A": "Menawarkan pembagian waktu agar anggota tersebut dapat membantu pekerjaan teknis sekaligus bagian konsumsi.",
+   "B": "Mengikuti pembagian yang diusulkan sambil membuka kesempatan tugas teknis pada kegiatan desa berikutnya.",
+   "C": "Mengusulkan pembagian tugas berdasarkan kompetensi dan kesediaan anggota dengan meninjau penugasan yang dipersoalkan.",
+   "D": "Meminta anggota tersebut menunjukkan kemampuannya kembali agar panitia lebih yakin memberikan tugas teknis.",
+   "E": "Mengingatkan panitia bahwa perempuan dan laki-laki memiliki kesempatan yang setara dalam menjalankan tugas."
+  },
+  "kunci": "C",
+  "pembahasan": "SKOR JAWABAN:\n\nSituasi ini menguji penolakan terhadap stereotip gender. C mendapat skor 5 karena menerapkan kesetaraan langsung pada pembagian tugas berdasarkan kemampuan dan kesediaan. E mendapat skor 4 karena menegaskan prinsip yang tepat, tetapi penugasannya belum ditinjau. A mendapat skor 3 karena membuka kesempatan teknis dengan konsekuensi tambahan beban. D mendapat skor 2 karena meminta pembuktian ulang meskipun pengalamannya sudah diketahui. B mendapat skor 1 karena mempertahankan pembagian tugas yang didasarkan pada anggapan tentang gender.",
+  "poin": {
+   "C": 5,
+   "E": 4,
+   "A": 3,
+   "D": 2,
+   "B": 1
+  },
+  "gambar_pembahasan": [
+   "/soal-img/72c8b1f2b1334fc1856cf8aadae30039.jpg"
+  ]
+ },
+ {
+  "id": "S10-090",
+  "paket": 10,
+  "no": 90,
+  "bagian": "TKP",
+  "soal": "Anda mengelola grup kerja lintas usia. Pegawai muda menggunakan balasan singkat dan emoji untuk mengonfirmasi tugas, sedangkan beberapa pegawai senior menganggapnya kurang sopan dan tidak jelas. Sikap Anda adalah .... (Sosial Budaya)",
+  "opsi": {
+   "A": "Menjelaskan maksud balasan pegawai muda agar anggota senior tidak langsung menilainya sebagai ketidaksopanan.",
+   "B": "Menyepakati bentuk konfirmasi tugas yang jelas dengan tetap memberi ruang bagi gaya komunikasi berbeda.",
+   "C": "Mengingatkan anggota untuk mempertimbangkan kebiasaan penerima ketika memilih bentuk balasan dalam grup kerja.",
+   "D": "Membuat grup berdasarkan kelompok usia agar setiap anggota dapat berkomunikasi dengan lebih nyaman.",
+   "E": "Meminta pegawai muda menggunakan gaya komunikasi senior agar kesalahpahaman dalam grup segera berkurang."
+  },
+  "kunci": "B",
+  "pembahasan": "SKOR JAWABAN:\n\nSituasi ini menguji penyesuaian komunikasi lintas generasi. B mendapat skor 5 karena menetapkan kejelasan informasi sebagai kebutuhan bersama sambil menghargai perbedaan gaya. A mendapat skor 4 karena meluruskan penilaian senior, tetapi belum memastikan konfirmasi tugas mudah dimengerti. C mendapat skor 3 karena mendorong kepekaan terhadap penerima. E mendapat skor 2 karena menempatkan penyesuaian pada satu kelompok usia. D mendapat skor 1 karena pemisahan grup dapat memperkuat jarak dan menghambat koordinasi.",
+  "poin": {
+   "B": 5,
+   "A": 4,
+   "C": 3,
+   "E": 2,
+   "D": 1
+  },
+  "gambar_pembahasan": [
+   "/soal-img/6f05575302d441efb0da064994a4a094.jpg"
+  ]
+ },
+ {
+  "id": "S10-091",
+  "paket": 10,
+  "no": 91,
+  "bagian": "TKP",
+  "soal": "Anda mengadakan makan bersama warga dari berbagai latar budaya dan agama. Beberapa peserta ragu mengambil hidangan karena memiliki pantangan makanan, sedangkan informasi bahan belum tersedia. Sikap Anda adalah .... (Sosial Budaya)",
+  "opsi": {
+   "A": "Menyiapkan meja khusus berdasarkan kelompok peserta agar pemilihan makanan menjadi lebih mudah dilakukan.",
+   "B": "Menyarankan peserta membawa makanan sendiri agar kebutuhan masing-masing dapat dipenuhi dengan lebih pasti.",
+   "C": "Menghubungi penyedia hidangan untuk menjelaskan bahan makanan kepada peserta yang menyampaikan keraguan.",
+   "D": "Memastikan keterangan bahan tersedia agar peserta dapat memilih hidangan sesuai kebutuhan dan keyakinannya.",
+   "E": "Menawarkan hidangan alternatif yang bahannya sudah diketahui kepada peserta yang masih merasa ragu."
+  },
+  "kunci": "D",
+  "pembahasan": "SKOR JAWABAN:\n\nSituasi ini menguji penghormatan terhadap perbedaan kebutuhan makan. D mendapat skor 5 karena memberikan informasi yang dapat digunakan peserta secara mandiri tanpa harus menjelaskan identitasnya. C mendapat skor 4 karena menyediakan penjelasan yang akurat, tetapi bergantung pada pertanyaan peserta. E mendapat skor 3 karena memberi alternatif langsung dengan pilihan lebih terbatas. A mendapat skor 2 karena mengelompokkan peserta berdasarkan asumsi kebutuhan. B mendapat skor 1 karena memindahkan tanggung jawab penyediaan pilihan kepada peserta.",
+  "poin": {
+   "D": 5,
+   "C": 4,
+   "E": 3,
+   "A": 2,
+   "B": 1
+  },
+  "gambar_pembahasan": [
+   "/soal-img/2b98136c7017499b9ca33014ffa19cc2.jpg"
+  ]
+ },
+ {
+  "id": "S10-092",
+  "paket": 10,
+  "no": 92,
+  "bagian": "TKP",
+  "soal": "Anda menjadi pengurus lingkungan. Warga pendatang bersedia membantu kegiatan kampung, tetapi keberatan mengikuti bagian upacara adat karena keyakinannya. Beberapa warga menilai sikap itu sebagai penolakan terhadap kebersamaan. Sikap Anda adalah .... (Sosial Budaya)",
+  "opsi": {
+   "A": "Menyepakati bentuk kontribusi yang dapat diikuti pendatang dengan tetap menghormati batas keyakinan mereka.",
+   "B": "Menjelaskan kesediaan pendatang membantu agar warga melihat bahwa mereka tetap ingin menjaga kebersamaan.",
+   "C": "Meminta pendatang hadir sebagai penonton agar penghormatan terhadap kegiatan adat tetap dapat terlihat.",
+   "D": "Menyarankan pendatang membantu setelah upacara selesai agar perbedaan sikap tidak menjadi perhatian warga.",
+   "E": "Mengajak warga membedakan penghormatan terhadap adat dari kewajiban mengikuti bagian upacara yang bersifat keyakinan."
+  },
+  "kunci": "A",
+  "pembahasan": "SKOR JAWABAN:\n\nSituasi ini menguji kemampuan menjaga kebersamaan tanpa memaksakan praktik keyakinan. A mendapat skor 5 karena menghasilkan bentuk partisipasi yang dapat diterima kedua pihak. E mendapat skor 4 karena meluruskan pemaknaan penghormatan, tetapi bentuk keterlibatan belum disepakati. B mendapat skor 3 karena memperbaiki pandangan terhadap pendatang. C mendapat skor 2 karena menentukan bentuk kehadiran sebelum mengetahui kenyamanan mereka. D mendapat skor 1 karena menyembunyikan perbedaan melalui pemisahan waktu, bukan membangun penerimaan.",
+  "poin": {
+   "A": 5,
+   "E": 4,
+   "B": 3,
+   "C": 2,
+   "D": 1
+  },
+  "gambar_pembahasan": [
+   "/soal-img/f250d00cf5834594a7a4d5b8540826ff.jpg"
+  ]
+ },
+ {
+  "id": "S10-093",
+  "paket": 10,
+  "no": 93,
+  "bagian": "TKP",
+  "soal": "Anda mengoordinasikan pertunjukan budaya. Seorang pengguna kursi roda ingin tampil, tetapi panitia langsung menawarinya tugas administrasi karena menganggap penampilan panggung akan menyulitkannya. Sikap Anda adalah .... (Sosial Budaya)",
+  "opsi": {
+   "A": "Menawarkan peran pembawa acara agar ia tetap dapat tampil dengan kebutuhan gerak yang lebih sedikit.",
+   "B": "Meminta panitia membuka kesempatan tampil dan menyiapkan dukungan akses yang diperlukan peserta tersebut.",
+   "C": "Membahas bentuk penampilan dan kebutuhan akses dengannya sebelum menentukan penyesuaian bersama tim panggung.",
+   "D": "Mengundangnya mengikuti latihan awal agar panitia dapat melihat bentuk keterlibatan yang paling memungkinkan.",
+   "E": "Menguatkan perannya dalam administrasi agar kontribusinya tetap mendapat pengakuan dalam penyelenggaraan pertunjukan."
+  },
+  "kunci": "C",
+  "pembahasan": "SKOR JAWABAN:\n\nSituasi ini menguji penghormatan terhadap pilihan dan kemampuan penyandang disabilitas. C mendapat skor 5 karena melibatkan peserta dalam menentukan penampilan dan dukungan yang dibutuhkan. B mendapat skor 4 karena membuka akses, tetapi kebutuhan spesifiknya belum digali langsung. D mendapat skor 3 karena memberi kesempatan mencoba, meskipun penentuan masih berpusat pada panitia. A mendapat skor 2 karena menetapkan peran berdasarkan perkiraan keterbatasan. E mendapat skor 1 karena mempertahankan penugasan yang tidak sesuai dengan minat yang telah disampaikan.",
+  "poin": {
+   "C": 5,
+   "B": 4,
+   "D": 3,
+   "A": 2,
+   "E": 1
+  },
+  "gambar_pembahasan": [
+   "/soal-img/e466c3775f7e41f6852d4beeb581cf2f.jpg"
+  ]
+ },
+ {
+  "id": "S10-094",
+  "paket": 10,
+  "no": 94,
+  "bagian": "TKP",
+  "soal": "Anda mendampingi usaha kain tradisional. Desainer muda ingin menyederhanakan motif agar diminati pembeli, tetapi perajin menyatakan beberapa unsur memiliki makna adat yang perlu dipertahankan. Sikap Anda adalah .... (Sosial Budaya)",
+  "opsi": {
+   "A": "Mengusulkan dua versi produk agar desain tradisional dan desain baru sama-sama memperoleh pasar.",
+   "B": "Membatasi desain baru pada jumlah kecil agar tanggapan masyarakat dapat diketahui sebelum produksi diperluas.",
+   "C": "Mendahulukan desain yang paling diminati pembeli agar usaha perajin tetap berkembang dan menghasilkan pendapatan.",
+   "D": "Meminta desainer memperoleh persetujuan perajin sebelum menggunakan penyederhanaan motif pada produk yang dipasarkan.",
+   "E": "Mempertemukan keduanya untuk menentukan unsur bermakna adat dan bagian yang dapat dikembangkan bersama."
+  },
+  "kunci": "E",
+  "pembahasan": "SKOR JAWABAN:\n\nSituasi ini menguji keseimbangan antara inovasi dan penghormatan terhadap makna budaya. E mendapat skor 5 karena memperjelas batas pengembangan berdasarkan pengetahuan perajin dan gagasan desainer. D mendapat skor 4 karena menghormati persetujuan perajin, tetapi belum membantu merumuskan bagian yang dapat diubah. A mendapat skor 3 karena memberi ruang bagi dua desain tanpa menyelesaikan persoalan makna. B mendapat skor 2 karena skala produksi tidak menentukan kesesuaian budaya. C mendapat skor 1 karena mendahulukan pasar sebelum membahas keberatan yang relevan.",
+  "poin": {
+   "E": 5,
+   "D": 4,
+   "A": 3,
+   "B": 2,
+   "C": 1
+  },
+  "gambar_pembahasan": [
+   "/soal-img/7a73cb08ab834db482714780c9245c20.jpg"
+  ]
+ },
+ {
+  "id": "S10-095",
+  "paket": 10,
+  "no": 95,
+  "bagian": "TKP",
+  "soal": "Anda memakai aplikasi kecerdasan buatan untuk menyusun bahan pelatihan. Jawabannya terlihat meyakinkan, tetapi beberapa rujukan yang dicantumkan tidak ditemukan saat dibuka. Materi akan dibagikan besok. Sikap Anda adalah .... (TIK)",
+  "opsi": {
+   "A": "Meminta rekan membaca materi untuk menilai apakah penjelasannya sesuai dengan pengalaman kerja mereka.",
+   "B": "Membandingkan jawaban dengan aplikasi kecerdasan buatan lain agar informasi yang sama dapat dipilih.",
+   "C": "Memeriksa klaim penting pada sumber asli dan memperbaiki materi berdasarkan informasi yang terverifikasi.",
+   "D": "Menghapus daftar rujukan yang bermasalah agar materi lebih ringkas ketika dibagikan kepada peserta.",
+   "E": "Mengganti rujukan yang tidak ditemukan dengan sumber tepercaya yang membahas topik materi tersebut."
+  },
+  "kunci": "C",
+  "pembahasan": "SKOR JAWABAN:\n\nSituasi ini menguji sikap kritis terhadap keluaran kecerdasan buatan. C mendapat skor 5 karena memeriksa kebenaran klaim dan menyesuaikan isi materi. E mendapat skor 4 karena mencari sumber tepercaya, tetapi kesamaan topik belum memastikan sumber mendukung setiap klaim. A mendapat skor 3 karena menyediakan pemeriksaan tambahan berdasarkan pengalaman. B mendapat skor 2 karena kesamaan jawaban antaraplikasi bukan bukti kebenaran. D mendapat skor 1 karena menghilangkan rujukan tanpa menyelesaikan kemungkinan kesalahan isi.",
+  "poin": {
+   "C": 5,
+   "E": 4,
+   "A": 3,
+   "B": 2,
+   "D": 1
+  },
+  "gambar_pembahasan": [
+   "/soal-img/93889e7be02b4391acd94709deb86364.jpg"
+  ]
+ },
+ {
+  "id": "S10-096",
+  "paket": 10,
+  "no": 96,
+  "bagian": "TKP",
+  "soal": "Anda menerima tautan pembaruan akun kerja melalui grup pegawai. Halamannya menyerupai situs kantor, tetapi meminta kata sandi email pribadi. Pengirim mengaku meneruskan pesan dari bagian administrasi. Sikap Anda adalah .... (TIK)",
+  "opsi": {
+   "A": "Memastikan keaslian permintaan melalui kontak resmi pengelola sebelum memasukkan informasi pada halaman tersebut.",
+   "B": "Mengisi data yang diminta lalu mengganti kata sandi agar akun tetap dapat digunakan dengan aman.",
+   "C": "Menanyakan asal tautan kepada pengirim sebelum memutuskan apakah pembaruan akun perlu segera dilakukan.",
+   "D": "Menunda pengisian dan meneruskan tautan kepada petugas TI untuk diperiksa melalui saluran resmi.",
+   "E": "Membandingkan pengalaman rekan yang sudah mengisi agar dapat menilai apakah prosesnya berjalan normal."
+  },
+  "kunci": "A",
+  "pembahasan": "SKOR JAWABAN:\n\nSituasi ini menguji verifikasi permintaan data yang mencurigakan. A mendapat skor 5 karena memeriksa keabsahan permintaan langsung melalui kontak resmi yang dikenal. D mendapat skor 4 karena menghindari pengisian dan meminta pemeriksaan teknis, tetapi konfirmasi kebutuhan pembaruan belum dilakukan langsung. C mendapat skor 3 karena menelusuri asal pesan, meskipun pengirim juga sekadar meneruskan. E mendapat skor 2 karena keberhasilan pengisian tidak membuktikan keamanan. B mendapat skor 1 karena data sudah terpapar sebelum kata sandi diganti.Situasi ini menguji verifikasi permintaan data yang mencurigakan. A mendapat skor 5 karena memeriksa keabsahan permintaan langsung melalui kontak resmi yang dikenal. D mendapat skor 4 karena menghindari pengisian dan meminta pemeriksaan teknis, tetapi konfirmasi kebutuhan pembaruan belum dilakukan langsung. C mendapat skor 3 karena menelusuri asal pesan, meskipun pengirim juga sekadar meneruskan. E mendapat skor 2 karena keberhasilan pengisian tidak membuktikan keamanan. B mendapat skor 1 karena data sudah terpapar sebelum kata sandi diganti.",
+  "poin": {
+   "A": 5,
+   "D": 4,
+   "C": 3,
+   "E": 2,
+   "B": 1
+  },
+  "gambar_pembahasan": [
+   "/soal-img/825ba85495f64f128efb794749515dfe.jpg"
+  ]
+ },
+ {
+  "id": "S10-097",
+  "paket": 10,
+  "no": 97,
+  "bagian": "TKP",
+  "soal": "Anda menerima pesan suara dari nomor baru yang terdengar seperti atasan. Pesan itu meminta pengiriman dokumen internal segera, sedangkan atasan sedang mengikuti kegiatan di luar kantor. Sikap Anda adalah .... (TIK)",
+  "opsi": {
+   "A": "Meminta pengirim menjelaskan kegiatan kantor yang sedang berlangsung untuk memastikan kedekatannya dengan instansi.",
+   "B": "Menahan pengiriman dan meminta bantuan sekretariat untuk memastikan bahwa permintaan tersebut berasal dari atasan.",
+   "C": "Mengirim bagian dokumen yang dianggap kurang sensitif sambil menunggu konfirmasi lebih lanjut dari pengirim.",
+   "D": "Membandingkan nomor pengirim dengan informasi kontak yang tersimpan dalam daftar komunikasi pegawai kantor.",
+   "E": "Menghubungi atasan melalui kontak yang sudah dikenal untuk mengonfirmasi permintaan sebelum dokumen dibagikan."
+  },
+  "kunci": "E",
+  "pembahasan": "SKOR JAWABAN:\n\nSituasi ini menguji kewaspadaan terhadap penyamaran identitas melalui suara. E mendapat skor 5 karena menggunakan jalur komunikasi independen yang telah dikenal. B mendapat skor 4 karena melibatkan perantara resmi untuk verifikasi, tetapi konfirmasi dapat berlangsung lebih panjang. D mendapat skor 3 karena memeriksa nomor, meskipun nomor baru belum membuktikan identitas maupun penipuan. A mendapat skor 2 karena informasi kegiatan dapat diketahui pihak lain. C mendapat skor 1 karena tetap membagikan dokumen sebelum identitas penerima dipastikan.",
+  "poin": {
+   "E": 5,
+   "B": 4,
+   "D": 3,
+   "A": 2,
+   "C": 1
+  },
+  "gambar_pembahasan": [
+   "/soal-img/ef85a6f3baf545d4a926877dbeacff69.jpg"
+  ]
+ },
+ {
+  "id": "S10-098",
+  "paket": 10,
+  "no": 98,
+  "bagian": "TKP",
+  "soal": "Anda mengerjakan dokumen bersama secara daring. Seorang rekan tidak sengaja mengganti beberapa bagian, sementara anggota lain sudah menambahkan isi baru setelah perubahan tersebut. Sikap Anda adalah .... (TIK)",
+  "opsi": {
+   "A": "Menyalin tambahan terbaru lalu mengembalikan dokumen ke versi sebelum perubahan yang keliru terjadi.",
+   "B": "Meninjau riwayat versi dan memulihkan bagian yang keliru dengan mempertahankan perubahan lain yang benar.",
+   "C": "Meminta anggota mengirim ulang bagiannya agar dokumen dapat disusun kembali dari kontribusi masing-masing.",
+   "D": "Memulihkan versi terakhir sebelum kesalahan lalu meminta anggota memasukkan kembali tambahan yang belum tercantum.",
+   "E": "Membandingkan dokumen dengan salinan cadangan lalu memperbaiki bagian yang diketahui mengalami perubahan keliru."
+  },
+  "kunci": "B",
+  "pembahasan": "SKOR JAWABAN:\n\nSituasi ini menguji pemanfaatan fitur kolaborasi dan pemulihan dokumen. B mendapat skor 5 karena menggunakan riwayat perubahan secara terarah dan mempertahankan pekerjaan yang masih benar. A mendapat skor 4 karena mengamankan tambahan terbaru, tetapi memerlukan pengembalian serta penggabungan ulang. E mendapat skor 3 karena menggunakan cadangan yang mungkin belum mencakup perubahan terakhir. C mendapat skor 2 karena membebankan penyusunan ulang kepada tim. D mendapat skor 1 karena mengembalikan dokumen sebelum mengamankan tambahan yang sudah dibuat.",
+  "poin": {
+   "B": 5,
+   "A": 4,
+   "E": 3,
+   "C": 2,
+   "D": 1
+  },
+  "gambar_pembahasan": [
+   "/soal-img/1592b96f04a0403892b0900bada5c215.jpg"
+  ]
+ },
+ {
+  "id": "S10-099",
+  "paket": 10,
+  "no": 99,
+  "bagian": "TKP",
+  "soal": "Anda mengimpor daftar peserta ke aplikasi pelatihan. Kode peserta yang diawali angka nol berubah, sehingga beberapa identitas tidak cocok dengan daftar sumber. File asli masih tersedia. Sikap Anda adalah .... (TIK)",
+  "opsi": {
+   "A": "Memperbaiki kode yang diketahui berubah dengan membandingkannya satu per satu pada daftar sumber.",
+   "B": "Meminta peserta mengonfirmasi kode masing-masing agar kesalahan dapat diperbaiki ketika pendaftaran ulang berlangsung.",
+   "C": "Mengatur kolom kode sebagai teks lalu mengimpor ulang daftar peserta menggunakan file asli.",
+   "D": "Menguji impor sebagian data dengan format teks sebelum menerapkannya pada daftar peserta lengkap.",
+   "E": "Menggunakan kode hasil impor sebagai identitas baru agar pengelolaan peserta mengikuti format aplikasi."
+  },
+  "kunci": "D",
+  "pembahasan": "SKOR JAWABAN:\n\nSituasi ini menguji ketelitian dalam memindahkan data antarperangkat lunak. D mendapat skor 5 karena menguji pengaturan pada sampel sebelum memproses daftar lengkap. C mendapat skor 4 karena memperbaiki tipe data dan menggunakan sumber asli, tetapi hasilnya belum diuji lebih dahulu. A mendapat skor 3 karena dapat memperbaiki data dengan beban pemeriksaan manual. B mendapat skor 2 karena memindahkan pemeriksaan kepada peserta. E mendapat skor 1 karena mengubah identitas untuk menyesuaikan kesalahan impor.",
+  "poin": {
+   "D": 5,
+   "C": 4,
+   "A": 3,
+   "B": 2,
+   "E": 1
+  },
+  "gambar_pembahasan": [
+   "/soal-img/3381783dba3341419eed57ce1a04834d.jpg"
+  ]
+ },
+ {
+  "id": "S10-100",
+  "paket": 10,
+  "no": 100,
+  "bagian": "TKP",
+  "soal": "Anda akan menggunakan aplikasi presentasi versi baru untuk acara besok. Berkas lama memuat video dan animasi khusus, sedangkan komputer cadangan tersedia untuk pengujian. Sikap Anda adalah .... (TIK)",
+  "opsi": {
+   "A": "Memperbarui aplikasi menjelang acara agar fitur terbaru dapat langsung digunakan dalam presentasi.",
+   "B": "Menggunakan versi lama yang sudah teruji dan menjadwalkan pemeriksaan versi baru setelah acara.",
+   "C": "Membuat cadangan berkas sebelum memperbarui aplikasi lalu memeriksa kembali isi presentasi pada perangkat utama.",
+   "D": "Mengubah presentasi menjadi gambar agar tampilannya tetap seragam ketika dibuka menggunakan aplikasi baru.",
+   "E": "Menguji salinan presentasi pada komputer cadangan sebelum menentukan penggunaan versi baru dalam acara."
+  },
+  "kunci": "E",
+  "pembahasan": "SKOR JAWABAN:\n\nSituasi ini menguji kesiapan menggunakan teknologi baru tanpa mengganggu pekerjaan utama. E mendapat skor 5 karena menguji kecocokan pada perangkat terpisah sebelum menentukan penggunaan. C mendapat skor 4 karena menyediakan cadangan dan pemeriksaan, tetapi perubahan langsung dilakukan pada perangkat utama. B mendapat skor 3 karena menjaga kesiapan melalui versi yang teruji, meskipun kesempatan pengujian belum dimanfaatkan. D mendapat skor 2 karena mengorbankan video dan animasi. A mendapat skor 1 karena pembaruan dilakukan terlalu dekat dengan acara.",
+  "poin": {
+   "E": 5,
+   "C": 4,
+   "B": 3,
+   "D": 2,
+   "A": 1
+  },
+  "gambar_pembahasan": [
+   "/soal-img/619856dcd11c42d78a8d80d61a14e9ee.jpg"
+  ]
+ },
+ {
+  "id": "S10-101",
+  "paket": 10,
+  "no": 101,
+  "bagian": "TKP",
+  "soal": "Anda mengelola akun informasi warga saat kebakaran hutan dan lahan. Sebuah peta titik api viral disebut menggambarkan kondisi desa hari ini, tetapi tanggal dan batas wilayahnya tidak terlihat. Sikap Anda adalah .... (TIK)",
+  "opsi": {
+   "A": "Memeriksa sumber peta beserta waktu dan cakupan wilayahnya sebelum menyusun informasi untuk warga.",
+   "B": "Membandingkan peta dengan unggahan yang paling banyak dibagikan agar informasi yang disampaikan tetap seragam.",
+   "C": "Menanyakan asal peta kepada pengunggah dan menunda penyebarannya sampai keterangan tambahan diperoleh.",
+   "D": "Mencari peta dari kanal resmi dan menggunakan informasi terbaru sebagai pengganti unggahan tersebut.",
+   "E": "Membagikan peta dengan keterangan belum terkonfirmasi agar warga dapat meningkatkan kewaspadaan lebih awal."
+  },
+  "kunci": "A",
+  "pembahasan": "SKOR JAWABAN:\n\nSituasi ini menguji kemampuan menilai informasi spasial digital. A mendapat skor 5 karena memeriksa unsur yang menentukan relevansi peta bagi desa dan waktu kejadian. D mendapat skor 4 karena mencari sumber resmi, tetapi informasi terbaru tetap perlu dipastikan cakupan wilayahnya. C mendapat skor 3 karena menelusuri asal dan menahan penyebaran. B mendapat skor 2 karena banyaknya unggahan tidak memastikan ketepatan. E mendapat skor 1 karena keterangan belum terkonfirmasi tidak mencegah peta keliru memicu keresahan.",
+  "poin": {
+   "A": 5,
+   "D": 4,
+   "C": 3,
+   "B": 2,
+   "E": 1
+  },
+  "gambar_pembahasan": [
+   "/soal-img/b2d8149075c740e490c269262d9ae72b.jpg"
+  ]
+ },
+ {
+  "id": "S10-102",
+  "paket": 10,
+  "no": 102,
+  "bagian": "TKP",
+  "soal": "Anda membuat formulir pendaftaran pelatihan daring. Seorang calon peserta tunanetra melaporkan bahwa beberapa kolom tidak terbaca oleh aplikasi pembaca layar, padahal tenggat pendaftaran masih tiga hari. Sikap Anda adalah .... (TIK)",
+  "opsi": {
+   "A": "Meminta pendamping peserta membantu mengisi agar pendaftaran dapat selesai sesuai jadwal yang ditetapkan.",
+   "B": "Menawarkan pengisian melalui telepon agar data peserta tetap tercatat sebelum tenggat pendaftaran berakhir.",
+   "C": "Menambah waktu pendaftaran bagi peserta tersebut agar ia dapat mencari cara pengisian yang sesuai.",
+   "D": "Memperbaiki label kolom dan menguji formulir dengan pembaca layar sebelum meminta peserta mencoba kembali.",
+   "E": "Menyediakan formulir alternatif yang dapat diakses sambil meneruskan kendala kepada pengelola formulir utama."
+  },
+  "kunci": "D",
+  "pembahasan": "SKOR JAWABAN:\n\nSituasi ini menguji pemanfaatan teknologi yang dapat diakses beragam pengguna. D mendapat skor 5 karena memperbaiki penyebab kendala pada formulir utama dan menguji hasilnya. E mendapat skor 4 karena menyediakan jalur yang dapat diakses, tetapi perbaikan layanan utama belum dipastikan. B mendapat skor 3 karena menjaga kesempatan mendaftar dengan bantuan petugas. A mendapat skor 2 karena menggantungkan akses pada pendamping. C mendapat skor 1 karena tambahan waktu belum mengatasi kolom yang tidak terbaca.",
+  "poin": {
+   "D": 5,
+   "E": 4,
+   "B": 3,
+   "A": 2,
+   "C": 1
+  },
+  "gambar_pembahasan": [
+   "/soal-img/6cd81caec80d43bb9dde62b458497da0.jpg"
+  ]
+ },
+ {
+  "id": "S10-103",
+  "paket": 10,
+  "no": 103,
+  "bagian": "TKP",
+  "soal": "Anda mendata bantuan di posko yang koneksi internetnya sering terputus. Beberapa petugas mencatat penerima secara terpisah sehingga nama yang sama berisiko masuk lebih dari sekali saat data digabungkan. Sikap Anda adalah .... (TIK)",
+  "opsi": {
+   "A": "Menyeragamkan format pencatatan agar data lebih mudah digabungkan.",
+   "B": "Memeriksa kesamaan identitas penerima sebelum menggabungkan seluruh catatan.",
+   "C": "Mengurutkan nama penerima untuk memudahkan pemeriksaan setelah penggabungan.",
+   "D": "Menyepakati format luring dengan identitas unik setiap penerima.",
+   "E": "Mengunggah catatan secara bergiliran saat koneksi internet tersedia."
+  },
+  "kunci": "D",
+  "pembahasan": "SKOR JAWABAN:\n\nSituasi ini menguji kemampuan menjaga ketepatan data ketika koneksi internet terbatas. Pencatatan perlu tetap berjalan dengan acuan yang memudahkan pendeteksian penerima ganda. D mendapat skor 5 karena format luring dengan identitas unik membantu petugas mencatat secara konsisten tanpa bergantung pada internet. Identitas yang sama untuk orang yang sama menjadi acuan pemeriksaan saat berbagai catatan digabungkan. B mendapat skor 4 karena pemeriksaan identitas sebelum penggabungan dapat menemukan pencatatan berulang. Namun, langkah ini belum menyeragamkan pencatatan sejak awal sehingga pemeriksaan dapat lebih sulit apabila informasi identitas tidak lengkap. A mendapat skor 3 karena keseragaman format memudahkan penggabungan, tetapi belum menetapkan identitas pembeda antar penerima. C mendapat skor 2 karena pengurutan nama membantu pemeriksaan awal terhadap kemungkinan data ganda. Namun, kesamaan nama belum tentu menunjukkan orang yang sama, sedangkan perbedaan penulisan dapat menyamarkan pencatatan berulang. E mendapat skor 1 karena pengunggahan bergiliran hanya mengatur proses pengiriman data ketika koneksi tersedia. Cara tersebut belum mengatasi risiko penerima yang sama tercatat dalam beberapa catatan petugas.",
+  "poin": {
+   "D": 5,
+   "B": 4,
+   "A": 3,
+   "C": 2,
+   "E": 1
+  },
+  "gambar_pembahasan": [
+   "/soal-img/0f5972a33335477eb30c16ef395dc7e0.jpg"
+  ]
+ },
+ {
+  "id": "S10-104",
+  "paket": 10,
+  "no": 104,
+  "bagian": "TKP",
+  "soal": "Anda mencoba aplikasi pemindai dokumen untuk pekerjaan kantor. Aplikasi meminta akses kamera, kontak, dan lokasi, padahal kebutuhan Anda adalah mengubah dokumen kertas menjadi berkas digital. Sikap Anda adalah .... (TIK)",
+  "opsi": {
+   "A": "Memeriksa penjelasan penggunaan data sebelum menentukan apakah izin aplikasi sesuai dengan kebutuhan pekerjaan.",
+   "B": "Memberikan izin selama pemindaian berlangsung lalu menonaktifkannya kembali setelah dokumen selesai disimpan.",
+   "C": "Membatasi izin sesuai fungsi pemindaian dan memilih aplikasi lain bila akses berlebihan diwajibkan.",
+   "D": "Mengikuti pengaturan bawaan aplikasi agar fungsi pemindaian dapat digunakan dengan lebih lancar.",
+   "E": "Mencari aplikasi sejenis dengan penilaian pengguna yang lebih baik untuk membandingkan kebutuhan izinnya."
+  },
+  "kunci": "C",
+  "pembahasan": "SKOR JAWABAN:\n\nSituasi ini menguji pengendalian akses aplikasi terhadap data perangkat. C mendapat skor 5 karena menerapkan pembatasan izin berdasarkan kebutuhan dan menyediakan pilihan ketika akses berlebihan dipaksakan. A mendapat skor 4 karena memeriksa penggunaan data, tetapi pembatasan izin belum dilakukan. E mendapat skor 3 karena membandingkan aplikasi, meskipun penilaian pengguna tidak menjamin praktik privasinya. B mendapat skor 2 karena akses sementara tetap memungkinkan data dibaca selama izin aktif. D mendapat skor 1 karena menerima pengaturan tanpa menilai kesesuaian akses.",
+  "poin": {
+   "C": 5,
+   "A": 4,
+   "E": 3,
+   "B": 2,
+   "D": 1
+  },
+  "gambar_pembahasan": [
+   "/soal-img/c09e895f77474c8d9075dba4361dae09.jpg"
+  ]
+ },
+ {
+  "id": "S10-105",
+  "paket": 10,
+  "no": 105,
+  "bagian": "TKP",
+  "soal": "Anda memandu diskusi evaluasi MBG. Seorang peserta menyampaikan kritik tentang keterlambatan distribusi berdasarkan catatan sekolah, tetapi peserta lain menyebutnya radikal karena dianggap menentang program pemerintah. Sikap Anda adalah .... (Anti Radikalisme)",
+  "opsi": {
+   "A": "Meluruskan pelabelan tersebut dan mengembalikan pembahasan pada bukti serta usulan perbaikan distribusi.",
+   "B": "Meminta kedua peserta membicarakan perselisihannya setelah forum agar agenda evaluasi tetap berjalan.",
+   "C": "Mengganti pembicara sementara agar peserta dapat menenangkan diri sebelum diskusi kembali dilanjutkan.",
+   "D": "Membatasi pembahasan pada capaian program agar pertemuan tetap menghasilkan suasana yang mendukung.",
+   "E": "Meminta peserta menanggapi isi kritik secara santun dan menghindari penilaian terhadap pribadi pembicara."
+  },
+  "kunci": "A",
+  "pembahasan": "SKOR JAWABAN:\n\nSituasi ini menguji kemampuan membedakan kritik yang sah dari radikalisme. A mendapat skor 5 karena memperbaiki pelabelan yang keliru sekaligus menjaga evaluasi berbasis bukti. E mendapat skor 4 karena memperbaiki etika diskusi, tetapi belum secara tegas meluruskan anggapan bahwa kritik merupakan radikalisme. B mendapat skor 3 karena mengupayakan dialog, tetapi kesalahpahaman peserta forum masih tertinggal. C mendapat skor 2 karena meredakan suasana tanpa memperbaiki persoalan utama. D mendapat skor 1 karena membatasi evaluasi dan dapat memperkuat anggapan bahwa kritik terhadap program tidak dapat diterima.",
+  "poin": {
+   "A": 5,
+   "E": 4,
+   "B": 3,
+   "C": 2,
+   "D": 1
+  },
+  "gambar_pembahasan": [
+   "/soal-img/25154786daa7419588a5a2e54c195585.jpg"
+  ]
+ },
+ {
+  "id": "S10-106",
+  "paket": 10,
+  "no": 106,
+  "bagian": "TKP",
+  "soal": "Anda berada dalam grup warga terdampak kebakaran hutan dan lahan. Beberapa anggota menyusun rencana menyerang rumah orang yang mereka tuduh sebagai pelaku pada malam itu. Identitas pelaku belum dipastikan. Sikap Anda adalah .... (Anti Radikalisme)",
+  "opsi": {
+   "A": "Menghubungi pengusul aksi secara pribadi untuk membujuknya membatalkan rencana penyerangan tersebut.",
+   "B": "Menghubungi pengusul aksi secara pribadi untuk membujuknya membatalkan rencana penyerangan tersebut.",
+   "C": "Menyampaikan bukti rencana kepada aparat agar ancaman dapat segera dicegah melalui penanganan berwenang.",
+   "D": "Meneruskan rencana kepada ketua lingkungan agar segera mengupayakan pencegahan bersama pihak berwenang.",
+   "E": "Mengusulkan rapat warga keesokan harinya untuk membahas tuduhan dan menentukan langkah bersama."
+  },
+  "kunci": "C",
+  "pembahasan": "SKOR JAWABAN:\n\nSituasi ini menguji respons terhadap ancaman kekerasan yang sudah memiliki sasaran dan waktu. C mendapat skor 5 karena langsung menyampaikan informasi kepada pihak yang dapat melakukan pencegahan. D mendapat skor 4 karena melibatkan pemimpin lingkungan dan pihak berwenang, tetapi masih melalui perantara ketika waktunya mendesak. A mendapat skor 3 karena berusaha membatalkan aksi, tetapi bergantung pada kesediaan pengusul. B mendapat skor 2 karena membatasi penyebaran ajakan tanpa memastikan rencana dibatalkan. E mendapat skor 1 karena rapat dijadwalkan setelah waktu ancaman yang disebutkan.",
+  "poin": {
+   "C": 5,
+   "D": 4,
+   "A": 3,
+   "B": 2,
+   "E": 1
+  },
+  "gambar_pembahasan": [
+   "/soal-img/d8097ca88dc14c9e95cef79b0e5c179a.jpg"
+  ]
+ },
+ {
+  "id": "S10-107",
+  "paket": 10,
+  "no": 107,
+  "bagian": "TKP",
+  "soal": "Dalam pertemuan pemulihan pascakebakaran hutan, seorang warga menyalahkan suku pendatang dan mengusulkan pembatasan kegiatan mereka. Anda mengetahui dugaan pembakaran masih diperiksa berdasarkan lokasi dan bukti lapangan. Sikap Anda adalah .... (Anti Radikalisme)",
+  "opsi": {
+   "A": "Meminta perwakilan pendatang menjelaskan kegiatan anggotanya agar kecurigaan warga dapat segera berkurang.",
+   "B": "Mengingatkan bahwa dugaan pembakaran masih diperiksa dan warga perlu menunggu hasilnya sebelum menyimpulkan.",
+   "C": "Mengusulkan pembahasan pemulihan lingkungan didahulukan agar pertemuan tidak berkembang menjadi perselisihan antarkelompok.",
+   "D": "Menegaskan bahwa pertanggungjawaban mengikuti bukti perbuatan dan menolak pembatasan berdasarkan identitas suku.",
+   "E": "Menyarankan kegiatan pendatang dikurangi sementara agar hubungan dengan warga setempat kembali lebih tenang."
+  },
+  "kunci": "D",
+  "pembahasan": "SKOR JAWABAN:\n\nSituasi ini menguji penolakan terhadap penyamarataan kesalahan dan penghukuman berdasarkan identitas. D mendapat skor 5 karena menempatkan bukti perbuatan sebagai dasar pertanggungjawaban sekaligus menolak pembatasan diskriminatif. B mendapat skor 4 karena mencegah kesimpulan terburu-buru, tetapi belum menanggapi usulan pembatasan terhadap kelompok. C mendapat skor 3 karena menjaga pembahasan tetap produktif, tetapi prasangka belum diluruskan. A mendapat skor 2 karena menempatkan kelompok pendatang sebagai pihak yang harus membuktikan dirinya. E mendapat skor 1 karena mengakomodasi pembatasan meskipun tuduhan belum terbukti.",
+  "poin": {
+   "D": 5,
+   "B": 4,
+   "C": 3,
+   "A": 2,
+   "E": 1
+  },
+  "gambar_pembahasan": [
+   "/soal-img/8edf0a091d8c48e6bb8862ad3db3b7c4.jpg"
+  ]
+ },
+ {
+  "id": "S10-108",
+  "paket": 10,
+  "no": 108,
+  "bagian": "TKP",
+  "soal": "Anda mendampingi kegiatan remaja. Seorang peserta berusia 16 tahun menunjukkan pesan dari teman gim yang mengajaknya ke grup tertutup untuk mendukung kekerasan terhadap kelompok berbeda. Ia belum bergabung dan meminta saran. Sikap Anda adalah .... (Anti Radikalisme)",
+  "opsi": {
+   "A": "Mendampinginya melaporkan akun pengajak dan melibatkan orang tua untuk mendukung perlindungan berikutnya.",
+   "B": "Menyarankan ia meninggalkan komunitas gim tersebut agar dapat mencari lingkungan bermain yang lebih sehat.",
+   "C": "Mengajaknya menolak undangan dan melaporkan akun pengajak melalui fasilitas pengaduan pada platform.",
+   "D": "Memintanya membatasi percakapan pada permainan agar hubungan pertemanan tetap berada dalam kegiatan positif.",
+   "E": "Menyarankan ia mengamati percakapan berikutnya agar maksud ajakan tersebut dapat diketahui lebih jelas."
+  },
+  "kunci": "C",
+  "pembahasan": "SKOR JAWABAN:\n\nSituasi ini menguji kemampuan mencegah keterlibatan remaja dalam kelompok yang mendukung kekerasan. Karena peserta belum bergabung dan meminta saran, respons perlu membantu dirinya menolak ajakan serta melaporkan akun pengajak. C mendapat skor 5 karena memberikan arahan langsung untuk menolak undangan dan melaporkan akun melalui fasilitas pengaduan platform. Tindakan ini menjawab keputusan yang sedang dihadapi peserta sekaligus membantu platform menindaklanjuti ajakan tersebut. A mendapat skor 4 karena pendampingan pelaporan dan keterlibatan orang tua memberikan dukungan perlindungan bagi peserta yang masih berusia 16 tahun. Namun, dibandingkan C, pilihan ini belum secara tegas mengarahkan peserta untuk menolak undangan yang diterimanya. B mendapat skor 3 karena meninggalkan komunitas dapat menjauhkan peserta dari pengajak, tetapi belum menindaklanjuti akun yang menyebarkan dukungan terhadap kekerasan. D mendapat skor 2 karena membatasi percakapan pada permainan menunjukkan usaha menjaga interaksi tetap positif. Akan tetapi, hubungan dengan pengajak tetap terbuka tanpa penolakan tegas terhadap ajakan kekerasan. E mendapat skor 1 karena meminta peserta mengamati percakapan berikutnya justru memperpanjang paparan terhadap pengaruh pengajak. Isi pesan sudah menunjukkan dukungan terhadap kekerasan sehingga peserta tidak perlu melanjutkan interaksi untuk memastikan maksud ajakan tersebut.",
+  "poin": {
+   "C": 5,
+   "A": 4,
+   "B": 3,
+   "D": 2,
+   "E": 1
+  },
+  "gambar_pembahasan": [
+   "/soal-img/69dc9edbd5a34d74bd8270383a68b83c.jpg"
+  ]
+ },
+ {
+  "id": "S10-109",
+  "paket": 10,
+  "no": 109,
+  "bagian": "TKP",
+  "soal": "Anda menjadi bendahara penggalangan dana kemanusiaan. Dalam rapat, seorang pengurus mengusulkan sebagian dana dialihkan kepada kelompok yang terang-terangan membenarkan serangan terhadap warga sipil. Ia menyebutnya bentuk solidaritas. Sikap Anda adalah .... (Anti Radikalisme)",
+  "opsi": {
+   "A": "Meminta pengurus menyepakati keputusan bersama agar penggunaan dana mencerminkan kehendak anggota organisasi.",
+   "B": "Mengusulkan dana disimpan sementara sampai perbedaan pandangan antarpengurus dapat diselesaikan secara kekeluargaan.",
+   "C": "Menolak pengalihan dan mengusulkan penyaluran melalui lembaga terverifikasi sesuai tujuan bantuan yang diumumkan.",
+   "D": "Menolak pengalihan dan meminta rapat mempertahankan penggunaan dana untuk kebutuhan kemanusiaan penerima bantuan.",
+   "E": "Memisahkan dana pendukung usulan agar penyalurannya dapat dilakukan sesuai pilihan masing-masing penyumbang."
+  },
+  "kunci": "C",
+  "pembahasan": "SKOR JAWABAN:\n\nSituasi ini menguji kemampuan menjaga solidaritas kemanusiaan agar tidak digunakan untuk mendukung kekerasan. C mendapat skor 5 karena menolak pengalihan sekaligus mengarahkan dana melalui penerima penyaluran yang dapat diperiksa. D mendapat skor 4 karena mempertahankan tujuan kemanusiaan, tetapi mekanisme penyalurannya belum diperjelas. B mendapat skor 3 karena menahan keputusan berisiko, tetapi belum menetapkan sikap terhadap usulan. A mendapat skor 2 karena dukungan mayoritas tidak membuat pendanaan kekerasan menjadi dapat dibenarkan. E mendapat skor 1 karena pemisahan dana tetap memfasilitasi tujuan yang bermasalah.",
+  "poin": {
+   "C": 5,
+   "D": 4,
+   "B": 3,
+   "A": 2,
+   "E": 1
+  },
+  "gambar_pembahasan": [
+   "/soal-img/23bae9da866b4e4793d9011c133a3406.jpg"
+  ]
+ },
+ {
+  "id": "S10-110",
+  "paket": 10,
+  "no": 110,
+  "bagian": "TKP",
+  "soal": "Anda menjadi pembina kelompok pelajar. Seorang anggota mulai memuji pelaku penyerangan dalam konten kisah kriminal dan menyebut kekerasan pantas dilakukan kepada kelompok yang dibencinya. Belum ada ancaman konkret yang ia sampaikan. Sikap Anda adalah .... (Anti Radikalisme)",
+  "opsi": {
+   "A": "Memintanya berhenti membagikan konten tersebut agar anggota lain tidak mengikuti pandangan serupa.",
+   "B": "Mengalihkannya menjadi penanggung jawab kegiatan positif agar perhatian terhadap konten kekerasan berkurang.",
+   "C": "Membahas pernyataannya dalam pertemuan kelompok agar ia memperoleh tanggapan dari teman-teman seusianya.",
+   "D": "Mengajaknya berdialog secara pribadi mengenai korban kekerasan dan alasan pandangannya mulai berubah.",
+   "E": "Mengajaknya berdialog secara pribadi dan mengoordinasikan pendampingan dengan guru konseling sesuai kebutuhannya."
+  },
+  "kunci": "E",
+  "pembahasan": "SKOR JAWABAN:\n\nSituasi ini menguji pencegahan dini melalui pendampingan yang proporsional. E mendapat skor 5 karena membuka komunikasi pribadi dan menyediakan tindak lanjut melalui pihak yang mampu mendampingi. D mendapat skor 4 karena menggali penyebab perubahan serta mengajak mempertimbangkan dampak kekerasan, tetapi dukungan lanjutan belum disiapkan. A mendapat skor 3 karena membatasi penyebaran konten, tetapi pandangan yang mendasarinya belum ditangani. B mendapat skor 2 karena kegiatan positif belum tentu memperbaiki pembenaran terhadap kekerasan. C mendapat skor 1 karena pembahasan terbuka berisiko mempermalukan anggota dan menyebarluaskan pandangannya.",
+  "poin": {
+   "E": 5,
+   "D": 4,
+   "A": 3,
+   "B": 2,
+   "C": 1
+  },
+  "gambar_pembahasan": [
+   "/soal-img/7ac143738cca4fa9ae0e95cf5b0d4189.jpg"
+  ]
+ }
+]
