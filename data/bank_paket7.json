@@ -596,7 +596,7 @@
   "paket": 7,
   "no": 38,
   "bagian": "TIU",
-  "soal": "Nilai $\\frac{287}{31}$ × 73 paling mendekati ....",
+  "soal": "Nilai 287/31 × 73 paling mendekati ....",
   "opsi": {
    "A": "600",
    "B": "700",
@@ -663,7 +663,7 @@
   "paket": 7,
   "no": 42,
   "bagian": "TIU",
-  "soal": "Berapakah nilai $x$?\n(1) $x^{2}$ = 49\n(2) $x$ merupakan faktor prima dari 21 yang lebih besar dari 5",
+  "soal": "Berapakah nilai x?\n(1) x² = 49\n(2) x merupakan faktor prima dari 21 yang lebih besar dari 5",
   "opsi": {
    "A": "Pernyataan (1) SAJA cukup, pernyataan (2) saja tidak cukup.",
    "B": "Pernyataan (2) SAJA cukup, pernyataan (1) saja tidak cukup.",
@@ -672,7 +672,7 @@
    "E": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
   },
   "kunci": "B",
-  "pembahasan": "Pernyataan (1):\n$x^{2}$ = 49\n$x$ = $\\pm \\sqrt{49}$\n$x$ = 7 atau $x$ = −7\nTerdapat dua kemungkinan nilai $x$, sehingga pernyataan (1) saja tidak cukup.\n\nPernyataan (2):\nFaktor prima dari 21 adalah: 3 dan 7\nKarena $x$ merupakan faktor prima yang lebih besar dari 5, maka $x$ = 7\nNilai $x$ dapat diketahui secara pasti, sehingga pernyataan (2) saja cukup.\nJawaban: B"
+  "pembahasan": "Pernyataan (1):\nx² = 49\nx = ± √49\nx = 7 atau x = −7\nTerdapat dua kemungkinan nilai x, sehingga pernyataan (1) saja tidak cukup.\n\nPernyataan (2):\nFaktor prima dari 21 adalah: 3 dan 7\nKarena x merupakan faktor prima yang lebih besar dari 5, maka x = 7\nNilai x dapat diketahui secara pasti, sehingga pernyataan (2) saja cukup.\nJawaban: B"
  },
  {
   "id": "S07-043",
@@ -688,7 +688,7 @@
    "E": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
   },
   "kunci": "B",
-  "pembahasan": "Pernyataan (1):\nKelompok mesin B terdiri dari 12 mesin, tetapi jumlah pesanan tidak diketahui. Oleh karena itu, waktu yang diperlukan untuk menyelesaikan pesanan belum dapat ditentukan.\nJadi, pernyataan (1) saja tidak cukup.\n\nPernyataan (2):\nKelompok mesin B terdiri dari 12 mesin dan target pesanannya sama dengan kelompok mesin A\nDiketahui:\n\nKarena target pesanan sama, maka dapat diselesakan dengan cara perbandingan berbalik nilai.\n$t=\\frac{6\\times 18}{12}$\n$t=\\frac{18}{2}$\n$t$ = 9\nKarena 9 ≤ 9, maka kelompok mesin B dapat menyelesaikan pesanan dalam waktu maksimal 9 jam.\nJadi, pernyataan (2) saja cukup.\nJawaban: B",
+  "pembahasan": "Pernyataan (1):\nKelompok mesin B terdiri dari 12 mesin, tetapi jumlah pesanan tidak diketahui. Oleh karena itu, waktu yang diperlukan untuk menyelesaikan pesanan belum dapat ditentukan.\nJadi, pernyataan (1) saja tidak cukup.\n\nPernyataan (2):\nKelompok mesin B terdiri dari 12 mesin dan target pesanannya sama dengan kelompok mesin A\nDiketahui:\n\nKarena target pesanan sama, maka dapat diselesakan dengan cara perbandingan berbalik nilai.\nt=(6 × 18)/12\nt=18/2\nt = 9\nKarena 9 ≤ 9, maka kelompok mesin B dapat menyelesaikan pesanan dalam waktu maksimal 9 jam.\nJadi, pernyataan (2) saja cukup.\nJawaban: B",
   "gambar": [
    "/soal-img/b8c40b5e236649e28a0834d2d8e6fc52.png"
   ],
@@ -726,7 +726,7 @@
    "E": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
   },
   "kunci": "C",
-  "pembahasan": "Misalkan:\nJumlah Cetak Reguler = $x$\nJumlah Cetak Premium = $y$\nTotal pendapatan: 15.000$x$ +25.000$y$\nPernyataan (1):\nJumlah seluruh pesanan adalah 200 pesanan.\n$x$ + $y$ = 200\nJika hanya diketahui:\n$x$ + $y$ = 200\nmaka terdapat banyak kemungkinan nilai $x$ dan $y$.\nJumlah masing-masing cetak belum diketahui. Karena harga kedua layanan berbeda, total pendapatan belum dapat ditentukan.\nPernyataan (1) SAJA tidak cukup.\n\nPernyataan (2):\nJumlah Cetak Reguler 40 pesanan lebih banyak daripada Cetak Premium.\n$x$ = $y$ + 40\nJika hanya diketahui:\n$x$ = $y$ + 40\nmaka nilai $x$ dan $y$ masih belum diketahui secara pasti. Informasi ini hanya menunjukkan hubungan antara jumlah Cetak Reguler dan Cetak Premium, tetapi jumlah masing-masing layanan belum dapat ditentukan. Oleh karena itu, total pendapatan juga belum dapat diketahui.\nJadi, pernyataan (2) SAJA tidak cukup.\n\nPernyataan (1) dan (2) bersama-sama:\nDiketahui:\n$x$ + $y$ = 200\n$x$ = $y$ + 40\nSubstitusi:\n($y$ + 40) + $y$ = 200\n2$y$ + 40 = 200\n2$y$ = 160\n$y$ = 80\nSehingga:\n$x$ = 80 + 40 = 120\nMaka total pendapatan:\n= 15.000(120) + 25.000(80)\n= 1.800.000 + 2.000.000\n= 3.800.000\nJadi, dua pernyataan bersama-sama cukup, tetapi masing-masing pernyataan saja tidak cukup.\nJawaban: C",
+  "pembahasan": "Misalkan:\nJumlah Cetak Reguler = x\nJumlah Cetak Premium = y\nTotal pendapatan: 15.000x +25.000y\nPernyataan (1):\nJumlah seluruh pesanan adalah 200 pesanan.\nx + y = 200\nJika hanya diketahui:\nx + y = 200\nmaka terdapat banyak kemungkinan nilai x dan y.\nJumlah masing-masing cetak belum diketahui. Karena harga kedua layanan berbeda, total pendapatan belum dapat ditentukan.\nPernyataan (1) SAJA tidak cukup.\n\nPernyataan (2):\nJumlah Cetak Reguler 40 pesanan lebih banyak daripada Cetak Premium.\nx = y + 40\nJika hanya diketahui:\nx = y + 40\nmaka nilai x dan y masih belum diketahui secara pasti. Informasi ini hanya menunjukkan hubungan antara jumlah Cetak Reguler dan Cetak Premium, tetapi jumlah masing-masing layanan belum dapat ditentukan. Oleh karena itu, total pendapatan juga belum dapat diketahui.\nJadi, pernyataan (2) SAJA tidak cukup.\n\nPernyataan (1) dan (2) bersama-sama:\nDiketahui:\nx + y = 200\nx = y + 40\nSubstitusi:\n(y + 40) + y = 200\n2y + 40 = 200\n2y = 160\ny = 80\nSehingga:\nx = 80 + 40 = 120\nMaka total pendapatan:\n= 15.000(120) + 25.000(80)\n= 1.800.000 + 2.000.000\n= 3.800.000\nJadi, dua pernyataan bersama-sama cukup, tetapi masing-masing pernyataan saja tidak cukup.\nJawaban: C",
   "gambar": [
    "/soal-img/6732296f7acc4c99b70358e61f06dc0c.png"
   ]
@@ -764,7 +764,7 @@
    "E": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
   },
   "kunci": "D",
-  "pembahasan": "Diketahui aula berbentuk persegi. Luas persegi dapat dihitung dengan rumus\n$L=s×s$\ndengan $s$ adalah panjang sisi persegi\n\nPernyataan (1):\nPanjang salah satu sisi aula adalah 15 meter\n$s$ = 15\nMaka luas aula:\n$L=s×s$\n$L$ = 15 × 15\n$L$ = 225 $m^2$\nPernyataan (1) SAJA cukup.\n\nPernyataan (2):\nLebar aula tersebut adalah 15 meter\nPada bangun persegi, seluruh sisinya memiliki panjang yang sama, sehingga\n$s$ = 15\nMaka luas aula:\n$L=s×s$\n$L$ = 15 × 15\n$L$ = 225 $m^2$\nPernyataan (2) SAJA cukup.\nJawaban: D"
+  "pembahasan": "Diketahui aula berbentuk persegi. Luas persegi dapat dihitung dengan rumus\nL=s × s\ndengan s adalah panjang sisi persegi\n\nPernyataan (1):\nPanjang salah satu sisi aula adalah 15 meter\ns = 15\nMaka luas aula:\nL=s × s\nL = 15 × 15\nL = 225 m²\nPernyataan (1) SAJA cukup.\n\nPernyataan (2):\nLebar aula tersebut adalah 15 meter\nPada bangun persegi, seluruh sisinya memiliki panjang yang sama, sehingga\ns = 15\nMaka luas aula:\nL=s × s\nL = 15 × 15\nL = 225 m²\nPernyataan (2) SAJA cukup.\nJawaban: D"
  },
  {
   "id": "S07-048",
@@ -780,7 +780,7 @@
    "E": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan"
   },
   "kunci": "B",
-  "pembahasan": "Jarak tempuh diperoleh dengan mengalikan kecepatan dan waktu:\n$s=v×t$\nPernyataan (1): Mobil Y menempuh jarak yang sama dengan Mobil X.\n$s_{X}=70\\times p$\nKarena $p$ tidak diketahui, jarak Mobil X juga belum dapat diketahui secara numerik. Maka, pernyataan (1) SAJA tidak cukup untuk menjawab pertanyaan.\n\nPernyataan (2): Mobil Y menempuh perjalanan selama 5 jam.\n$s_{Y}$ = 50 × 5 = 250 km\nJadi, pernyataan (2) SAJA cukup\nJawaban: B",
+  "pembahasan": "Jarak tempuh diperoleh dengan mengalikan kecepatan dan waktu:\ns=v × t\nPernyataan (1): Mobil Y menempuh jarak yang sama dengan Mobil X.\ns_X=70 × p\nKarena p tidak diketahui, jarak Mobil X juga belum dapat diketahui secara numerik. Maka, pernyataan (1) SAJA tidak cukup untuk menjawab pertanyaan.\n\nPernyataan (2): Mobil Y menempuh perjalanan selama 5 jam.\ns_Y = 50 × 5 = 250 km\nJadi, pernyataan (2) SAJA cukup\nJawaban: B",
   "gambar": [
    "/soal-img/255c9d3789f447c09bfa7b5220651188.png"
   ]
@@ -799,7 +799,7 @@
    "E": "Kedua informasi tidak cukup"
   },
   "kunci": "B",
-  "pembahasan": "Pernyataan (1): Air yang digunakan = 300 mL.\nInformasi ini hanya memberi tahu banyak air yang digunakan, tetapi belum menunjukkan hubungan antara banyak air dan sirup.\nJadi, Pernyataan (1) saja tidak cukup.\n\nPernyataan (2): Air yang digunakan = 300 mL.\nSirup yang digunakan 30% lebih banyak daripada banyak air\nSirup = Air + 30% × Air = 300 + $\\frac{30}{100}$ × 300 = 300 + 90 = 390 mL\nSehingga, banyak sirup yang diperlukan adalah 390 mL.\nJadi, Pernyataan (2) saja cukup.\nJawaban: B"
+  "pembahasan": "Pernyataan (1): Air yang digunakan = 300 mL.\nInformasi ini hanya memberi tahu banyak air yang digunakan, tetapi belum menunjukkan hubungan antara banyak air dan sirup.\nJadi, Pernyataan (1) saja tidak cukup.\n\nPernyataan (2): Air yang digunakan = 300 mL.\nSirup yang digunakan 30% lebih banyak daripada banyak air\nSirup = Air + 30% × Air = 300 + 30/100 × 300 = 300 + 90 = 390 mL\nSehingga, banyak sirup yang diperlukan adalah 390 mL.\nJadi, Pernyataan (2) saja cukup.\nJawaban: B"
  },
  {
   "id": "S07-050",
@@ -815,7 +815,7 @@
    "E": "−132"
   },
   "kunci": "C",
-  "pembahasan": "Amati nilai-nilai pada tabel. Setiap kenaikan satu urutan, nilainya berkurang 11, yaitu:\n88 − 99 = −11, 77 − 88 = −11, 66 − 77 = −11\nKarena selisih antarsuku tetap, barisan tersebut merupakan barisan aritmetika dengan beda $b$ = −11.\nRumus suku ke-n adalah: $Un=a+(n-1)b$\nTentukan suku pertama:\n${U}_{22}\\!$ = $a$ + (21)$b$\n99 = $a$ + 21(−11)\n99 = $a$ − 231\n$a$ = 99 + 231\n$a$ = 330\nSelanjutnya, tentukan suku ke-41:\n$U_{41}$ = $a$ + (40)$b$\n= 330 + 40(−11)\n= 330 − 440\n= −110\nJawaban: C",
+  "pembahasan": "Amati nilai-nilai pada tabel. Setiap kenaikan satu urutan, nilainya berkurang 11, yaitu:\n88 − 99 = −11, 77 − 88 = −11, 66 − 77 = −11\nKarena selisih antarsuku tetap, barisan tersebut merupakan barisan aritmetika dengan beda b = −11.\nRumus suku ke-n adalah: Un=a+(n-1)b\nTentukan suku pertama:\nU₂₂ = a + (21)b\n99 = a + 21(−11)\n99 = a − 231\na = 99 + 231\na = 330\nSelanjutnya, tentukan suku ke-41:\nU₄₁ = a + (40)b\n= 330 + 40(−11)\n= 330 − 440\n= −110\nJawaban: C",
   "gambar": [
    "/soal-img/573430dd6f2b4fc5b0e959d73e6a9941.png"
   ]
@@ -834,7 +834,7 @@
    "E": "18"
   },
   "kunci": "D",
-  "pembahasan": "Perhatikan pola bilangannya: 15, 21, 27, ?, 39, ?, 51\nBeda antarsuku: 21 − 15 = 6, berarti polanya bertambah 6 setiap suku.\nMaka:\n$U_{4}$ = 27 + 6 = 33\n$U_{6}$ = 39 + 6 = 45\n$U_{6}$ − $U_{4}$ = 45 − 33 = 12\nJawaban: D",
+  "pembahasan": "Perhatikan pola bilangannya: 15, 21, 27, ?, 39, ?, 51\nBeda antarsuku: 21 − 15 = 6, berarti polanya bertambah 6 setiap suku.\nMaka:\nU₄ = 27 + 6 = 33\nU₆ = 39 + 6 = 45\nU₆ − U₄ = 45 − 33 = 12\nJawaban: D",
   "gambar": [
    "/soal-img/940b28a515c7456eba150800801b9c04.png"
   ]

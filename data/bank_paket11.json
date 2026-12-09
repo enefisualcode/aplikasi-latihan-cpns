@@ -596,7 +596,7 @@
   "paket": 11,
   "no": 38,
   "bagian": "TIU",
-  "soal": "Estimasi terdekat dari hasil perhitungan $\\frac{735\\ \\times\\ 218}{245}$ berada pada nilai ....",
+  "soal": "Estimasi terdekat dari hasil perhitungan (735 × 218)/245 berada pada nilai ....",
   "opsi": {
    "A": "500",
    "B": "550",
@@ -605,14 +605,14 @@
    "E": "700"
   },
   "kunci": "D",
-  "pembahasan": "Karena 735 = 3 × 245, pembagiannya dapat disederhanakan terlebih dahulu.\n$\\frac{735\\ \\times\\ 218}{245}$ = 3 × 218 = 654\nDua pilihan yang mengapit 654 adalah 650 dan 700. Selisihnya masing-masing 4 dan 46, sehingga pilihan terdekat adalah 650.\nJawaban: D"
+  "pembahasan": "Karena 735 = 3 × 245, pembagiannya dapat disederhanakan terlebih dahulu.\n(735 × 218)/245 = 3 × 218 = 654\nDua pilihan yang mengapit 654 adalah 650 dan 700. Selisihnya masing-masing 4 dan 46, sehingga pilihan terdekat adalah 650.\nJawaban: D"
  },
  {
   "id": "S11-039",
   "paket": 11,
   "no": 39,
   "bagian": "TIU",
-  "soal": "Estimasi terdekat dari hasil perhitungan $\\frac{837\\ \\times\\ 64}{31}$ berada pada nilai ....",
+  "soal": "Estimasi terdekat dari hasil perhitungan (837 × 64)/31 berada pada nilai ....",
   "opsi": {
    "A": "1.400",
    "B": "1.550",
@@ -621,14 +621,14 @@
    "E": "2.000"
   },
   "kunci": "C",
-  "pembahasan": "Karena 31 × 27 = 837, pembagiannya dapat disederhanakan terlebih dahulu.\n\n$\\frac{837\\ \\times\\ 64}{31}$ = 27 × 64 = 1.728\n\nDua pilihan yang mengapit 1.728 adalah 1.700 dan 1.850. Selisihnya masing-masing 28 dan 122, sehingga pilihan yang paling dekat adalah 1.700.\nJawaban: C"
+  "pembahasan": "Karena 31 × 27 = 837, pembagiannya dapat disederhanakan terlebih dahulu.\n\n(837 × 64)/31 = 27 × 64 = 1.728\n\nDua pilihan yang mengapit 1.728 adalah 1.700 dan 1.850. Selisihnya masing-masing 28 dan 122, sehingga pilihan yang paling dekat adalah 1.700.\nJawaban: C"
  },
  {
   "id": "S11-040",
   "paket": 11,
   "no": 40,
   "bagian": "TIU",
-  "soal": "Estimasi terdekat dari hasil perhitungan $\\frac{803\\ \\times\\ 69}{23}$ berada pada nilai ....",
+  "soal": "Estimasi terdekat dari hasil perhitungan (803 × 69)/23 berada pada nilai ....",
   "opsi": {
    "A": "1.800",
    "B": "2.000",
@@ -637,7 +637,7 @@
    "E": "2.600"
   },
   "kunci": "D",
-  "pembahasan": "Bulatkan 803 menjadi 800. Karena 69 ÷ 23 = 3, diperoleh taksiran berikut.\n\n$\\frac{803\\ \\times\\ 69}{23}\\ \\approx\\ \\frac{800\\ \\times\\ 69}{23}$ × 6923 = 800 × 3 = 2.400\n\nUntuk memeriksa hasilnya, gunakan nilai awal.\n\n$\\frac{803\\ \\times\\ 69}{23}$ = 803 × 3 = 2.409\n\nPilihan yang paling dekat dengan 2.409 adalah 2.400, dengan selisih 9.\nJawaban: D"
+  "pembahasan": "Bulatkan 803 menjadi 800. Karena 69 ÷ 23 = 3, diperoleh taksiran berikut.\n\n(803 × 69)/23 ≈ (800 × 69)/23 × 6923 = 800 × 3 = 2.400\n\nUntuk memeriksa hasilnya, gunakan nilai awal.\n\n(803 × 69)/23 = 803 × 3 = 2.409\n\nPilihan yang paling dekat dengan 2.409 adalah 2.400, dengan selisih 9.\nJawaban: D"
  },
  {
   "id": "S11-041",
@@ -701,7 +701,7 @@
    "E": "60 menit"
   },
   "kunci": "C",
-  "pembahasan": "Kecepatan pesepeda kedua adalah 18 + 6 = 24 km/jam. Karena jaraknya sama, kecepatan dan waktu tempuh berbanding terbalik.\n\nGunakan trik Al Faiz aab (atas × atas ÷ bawah) untuk menentukan waktu tempuh pesepeda kedua.\n\n$x\\ =\\ \\frac{18\\ \\times\\ 3}{24}\\ =\\ \\frac{54}{24}\\ =\\ 2\\frac{1}{4}\\ jam$\n\nPesepeda kedua membutuhkan waktu 2 jam 15 menit. Selisih waktu tempuh kedua pesepeda adalah 3 jam − 2 jam 15 menit = 45 menit.\nJawaban: C",
+  "pembahasan": "Kecepatan pesepeda kedua adalah 18 + 6 = 24 km/jam. Karena jaraknya sama, kecepatan dan waktu tempuh berbanding terbalik.\n\nGunakan trik Al Faiz aab (atas × atas ÷ bawah) untuk menentukan waktu tempuh pesepeda kedua.\n\nx = (18 × 3)/24 = 54/24 = 2 1/4 jam\n\nPesepeda kedua membutuhkan waktu 2 jam 15 menit. Selisih waktu tempuh kedua pesepeda adalah 3 jam − 2 jam 15 menit = 45 menit.\nJawaban: C",
   "gambar_pembahasan": [
    "/soal-img/d69ab3b01b0b45daaa3bde3069288fbe.png"
   ]
@@ -720,7 +720,7 @@
    "E": "27 orang"
   },
   "kunci": "C",
-  "pembahasan": "Gunakan cara Al Faiz PLiS. Tentukan jumlah penjahit awal (P), lama pekerjaan terhenti (Li), dan sisa waktu kerja (S).\n\nSelama pekerjaan terhenti, tim kehilangan waktu kerja setara dengan 18 penjahit selama 6 hari. Penjahit tambahan harus menyelesaikan beban tersebut dalam 12 hari tersisa.\n\n$Tambahan\\ penjahit\\ =\\ \\frac{P\\ \\times\\ Li}{S}$\n\n$=\\ \\frac{18\\ \\times\\ 6}{12}\\ =\\ 9\\ orang$\n\nKonveksi memerlukan 9 penjahit tambahan, sehingga total penjahit saat pekerjaan dilanjutkan menjadi 27 orang.\nJawaban: C",
+  "pembahasan": "Gunakan cara Al Faiz PLiS. Tentukan jumlah penjahit awal (P), lama pekerjaan terhenti (Li), dan sisa waktu kerja (S).\n\nSelama pekerjaan terhenti, tim kehilangan waktu kerja setara dengan 18 penjahit selama 6 hari. Penjahit tambahan harus menyelesaikan beban tersebut dalam 12 hari tersisa.\n\nTambahan penjahit = (P × Li)/S\n\n= (18 × 6)/12 = 9 orang\n\nKonveksi memerlukan 9 penjahit tambahan, sehingga total penjahit saat pekerjaan dilanjutkan menjadi 27 orang.\nJawaban: C",
   "gambar_pembahasan": [
    "/soal-img/536ac1e62ec546a58f577d2932070291.png"
   ]
@@ -739,7 +739,7 @@
    "E": "Kedua pernyataan bersama-sama tidak cukup."
   },
   "kunci": "C",
-  "pembahasan": "Volume air = debit × waktu\n\nPernyataan (1). Kedua pompa mengalirkan volume air yang sama.\n\n$18a\\ =\\ 24b\\\\ b\\ =\\ \\frac{3}{4}a$\n\nWaktu operasi pompa B masih bergantung pada waktu operasi pompa A. Jadi, pernyataan (1) saja tidak cukup.\nPernyataan (2). Dalam 12 menit, pompa A mengalirkan 18 × 12 = 216 liter air. Volume air yang dialirkan pompa B belum diketahui. Jadi, pernyataan (2) saja tidak cukup.\nGabungan pernyataan (1) dan (2). Pompa B juga mengalirkan 216 liter air. Dengan debit 24 liter per menit, waktu operasinya adalah\n\n$b\\ =\\ \\frac{216}{24}\\ =\\ 9\\ menit$\n\nKedua pernyataan bersama-sama cukup untuk menentukan waktu operasi pompa B.\nJawaban: C",
+  "pembahasan": "Volume air = debit × waktu\n\nPernyataan (1). Kedua pompa mengalirkan volume air yang sama.\n\n18a = 24b\nb = 3/4a\n\nWaktu operasi pompa B masih bergantung pada waktu operasi pompa A. Jadi, pernyataan (1) saja tidak cukup.\nPernyataan (2). Dalam 12 menit, pompa A mengalirkan 18 × 12 = 216 liter air. Volume air yang dialirkan pompa B belum diketahui. Jadi, pernyataan (2) saja tidak cukup.\nGabungan pernyataan (1) dan (2). Pompa B juga mengalirkan 216 liter air. Dengan debit 24 liter per menit, waktu operasinya adalah\n\nb = 216/24 = 9 menit\n\nKedua pernyataan bersama-sama cukup untuk menentukan waktu operasi pompa B.\nJawaban: C",
   "gambar": [
    "/soal-img/aeedf1e68ed94aed870d8cd3bd9e27ee.png"
   ]
@@ -758,7 +758,7 @@
    "E": "Kedua pernyataan bersama-sama tidak cukup."
   },
   "kunci": "C",
-  "pembahasan": "Pernyataan (1). Tim B terdiri atas 12 relawan. Jumlah paket yang dapat dikemas setiap relawan Tim B per hari belum diketahui. Jadi, pernyataan (1) saja tidak cukup.\n\nPernyataan (2). Setiap relawan mengemas jumlah paket yang sama per jam. Namun, jumlah relawan Tim B belum diketahui. Jadi, pernyataan (2) saja tidak cukup.\n\nGabungan pernyataan (1) dan (2). Kedua tim masing-masing mengemas 960 paket. Karena kemampuan setiap relawan dan jam kerja harian kedua tim sama, semakin banyak relawan, semakin singkat waktu yang dibutuhkan.\n\nGunakan perbandingan berbalik nilai.\n\n$12t\\ =\\ 8\\ \\times\\ 12\\\\ t\\ =\\ \\frac{8\\ \\times\\ 12}{12}\\\\ t\\ =\\ 8$\n\nTim B memerlukan 8 hari, sedangkan batas waktunya 7 hari. Jadi, Tim B tidak dapat menyelesaikan tugas sesuai target. Kedua pernyataan bersama-sama cukup untuk memastikan hal tersebut.\nJawaban: C",
+  "pembahasan": "Pernyataan (1). Tim B terdiri atas 12 relawan. Jumlah paket yang dapat dikemas setiap relawan Tim B per hari belum diketahui. Jadi, pernyataan (1) saja tidak cukup.\n\nPernyataan (2). Setiap relawan mengemas jumlah paket yang sama per jam. Namun, jumlah relawan Tim B belum diketahui. Jadi, pernyataan (2) saja tidak cukup.\n\nGabungan pernyataan (1) dan (2). Kedua tim masing-masing mengemas 960 paket. Karena kemampuan setiap relawan dan jam kerja harian kedua tim sama, semakin banyak relawan, semakin singkat waktu yang dibutuhkan.\n\nGunakan perbandingan berbalik nilai.\n\n12t = 8 × 12\nt = (8 × 12)/12\nt = 8\n\nTim B memerlukan 8 hari, sedangkan batas waktunya 7 hari. Jadi, Tim B tidak dapat menyelesaikan tugas sesuai target. Kedua pernyataan bersama-sama cukup untuk memastikan hal tersebut.\nJawaban: C",
   "gambar": [
    "/soal-img/48f7ee63b47a438fa2f81f13887345a7.png"
   ],
@@ -780,7 +780,7 @@
    "E": "Kedua pernyataan bersama-sama tidak cukup."
   },
   "kunci": "C",
-  "pembahasan": "Pernyataan (1). Ada 16 petugas pada kelompok B. Kecepatan mereka melabeli buku belum diketahui, sehingga pernyataan (1) saja tidak cukup.\n\nPernyataan (2). Kecepatan setiap petugas sama dan tetap. Jumlah petugas kelompok B belum diketahui, sehingga pernyataan (2) saja tidak cukup.\n\nGabungan pernyataan (1) dan (2). Jumlah buku, kecepatan setiap petugas, dan jam kerja harian sama. Jumlah petugas dan waktu penyelesaian berbanding terbalik.\n\n$6\\ \\times\\ 16\\ =\\ 16t\\\\ t\\ =\\ \\frac{6\\ \\times\\ 16}{16}\\ =\\ 6\\ hari$\n\nKelompok B memerlukan 6 hari sehingga target 5 hari tidak tercapai. Kedua pernyataan bersama-sama cukup untuk memastikan jawabannya.\nJawaban: C",
+  "pembahasan": "Pernyataan (1). Ada 16 petugas pada kelompok B. Kecepatan mereka melabeli buku belum diketahui, sehingga pernyataan (1) saja tidak cukup.\n\nPernyataan (2). Kecepatan setiap petugas sama dan tetap. Jumlah petugas kelompok B belum diketahui, sehingga pernyataan (2) saja tidak cukup.\n\nGabungan pernyataan (1) dan (2). Jumlah buku, kecepatan setiap petugas, dan jam kerja harian sama. Jumlah petugas dan waktu penyelesaian berbanding terbalik.\n\n6 × 16 = 16t\nt = (6 × 16)/16 = 6 hari\n\nKelompok B memerlukan 6 hari sehingga target 5 hari tidak tercapai. Kedua pernyataan bersama-sama cukup untuk memastikan jawabannya.\nJawaban: C",
   "gambar": [
    "/soal-img/c85b413ad78b4206a19de0220d0de567.png"
   ],
@@ -802,7 +802,7 @@
    "E": "18 jam"
   },
   "kunci": "D",
-  "pembahasan": "Untuk mencetak pesanan yang sama, semakin banyak mesin yang digunakan, semakin singkat waktu yang diperlukan. Jumlah mesin dan waktu pencetakan berbanding terbalik.\n\nHasil kali jumlah mesin dan waktu pencetakan tetap sama.\n\n$9x\\ =\\ 6\\ \\times\\ 24\\\\ x\\ =\\ \\frac{6\\ \\times\\ 24}{9}\\ =\\ \\frac{2\\ \\times\\ 24}{3}\\ =\\ 2\\ \\times\\ 8\\ =\\ 16$\n\nJadi, 9 mesin cetak menyelesaikan pesanan dalam 16 jam.\nJawaban: D",
+  "pembahasan": "Untuk mencetak pesanan yang sama, semakin banyak mesin yang digunakan, semakin singkat waktu yang diperlukan. Jumlah mesin dan waktu pencetakan berbanding terbalik.\n\nHasil kali jumlah mesin dan waktu pencetakan tetap sama.\n\n9x = 6 × 24\nx = (6 × 24)/9 = (2 × 24)/3 = 2 × 8 = 16\n\nJadi, 9 mesin cetak menyelesaikan pesanan dalam 16 jam.\nJawaban: D",
   "gambar_pembahasan": [
    "/soal-img/8ebe0791c02747009e13e194fb101d73.png"
   ]
@@ -821,7 +821,7 @@
    "E": "88"
   },
   "kunci": "D",
-  "pembahasan": "Bandingkan nilai Y dengan kuadrat X pada tiga baris pertama.\n\n14 − $3^2$ = 14 − 9 = 5\n30 − $5^2$ = 30 − 25 = 5\n54 − $7^2$ = 54 − 49 = 5\n\nSelisihnya selalu 5, sehingga pola yang digunakan adalah Y = $X^2$ + 5. Untuk X = 9, diperoleh\n\nY = $9^2$ + 5 = 81 + 5 = 86\n\nJawaban: D",
+  "pembahasan": "Bandingkan nilai Y dengan kuadrat X pada tiga baris pertama.\n\n14 − 3² = 14 − 9 = 5\n30 − 5² = 30 − 25 = 5\n54 − 7² = 54 − 49 = 5\n\nSelisihnya selalu 5, sehingga pola yang digunakan adalah Y = X² + 5. Untuk X = 9, diperoleh\n\nY = 9² + 5 = 81 + 5 = 86\n\nJawaban: D",
   "gambar": [
    "/soal-img/1e91279866b641d889b3872decfce7f8.png"
   ]
@@ -860,7 +860,7 @@
    "E": "35"
   },
   "kunci": "C",
-  "pembahasan": "Pada setiap baris, kuadratkan angka pertama, lalu tambahkan angka kedua untuk memperoleh angka ketiga.\nBaris kedua\n$7^2$ + 4 = 49 + 4 = 53\n\nBaris ketiga\n$9^2$ + 6 = 81 + 6 = 87\n\nDengan pola yang sama, pada baris pertama diperoleh\n$x$ = $5^2$ + 8 = 25 + 8 = 33\nJawaban: C",
+  "pembahasan": "Pada setiap baris, kuadratkan angka pertama, lalu tambahkan angka kedua untuk memperoleh angka ketiga.\nBaris kedua\n7² + 4 = 49 + 4 = 53\n\nBaris ketiga\n9² + 6 = 81 + 6 = 87\n\nDengan pola yang sama, pada baris pertama diperoleh\nx = 5² + 8 = 25 + 8 = 33\nJawaban: C",
   "gambar": [
    "/soal-img/81ef9bf8bddc4906a0acc18fa57a56bb.png"
   ]

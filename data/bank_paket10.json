@@ -580,7 +580,7 @@
   "paket": 10,
   "no": 37,
   "bagian": "TIU",
-  "soal": "Hasil dari $4\\frac{1}{3}+6\\frac{10}{15}-18\\times \\frac{1}{6}$ adalah ...",
+  "soal": "Hasil dari 4 1/3+6 10/15-18 × 1/6 adalah ...",
   "opsi": {
    "A": "5",
    "B": "7",
@@ -589,14 +589,14 @@
    "E": "11"
   },
   "kunci": "C",
-  "pembahasan": "$4\\frac{1}{3}=4+\\frac{1}{3}$\n$6\\frac{10}{15}\\ =6+\\frac{10}{15}$\n$= 6+\\frac{2}{3}$\nSehingga penyelesaiannya menjadi\n$4\\frac{1}{3}+6\\frac{10}{15}-18\\times \\frac{1}{6}$ = $4+\\frac{1}{3}+6+\\frac{2}{3}-\\cancel{18}\\times \\frac{1}{\\cancel6}$\n= $10+\\frac{3}{3}-3$\n= 7 + 1\n= 8\nJawaban: C"
+  "pembahasan": "4 1/3=4+1/3\n6 10/15 =6+10/15\n= 6+2/3\nSehingga penyelesaiannya menjadi\n4 1/3+6 10/15-18 × 1/6 = 4+1/3+6+2/3-1̶8̶ × 1/6̶\n= 10+3/3-3\n= 7 + 1\n= 8\nJawaban: C"
  },
  {
   "id": "S10-038",
   "paket": 10,
   "no": 38,
   "bagian": "TIU",
-  "soal": "Estimasi terdekat dari hasil perhitungan $\\frac{683\\times 54}{23}$ berada pada nilai ....",
+  "soal": "Estimasi terdekat dari hasil perhitungan (683 × 54)/23 berada pada nilai ....",
   "opsi": {
    "A": "1.000",
    "B": "1.200",
@@ -605,7 +605,7 @@
    "E": "1.800"
   },
   "kunci": "D",
-  "pembahasan": "$\\frac{683\\times 54}{23}$\nGunakan pendekatan:\nKarena: 23 × 30 = 690, maka:\n$\\frac{683}{23}$ $\\approx$ 29,7 (mendekati 30)\nSehingga:\n$\\frac{683\\times 54}{23}$ $\\approx$ 30 × 54\n$\\approx$ 1.620\n\nCek lebih teliti: 683 × 54 = $\\frac{36.882}{23}$ $\\approx$ 1.603,6\nNilai yang paling mendekati adalah 1.600.\nJawaban: D"
+  "pembahasan": "(683 × 54)/23\nGunakan pendekatan:\nKarena: 23 × 30 = 690, maka:\n683/23 ≈ 29,7 (mendekati 30)\nSehingga:\n(683 × 54)/23 ≈ 30 × 54\n≈ 1.620\n\nCek lebih teliti: 683 × 54 = 36.882/23 ≈ 1.603,6\nNilai yang paling mendekati adalah 1.600.\nJawaban: D"
  },
  {
   "id": "S10-039",
@@ -621,7 +621,7 @@
    "E": "144"
   },
   "kunci": "B",
-  "pembahasan": "Perhatikan hubungan antara nomor suku ($n$) dan nilainya:\nSuku ke-2 → 3(2) + 4 = 10\nSuku ke-5 → 3(5) + 4 = 19\nSuku ke-9 → 3(9) + 4 = 31\nSuku ke-14 → 3(14) + 4 = 46\nSuku ke-20 → 3(20) + 4 = 64\nSuku ke-27 → 3(27) + 4 = 85\nSuku ke-35 → 3(35) + 4 = 109\n\nJadi, polanya adalah $U_{n}=3n+4$\nMaka untuk suku ke-44:\n$U_{44}$ = 3(44) + 4\n= 132 + 4\n= 136\nJawaban: B",
+  "pembahasan": "Perhatikan hubungan antara nomor suku (n) dan nilainya:\nSuku ke-2 → 3(2) + 4 = 10\nSuku ke-5 → 3(5) + 4 = 19\nSuku ke-9 → 3(9) + 4 = 31\nSuku ke-14 → 3(14) + 4 = 46\nSuku ke-20 → 3(20) + 4 = 64\nSuku ke-27 → 3(27) + 4 = 85\nSuku ke-35 → 3(35) + 4 = 109\n\nJadi, polanya adalah U_n=3n+4\nMaka untuk suku ke-44:\nU₄₄ = 3(44) + 4\n= 132 + 4\n= 136\nJawaban: B",
   "gambar": [
    "/soal-img/6bf4cd5b2db64349a63361f2aed27544.png"
   ]
@@ -653,7 +653,7 @@
   "paket": 10,
   "no": 41,
   "bagian": "TIU",
-  "soal": "Perhatikan pola bilangan pada tabel berikut!\n\nNilai $x$ yang tepat adalah ....",
+  "soal": "Perhatikan pola bilangan pada tabel berikut!\n\nNilai x yang tepat adalah ....",
   "opsi": {
    "A": "39",
    "B": "45",
@@ -662,7 +662,7 @@
    "E": "69"
   },
   "kunci": "A",
-  "pembahasan": "Amati pola pada setiap baris. Angka pada kolom ketiga diperoleh dari:\n(angka pertama × angka kedua) − (angka pertama + angka kedua)\nBaris kedua:\n8 × 5 − (8 + 5) = 40 − 13\n= 27\n\nBaris ketiga:\n7 × 12 − (7 + 12) = 84 − 19\n= 65\n\nMaka pada baris pertama:\n$x$ = 6 × 9 − (6 + 9)\n= 54 − 15\n= 39\nJadi, $x$ = 39.\nJawaban: A",
+  "pembahasan": "Amati pola pada setiap baris. Angka pada kolom ketiga diperoleh dari:\n(angka pertama × angka kedua) − (angka pertama + angka kedua)\nBaris kedua:\n8 × 5 − (8 + 5) = 40 − 13\n= 27\n\nBaris ketiga:\n7 × 12 − (7 + 12) = 84 − 19\n= 65\n\nMaka pada baris pertama:\nx = 6 × 9 − (6 + 9)\n= 54 − 15\n= 39\nJadi, x = 39.\nJawaban: A",
   "gambar": [
    "/soal-img/29cd44958bd741ebaa495dcf549d27f2.png"
   ]
@@ -729,7 +729,7 @@
    "E": "45 liter"
   },
   "kunci": "D",
-  "pembahasan": "Diketahui:\nDari 15% menjadi 55% berarti bertambah 55% − 15% = 40%\nPertambahan 40% = 20 liter\nDitanya: Dari 15% menjadi 90% berarti bertambah 90% − 15% = 75%\n\nGunakan perbandingan senilai:\n$\\frac{40\\%}{75\\%}=\\frac{20}{x}$\n$x =\\frac{20\\times 75}{40}$\n$=\\frac{1.500}{40}$\n= 37,5\nJadi, bensin yang harus dimasukkan adalah 37,5 liter.\nJawaban: D",
+  "pembahasan": "Diketahui:\nDari 15% menjadi 55% berarti bertambah 55% − 15% = 40%\nPertambahan 40% = 20 liter\nDitanya: Dari 15% menjadi 90% berarti bertambah 90% − 15% = 75%\n\nGunakan perbandingan senilai:\n40%/75%=20/x\nx =(20 × 75)/40\n=1.500/40\n= 37,5\nJadi, bensin yang harus dimasukkan adalah 37,5 liter.\nJawaban: D",
   "gambar_pembahasan": [
    "/soal-img/e188704abf4f481c9666af8494b59fa4.png"
   ]
@@ -748,7 +748,7 @@
    "E": "7 jam"
   },
   "kunci": "D",
-  "pembahasan": "Waktu masing-masing pompa mengisi 1 kolam penuh\nPompa P: 4 jam\nPompa Q: 12 jam\nPompa R: 6 jam (lajunya bernilai negatif karena menguras kolam)\nKetiga pompa bekerja bersamaan dengan laju gabungan:\n\n$\\frac{1}{W_{k}}=\\frac{1}{W_{P}}+\\frac{1}{W_{Q}}-\\frac{1}{W_{R}}$\n$=\\frac{1}{4}+\\frac{1}{12}-\\frac{1}{6}$\n$=\\frac{3}{12}+\\frac{1}{12}-\\frac{2}{12}$\n$=\\frac{2}{12}$\n$=\\frac{1}{6}$\nTotal waktu yang diperlukan sejak awal hingga kolam terisi penuh adalah 6 jam.\nJawaban: D"
+  "pembahasan": "Waktu masing-masing pompa mengisi 1 kolam penuh\nPompa P: 4 jam\nPompa Q: 12 jam\nPompa R: 6 jam (lajunya bernilai negatif karena menguras kolam)\nKetiga pompa bekerja bersamaan dengan laju gabungan:\n\n1/W_k=1/W_P+1/W_Q-1/W_R\n=1/4+1/12-1/6\n=3/12+1/12-2/12\n=2/12\n=1/6\nTotal waktu yang diperlukan sejak awal hingga kolam terisi penuh adalah 6 jam.\nJawaban: D"
  },
  {
   "id": "S10-047",
@@ -764,7 +764,7 @@
    "E": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
   },
   "kunci": "A",
-  "pembahasan": "Waktu tempuh diperoleh dari jarak dibagi kecepatan: $t=\\frac{s}{v}$\nPernyataan (1): Kereta A menempuh jarak yang sama dengan Kereta B.\n$s_{A}\\ =s_{B}$\n= 120 × 3\n= 360 km\n$t_{A}\\ =\\frac{360}{80}$\n= 4,5 jam\nJadi, pernyataan (1) SAJA cukup.\n\nPernyataan (2): Kereta A tiba di stasiun tujuan pukul 14.30.\nWaktu tiba tidak memberi tahu waktu berangkat maupun jarak yang ditempuh Kereta A, sehingga lama perjalanan tidak dapat ditentukan.\nJadi, pernyataan (2) SAJA tidak cukup.\nJawaban: A",
+  "pembahasan": "Waktu tempuh diperoleh dari jarak dibagi kecepatan: t=s/v\nPernyataan (1): Kereta A menempuh jarak yang sama dengan Kereta B.\ns_A =s_B\n= 120 × 3\n= 360 km\nt_A =360/80\n= 4,5 jam\nJadi, pernyataan (1) SAJA cukup.\n\nPernyataan (2): Kereta A tiba di stasiun tujuan pukul 14.30.\nWaktu tiba tidak memberi tahu waktu berangkat maupun jarak yang ditempuh Kereta A, sehingga lama perjalanan tidak dapat ditentukan.\nJadi, pernyataan (2) SAJA tidak cukup.\nJawaban: A",
   "gambar": [
    "/soal-img/c749f1db3aa849c08f78c074696bb3fc.png"
   ]
@@ -774,7 +774,7 @@
   "paket": 10,
   "no": 48,
   "bagian": "TIU",
-  "soal": "Berapakah nilai dari 2$a$ + 5$b$?\nPutuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.\n(1) $a$ + $b$ = 7\n(2) 4$a$ + 10$b$ = 36",
+  "soal": "Berapakah nilai dari 2a + 5b?\nPutuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.\n(1) a + b = 7\n(2) 4a + 10b = 36",
   "opsi": {
    "A": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
    "B": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
@@ -783,7 +783,7 @@
    "E": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
   },
   "kunci": "B",
-  "pembahasan": "Pernyataan (1): $a$ + $b$ = 7\nDiperoleh $a$ = 7 − $b$. Substitusikan ke bentuk yang ditanyakan:\n2$a$ + 5$b$ = 2(7 − $b$) + 5$b$\n= 14 − 2$b$ + 5$b$\n= 14 + 3$b$\nKarena nilai $b$ belum diketahui, nilai 2$a$ + 5$b$ belum dapat ditentukan. Jadi, pernyataan (1) saja tidak cukup.\n\nPernyataan (2): 4$a$ + 10$b$ = 36\nKedua ruas dibagi 2, sehingga diperoleh:\n2$a$ + 5$b$ = 18\nNilai yang ditanyakan sudah pasti, yaitu 18. Jadi, pernyataan (2) saja cukup.\nDengan demikian, pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.\nJawaban: B"
+  "pembahasan": "Pernyataan (1): a + b = 7\nDiperoleh a = 7 − b. Substitusikan ke bentuk yang ditanyakan:\n2a + 5b = 2(7 − b) + 5b\n= 14 − 2b + 5b\n= 14 + 3b\nKarena nilai b belum diketahui, nilai 2a + 5b belum dapat ditentukan. Jadi, pernyataan (1) saja tidak cukup.\n\nPernyataan (2): 4a + 10b = 36\nKedua ruas dibagi 2, sehingga diperoleh:\n2a + 5b = 18\nNilai yang ditanyakan sudah pasti, yaitu 18. Jadi, pernyataan (2) saja cukup.\nDengan demikian, pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.\nJawaban: B"
  },
  {
   "id": "S10-049",
@@ -799,7 +799,7 @@
    "E": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
   },
   "kunci": "C",
-  "pembahasan": "Diketahui Tim Penyortiran terdiri atas 12 petugas dan dapat menyelesaikan pekerjaan dalam 10 hari.\nPernyataan (1): Jumlah petugas dan kecepatan kerja Tim Pengemasan diketahui, tetapi belum diketahui apakah jumlah pekerjaannya sama dengan Tim Penyortiran. Jika jumlah pekerjaannya berbeda, waktu penyelesaiannya juga berbeda.\nJadi, pernyataan (1) saja tidak cukup.\n\nPernyataan (2): Jumlah pekerjaan kedua tim sama, tetapi jumlah petugas Tim Pengemasan dan kecepatan kerjanya belum diketahui.\nJadi, pernyataan (2) saja tidak cukup.\n\nPernyataan (1) dan (2) bersama-sama:\n\nJumlah pekerjaan sama dan kecepatan tiap petugas sama, sehingga digunakan perbandingan berbalik nilai:\n$t\\ =\\frac{12\\times 10}{15}$\n$=\\frac{120}{15}$\n= 8 hari\nKarena 8 > 7, Tim Pengemasan tidak dapat menyelesaikan pekerjaan dalam waktu paling lama 7 hari.\nPertanyaan dapat dijawab dengan pasti, sehingga pernyataan (1) dan (2) bersama-sama cukup.\nJawaban: C",
+  "pembahasan": "Diketahui Tim Penyortiran terdiri atas 12 petugas dan dapat menyelesaikan pekerjaan dalam 10 hari.\nPernyataan (1): Jumlah petugas dan kecepatan kerja Tim Pengemasan diketahui, tetapi belum diketahui apakah jumlah pekerjaannya sama dengan Tim Penyortiran. Jika jumlah pekerjaannya berbeda, waktu penyelesaiannya juga berbeda.\nJadi, pernyataan (1) saja tidak cukup.\n\nPernyataan (2): Jumlah pekerjaan kedua tim sama, tetapi jumlah petugas Tim Pengemasan dan kecepatan kerjanya belum diketahui.\nJadi, pernyataan (2) saja tidak cukup.\n\nPernyataan (1) dan (2) bersama-sama:\n\nJumlah pekerjaan sama dan kecepatan tiap petugas sama, sehingga digunakan perbandingan berbalik nilai:\nt =(12 × 10)/15\n=120/15\n= 8 hari\nKarena 8 > 7, Tim Pengemasan tidak dapat menyelesaikan pekerjaan dalam waktu paling lama 7 hari.\nPertanyaan dapat dijawab dengan pasti, sehingga pernyataan (1) dan (2) bersama-sama cukup.\nJawaban: C",
   "gambar": [
    "/soal-img/a1226620abcc4a249f7ee76ee77fb2ca.png"
   ],
@@ -821,7 +821,7 @@
    "E": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
   },
   "kunci": "A",
-  "pembahasan": "Pernyataan (1):\nSaat ini terdapat 15 robot yang menyelesaikan pekerjaan dalam 16 jam. Jika ditambah 5 robot, maka:\n\nSemakin banyak robot, waktu yang dibutuhkan semakin sedikit, sehingga digunakan perbandingan berbalik nilai:\n$x\\ =\\frac{15\\times 16}{20}$\n$=\\frac{240}{20}$\n= 12 jam\nKarena 12 > 10, seluruh paket tidak dapat disortir dalam waktu kurang dari 10 jam.\nPertanyaan dapat dijawab dengan pasti, sehingga pernyataan (1) saja cukup.\n\nPernyataan (2):\nInformasi ini hanya menunjukkan jumlah paket, tanpa informasi jumlah robot, kapasitas, maupun waktu kerja.\nPernyataan (2) saja tidak cukup.\nSehingga, pernyataan (1) SAJA cukup, sedangkan pernyataan (2) SAJA tidak cukup.\nJawaban: A",
+  "pembahasan": "Pernyataan (1):\nSaat ini terdapat 15 robot yang menyelesaikan pekerjaan dalam 16 jam. Jika ditambah 5 robot, maka:\n\nSemakin banyak robot, waktu yang dibutuhkan semakin sedikit, sehingga digunakan perbandingan berbalik nilai:\nx =(15 × 16)/20\n=240/20\n= 12 jam\nKarena 12 > 10, seluruh paket tidak dapat disortir dalam waktu kurang dari 10 jam.\nPertanyaan dapat dijawab dengan pasti, sehingga pernyataan (1) saja cukup.\n\nPernyataan (2):\nInformasi ini hanya menunjukkan jumlah paket, tanpa informasi jumlah robot, kapasitas, maupun waktu kerja.\nPernyataan (2) saja tidak cukup.\nSehingga, pernyataan (1) SAJA cukup, sedangkan pernyataan (2) SAJA tidak cukup.\nJawaban: A",
   "gambar_pembahasan": [
    "/soal-img/d97b6744024947e29817694487006678.png"
   ]
@@ -840,7 +840,7 @@
    "E": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
   },
   "kunci": "C",
-  "pembahasan": "Nilai yang ditanya: total anggaran Transportasi dan Akomodasi ($x$ + $y$).\n\nPernyataan (1):\nAnggaran Akomodasi sebesar Rp8.500.000,00, tetapi anggaran Transportasi belum diketahui. Jadi, total anggaran belum dapat ditentukan.\nPernyataan (1) saja tidak cukup.\n\nPernyataan (2):\nAnggaran Transportasi 40% lebih kecil daripada anggaran Akomodasi, sehingga:\n\nTransportasi = (100% − 40%) × Akomodasi\n= 60% × Akomodasi\nNamun, nilai Akomodasi belum diketahui. Jadi, total anggaran belum dapat ditentukan.\nPernyataan (2) saja tidak cukup.\n\nPernyataan (1) dan (2) bersama-sama:\nTransportasi = 60% × Rp8.500.000\n= Rp5.100.000\nTotal anggaran = Rp8.500.000 + Rp5.100.000\n= Rp13.600.000\nJadi, kedua pernyataan bersama-sama cukup untuk menentukan total anggaran.\nJawaban: C",
+  "pembahasan": "Nilai yang ditanya: total anggaran Transportasi dan Akomodasi (x + y).\n\nPernyataan (1):\nAnggaran Akomodasi sebesar Rp8.500.000,00, tetapi anggaran Transportasi belum diketahui. Jadi, total anggaran belum dapat ditentukan.\nPernyataan (1) saja tidak cukup.\n\nPernyataan (2):\nAnggaran Transportasi 40% lebih kecil daripada anggaran Akomodasi, sehingga:\n\nTransportasi = (100% − 40%) × Akomodasi\n= 60% × Akomodasi\nNamun, nilai Akomodasi belum diketahui. Jadi, total anggaran belum dapat ditentukan.\nPernyataan (2) saja tidak cukup.\n\nPernyataan (1) dan (2) bersama-sama:\nTransportasi = 60% × Rp8.500.000\n= Rp5.100.000\nTotal anggaran = Rp8.500.000 + Rp5.100.000\n= Rp13.600.000\nJadi, kedua pernyataan bersama-sama cukup untuk menentukan total anggaran.\nJawaban: C",
   "gambar": [
    "/soal-img/532c567e2507403b9a66105d5da1cb35.png"
   ]
@@ -859,7 +859,7 @@
    "E": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
   },
   "kunci": "C",
-  "pembahasan": "Yang ditanyakan: Apakah Tangki B dapat terisi penuh dalam waktu kurang dari 20 menit ($t<20$)?\n\nPernyataan (1): Tangki B diisi menggunakan 6 pompa.\nNamun, belum diketahui apakah kapasitas Tangki B sama dengan Tangki A, sehingga waktu pengisian Tangki B belum dapat ditentukan.\nPernyataan (1) saja tidak cukup.\n\nPernyataan (2): Kapasitas Tangki A dan Tangki B sama.\nNamun, jumlah pompa untuk Tangki B belum diketahui, sehingga waktu pengisian Tangki B belum dapat ditentukan.\nPernyataan (2) saja tidak cukup.\n\nPernyataan (1) dan (2) bersama-sama:\nKarena debit setiap pompa sama dan kapasitas kedua tangki sama, digunakan perbandingan berbalik nilai:\n\n4 × 30 = 6 × $t$\n120 = 6$t$\n\n$t$ = 20 menit\nWaktu pengisian Tangki B tepat 20 menit, sehingga tidak kurang dari 20 menit. Artinya, Tangki B tidak dapat terisi penuh dalam waktu kurang dari 20 menit.\nPertanyaan dapat dijawab dengan pasti (jawabannya “tidak”), sehingga kedua pernyataan harus digunakan bersama-sama.\nJawaban: C",
+  "pembahasan": "Yang ditanyakan: Apakah Tangki B dapat terisi penuh dalam waktu kurang dari 20 menit (t<20)?\n\nPernyataan (1): Tangki B diisi menggunakan 6 pompa.\nNamun, belum diketahui apakah kapasitas Tangki B sama dengan Tangki A, sehingga waktu pengisian Tangki B belum dapat ditentukan.\nPernyataan (1) saja tidak cukup.\n\nPernyataan (2): Kapasitas Tangki A dan Tangki B sama.\nNamun, jumlah pompa untuk Tangki B belum diketahui, sehingga waktu pengisian Tangki B belum dapat ditentukan.\nPernyataan (2) saja tidak cukup.\n\nPernyataan (1) dan (2) bersama-sama:\nKarena debit setiap pompa sama dan kapasitas kedua tangki sama, digunakan perbandingan berbalik nilai:\n\n4 × 30 = 6 × t\n120 = 6t\n\nt = 20 menit\nWaktu pengisian Tangki B tepat 20 menit, sehingga tidak kurang dari 20 menit. Artinya, Tangki B tidak dapat terisi penuh dalam waktu kurang dari 20 menit.\nPertanyaan dapat dijawab dengan pasti (jawabannya “tidak”), sehingga kedua pernyataan harus digunakan bersama-sama.\nJawaban: C",
   "gambar": [
    "/soal-img/62335ec32c8148d1a9a71297926277d6.png"
   ]
@@ -938,7 +938,7 @@
    "E": "1 kemasan P, 2 kemasan R, dan 4 kemasan S"
   },
   "kunci": "E",
-  "pembahasan": "Semen yang dibutuhkan minimal 300 kg, sedangkan kelebihan maksimal 20 kg. Maka, total semen harus berada pada rentang:\n300 kg $\\le$ total semen $\\le$ 320 kg\n\nA. 5 kemasan Q dan 3 kemasan R\nTotal semen:\n5(25) + 3(40) = 125 + 120\n= 245 kg\nKarena 245 < 300, jumlah semen tidak mencukupi. Tidak memenuhi ketentuan.\n\nB. 2 kemasan P, 4 kemasan R, dan 2 kemasan S\nTotal semen:\n2(20) + 4(40) + 2(50) = 40 + 160 + 100\n= 300 kg (memenuhi ketentuan)\nTotal harga:\n2(52.000) + 4(100.000) + 2(122.000) = 104.000 + 400.000 + 244.000\n= Rp748.000\n\nC. 3 kemasan R dan 3 kemasan T\nTotal semen:\n3(40) + 3(60) = 120 + 180\n= 300 kg (memenuhi ketentuan)\nTotal harga:\n3(100.000) + 3(150.000) = 300.000 + 450.000\n= Rp750.000\n\nD. 3 kemasan S dan 3 kemasan T\nTotal semen:\n3(50) + 3(60) = 150 + 180\n= 330 kg\nKelebihan semen: 330 − 300 = 30 kg. Karena 30 kg > 20 kg, tidak memenuhi ketentuan.\n\nE. 1 kemasan P, 2 kemasan R, dan 4 kemasan S\nTotal semen:\n1(20) + 2(40) + 4(50) = 20 + 80 + 200\n= 300 kg (memenuhi ketentuan)\nTotal harga:\n\n1(52.000) + 2(100.000) + 4(122.000) = 52.000 + 200.000 + 488.000\n= Rp740.000\n\nDari pilihan yang memenuhi ketentuan, total harganya adalah:\n$B$ = Rp748.000\n$C$ = Rp750.000\n$E$ = Rp740.000\nSehingga, harga terendah adalah Rp740.000 yang diperoleh dari 1 kemasan P, 2 kemasan R, dan 4 kemasan S.\nJawaban: E",
+  "pembahasan": "Semen yang dibutuhkan minimal 300 kg, sedangkan kelebihan maksimal 20 kg. Maka, total semen harus berada pada rentang:\n300 kg ≤ total semen ≤ 320 kg\n\nA. 5 kemasan Q dan 3 kemasan R\nTotal semen:\n5(25) + 3(40) = 125 + 120\n= 245 kg\nKarena 245 < 300, jumlah semen tidak mencukupi. Tidak memenuhi ketentuan.\n\nB. 2 kemasan P, 4 kemasan R, dan 2 kemasan S\nTotal semen:\n2(20) + 4(40) + 2(50) = 40 + 160 + 100\n= 300 kg (memenuhi ketentuan)\nTotal harga:\n2(52.000) + 4(100.000) + 2(122.000) = 104.000 + 400.000 + 244.000\n= Rp748.000\n\nC. 3 kemasan R dan 3 kemasan T\nTotal semen:\n3(40) + 3(60) = 120 + 180\n= 300 kg (memenuhi ketentuan)\nTotal harga:\n3(100.000) + 3(150.000) = 300.000 + 450.000\n= Rp750.000\n\nD. 3 kemasan S dan 3 kemasan T\nTotal semen:\n3(50) + 3(60) = 150 + 180\n= 330 kg\nKelebihan semen: 330 − 300 = 30 kg. Karena 30 kg > 20 kg, tidak memenuhi ketentuan.\n\nE. 1 kemasan P, 2 kemasan R, dan 4 kemasan S\nTotal semen:\n1(20) + 2(40) + 4(50) = 20 + 80 + 200\n= 300 kg (memenuhi ketentuan)\nTotal harga:\n\n1(52.000) + 2(100.000) + 4(122.000) = 52.000 + 200.000 + 488.000\n= Rp740.000\n\nDari pilihan yang memenuhi ketentuan, total harganya adalah:\nB = Rp748.000\nC = Rp750.000\nE = Rp740.000\nSehingga, harga terendah adalah Rp740.000 yang diperoleh dari 1 kemasan P, 2 kemasan R, dan 4 kemasan S.\nJawaban: E",
   "gambar": [
    "/soal-img/b6af9adff56448fca949132d5e684bd6.png"
   ]

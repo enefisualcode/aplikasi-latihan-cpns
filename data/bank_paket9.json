@@ -580,7 +580,7 @@
   "paket": 9,
   "no": 37,
   "bagian": "TIU",
-  "soal": "Estimasi terdekat dari hasil perhitungan $\\frac{703\\times 72}{29}$ berada pada nilai ...",
+  "soal": "Estimasi terdekat dari hasil perhitungan (703 × 72)/29 berada pada nilai ...",
   "opsi": {
    "A": "1.500",
    "B": "1.700",
@@ -589,14 +589,14 @@
    "E": "2.300"
   },
   "kunci": "B",
-  "pembahasan": "$\\frac{703\\times 72}{29}$\nPakai pendekatan:\nKarena: 29 × 24 = 696\nmaka:\n$\\frac{703}{29}\\approx 24$\nSehingga: 24 × 72 = 1.728\nNilai sebenarnya:\n$\\frac{703\\times 72}{29}\\approx 1.745$\nNilai yang paling mendekati adalah 1.700\nJawaban: B"
+  "pembahasan": "(703 × 72)/29\nPakai pendekatan:\nKarena: 29 × 24 = 696\nmaka:\n703/29 ≈ 24\nSehingga: 24 × 72 = 1.728\nNilai sebenarnya:\n(703 × 72)/29 ≈ 1.745\nNilai yang paling mendekati adalah 1.700\nJawaban: B"
  },
  {
   "id": "S09-038",
   "paket": 9,
   "no": 38,
   "bagian": "TIU",
-  "soal": "Perhatikan tabel berikut. Tentukan nilai $y$ pada baris keempat\n\nNilai $Y$ yang tepat adalah ...",
+  "soal": "Perhatikan tabel berikut. Tentukan nilai y pada baris keempat\n\nNilai Y yang tepat adalah ...",
   "opsi": {
    "A": "63",
    "B": "65",
@@ -605,7 +605,7 @@
    "E": "71"
   },
   "kunci": "C",
-  "pembahasan": "Perhatikan hubungan antara Kolom X dan Kolom Y.\nDari tabel:\n$X=2,Y=7$\n$X=4,Y=19$\n$X=6,Y=39$\nCari pola:\nUntuk $X=2$:\n$2^{2}+3=4+3=7$\nUntuk $X=4$:\n$\\ 4^{2}+3=16+3=19$\nUntuk $X=6$:\n$6^{2}+3=36+3=39$\nMaka pola yang digunakan adalah:\n$Y=X^{2}+3$\nUntuk baris keempat:\n$X=8$\n$Y=8^{2}+3$\n$Y=64+3$\n$Y=67$\nJawaban: C",
+  "pembahasan": "Perhatikan hubungan antara Kolom X dan Kolom Y.\nDari tabel:\nX=2,Y=7\nX=4,Y=19\nX=6,Y=39\nCari pola:\nUntuk X=2:\n2²+3=4+3=7\nUntuk X=4:\n4²+3=16+3=19\nUntuk X=6:\n6²+3=36+3=39\nMaka pola yang digunakan adalah:\nY=X²+3\nUntuk baris keempat:\nX=8\nY=8²+3\nY=64+3\nY=67\nJawaban: C",
   "gambar": [
    "/soal-img/5262dc7aacfb435f8c55c19abf9b768a.png"
   ]
@@ -638,7 +638,7 @@
   "paket": 9,
   "no": 40,
   "bagian": "TIU",
-  "soal": "Perhatikan tabel angka berikut!\n\nBerapakah nilai $x$?",
+  "soal": "Perhatikan tabel angka berikut!\n\nBerapakah nilai x?",
   "opsi": {
    "A": "12",
    "B": "13",
@@ -647,7 +647,7 @@
    "E": "16"
   },
   "kunci": "E",
-  "pembahasan": "Amati pola pada setiap baris. Angka pada kolom ketiga diperoleh dari:\n$\\mathrm {(angka\\ pertama)^2}$ + angka kedua\n\nMaka pada baris pertama:\n$3^2 + 7 = 9 + 7 = 16$\nJadi,\n$x = 16$\nJawaban: E",
+  "pembahasan": "Amati pola pada setiap baris. Angka pada kolom ketiga diperoleh dari:\n(angka pertama)² + angka kedua\n\nMaka pada baris pertama:\n3² + 7 = 9 + 7 = 16\nJadi,\nx = 16\nJawaban: E",
   "gambar": [
    "/soal-img/433df0192ece4a9083a0ae3198094eb2.png"
   ],
@@ -669,7 +669,7 @@
    "E": "192 × 275 sama dengan 240 × 225"
   },
   "kunci": "A",
-  "pembahasan": "Untuk menentukan pasangan yang menghasilkan jumlah botol sama, uji setiap opsi dengan membagi bilangannya agar lebih sederhana, lalu bandingkan hasilnya\nA. 126 × 360 = 168 × 270 [Bagi 126 dan 168 dengan 42, serta 360 dan 270 dengan 90] 3 × 4= 4 × 3 (jumlah botol sama)\n\nB. 132 × 420 = 165 × 350 [Bagi 132 dan 165 dengan 33, serta 420 dan 350 dengan 70]\n4 × 6 $\\neq$ 5 × 5 (jumlah botol tidak sama)\n\nC. 168 × 350 = 210 × 275 [Bagi 168 dan 210 dengan 42, serta 350 dan 275 dengan 25]\n4 × 14 $\\neq$ 5 × 11 (jumlah botol tidak sama)\n\nD. 180 × 280 = 210 × 245 [Bagi 180 dan 210 dengan 30, serta 280 dan 245 dengan 35]\n6 × 8 $\\neq$ 7 × 7 (jumlah botol tidak sama)\n\nE. 192 × 275 = 240 × 225 [Bagi 192 dan 240 dengan 48, serta 275 dan 225 dengan 25]\n4 × 11 $\\neq$ 5 × 9 (jumlah botol tidak sama)\nJawaban: A"
+  "pembahasan": "Untuk menentukan pasangan yang menghasilkan jumlah botol sama, uji setiap opsi dengan membagi bilangannya agar lebih sederhana, lalu bandingkan hasilnya\nA. 126 × 360 = 168 × 270 [Bagi 126 dan 168 dengan 42, serta 360 dan 270 dengan 90] 3 × 4= 4 × 3 (jumlah botol sama)\n\nB. 132 × 420 = 165 × 350 [Bagi 132 dan 165 dengan 33, serta 420 dan 350 dengan 70]\n4 × 6 ≠ 5 × 5 (jumlah botol tidak sama)\n\nC. 168 × 350 = 210 × 275 [Bagi 168 dan 210 dengan 42, serta 350 dan 275 dengan 25]\n4 × 14 ≠ 5 × 11 (jumlah botol tidak sama)\n\nD. 180 × 280 = 210 × 245 [Bagi 180 dan 210 dengan 30, serta 280 dan 245 dengan 35]\n6 × 8 ≠ 7 × 7 (jumlah botol tidak sama)\n\nE. 192 × 275 = 240 × 225 [Bagi 192 dan 240 dengan 48, serta 275 dan 225 dengan 25]\n4 × 11 ≠ 5 × 9 (jumlah botol tidak sama)\nJawaban: A"
  },
  {
   "id": "S09-042",
@@ -685,7 +685,7 @@
    "E": "36 × 40 sama dengan 32 × 46"
   },
   "kunci": "C",
-  "pembahasan": "Jumlah buah keseluruhan dapat ditentukan dengan mengalikan jumlah keranjang dengan jumlah buah per keranjang. Pilihan yang tepat adalah pasangan yang menghasilkan nilai perkalian yang sama.\nA. 24 × 35 = 30 × 29 [Bagi 24 dan 30 dengan 6]\n4 × 35 $\\neq$ 5 × 29\n140 $\\neq$ 145 (jumlah buah tidak sama)\n\nB. 28 × 36 = 32 × 30 [Bagi 28 dan 32 dengan 4, serta 36 dan 30 dengan 6]\n7 × 6 $\\neq$ 8 × 5\n42 $\\neq$ 40 (jumlah buah tidak sama)\n\nC. 30 × 36 = 27 × 40 [Bagi 30 dan 27 dengan 3, serta 36 dan 40 dengan 4]\n10 × 9 = 9 × 10 (jumlah buah sama)\n\nD. 32 × 35 = 28 × 42 [Bagi 32 dan 28 dengan 4, serta 35 dan 42 dengan 7]\n8 × 5 $\\neq$ 7 × 6\n40 $\\neq$ 42 (jumlah buah tidak sama)\n\nE. 36 × 40 = 32 × 46 [Bagi 36 dan 32 dengan 4, serta 40 dan 46 dengan 2]\n9 × 20 $\\neq$ 8 × 23 (jumlah buah tidak sama)\nJawaban: C"
+  "pembahasan": "Jumlah buah keseluruhan dapat ditentukan dengan mengalikan jumlah keranjang dengan jumlah buah per keranjang. Pilihan yang tepat adalah pasangan yang menghasilkan nilai perkalian yang sama.\nA. 24 × 35 = 30 × 29 [Bagi 24 dan 30 dengan 6]\n4 × 35 ≠ 5 × 29\n140 ≠ 145 (jumlah buah tidak sama)\n\nB. 28 × 36 = 32 × 30 [Bagi 28 dan 32 dengan 4, serta 36 dan 30 dengan 6]\n7 × 6 ≠ 8 × 5\n42 ≠ 40 (jumlah buah tidak sama)\n\nC. 30 × 36 = 27 × 40 [Bagi 30 dan 27 dengan 3, serta 36 dan 40 dengan 4]\n10 × 9 = 9 × 10 (jumlah buah sama)\n\nD. 32 × 35 = 28 × 42 [Bagi 32 dan 28 dengan 4, serta 35 dan 42 dengan 7]\n8 × 5 ≠ 7 × 6\n40 ≠ 42 (jumlah buah tidak sama)\n\nE. 36 × 40 = 32 × 46 [Bagi 36 dan 32 dengan 4, serta 40 dan 46 dengan 2]\n9 × 20 ≠ 8 × 23 (jumlah buah tidak sama)\nJawaban: C"
  },
  {
   "id": "S09-043",
@@ -701,7 +701,7 @@
    "E": "1.680 ÷ 42 sama dengan 1.500 ÷ 30"
   },
   "kunci": "D",
-  "pembahasan": "A. 1.440 ÷ 36 sama dengan 1.500 ÷ 30\n$\\frac{1.440}{36}=\\frac{1.500}{30}$\n$\\ \\ \\frac{120}{3}=\\frac{150}{3}$\n$\\ 120\\ne150$ (Tidak Sama)\n\nB. 24 × 35 sama dengan 28 × 32\nBagi kedua ruas dengan 28.\n24 × 35 = 28 × 32\n$\\frac{24\\times 35}{28}=32$\n$\\frac{6\\times 5\\times 4\\times 7}{4\\times 7}=32$\n$\\ \\ \\ \\ 6×5=32$\n$\\ \\ \\ \\ \\ \\ \\ \\ \\ 30\\ne32$ (Tidak Sama)\n\nC. 1.260 ÷ 28 sama dengan 1.680 ÷ 35\n$\\frac{1.260}{28}=\\frac{1.680}{35}$\n$\\ \\ \\frac{180}{4}=\\frac{240}{5}$\n$\\ \\ \\ 45\\ne48$ (Tidak Sama)\n\nD. 18 × 45 sama dengan 27 × 30\nBagi kedua ruas dengan 9 × 15.\n18 × 45 = 27 × 30\n$\\frac{18\\times 45}{9\\times 15}=\\frac{27\\times 30}{9\\times 15}$\n2 × 3 = 3 × 2\n6 = 6 (Sama)\n\nE. 1.680 ÷ 42 sama dengan 1.500 ÷ 30\n$\\frac{1.680}{42}=\\frac{1.500}{30}$\n$\\ \\ \\frac{120}{3}=\\frac{150}{3}$\n$\\ 120\\ne150$ (Tidak Sama)\nJadi, pasangan operasi yang menghasilkan nilai sama terdapat pada pilihan D.\nJawaban: D"
+  "pembahasan": "A. 1.440 ÷ 36 sama dengan 1.500 ÷ 30\n1.440/36=1.500/30\n120/3=150/3\n120 ≠ 150 (Tidak Sama)\n\nB. 24 × 35 sama dengan 28 × 32\nBagi kedua ruas dengan 28.\n24 × 35 = 28 × 32\n(24 × 35)/28=32\n(6 × 5 × 4 × 7)/(4 × 7)=32\n6 × 5=32\n30 ≠ 32 (Tidak Sama)\n\nC. 1.260 ÷ 28 sama dengan 1.680 ÷ 35\n1.260/28=1.680/35\n180/4=240/5\n45 ≠ 48 (Tidak Sama)\n\nD. 18 × 45 sama dengan 27 × 30\nBagi kedua ruas dengan 9 × 15.\n18 × 45 = 27 × 30\n(18 × 45)/(9 × 15)=(27 × 30)/(9 × 15)\n2 × 3 = 3 × 2\n6 = 6 (Sama)\n\nE. 1.680 ÷ 42 sama dengan 1.500 ÷ 30\n1.680/42=1.500/30\n120/3=150/3\n120 ≠ 150 (Tidak Sama)\nJadi, pasangan operasi yang menghasilkan nilai sama terdapat pada pilihan D.\nJawaban: D"
  },
  {
   "id": "S09-044",
@@ -717,7 +717,7 @@
    "E": "1.620 liter"
   },
   "kunci": "D",
-  "pembahasan": "Diketahui:\n• Persentase kenaikan keterisian tandon: 45% − 15% = 30%\n• Kenaikan 30% setara dengan penambahan 540 liter air.\nTandon akan diisi dari 15% hingga 90%.\nMaka, kenaikan keterisian yang ditanyakan: 90% − 15% = 75%\nUntuk menyelesaikan soal tersebut, gunakan perbandingan senilai.\n\n$\\frac{30}{75}=\\frac{540}{x}$\n$\\ \\ \\frac{2}{5}=\\frac{540}{x}$\n$\\ \\ \\frac{1}{5}=\\frac{270}{x}$\n$\\ \\ x=5\\left(270\\right)$\n$=1.350\\ \\mathrm {liter}$\nJadi, banyak air yang diperlukan adalah 1.350 liter.\nJawaban: D",
+  "pembahasan": "Diketahui:\n• Persentase kenaikan keterisian tandon: 45% − 15% = 30%\n• Kenaikan 30% setara dengan penambahan 540 liter air.\nTandon akan diisi dari 15% hingga 90%.\nMaka, kenaikan keterisian yang ditanyakan: 90% − 15% = 75%\nUntuk menyelesaikan soal tersebut, gunakan perbandingan senilai.\n\n30/75=540/x\n2/5=540/x\n1/5=270/x\nx=5(270)\n=1.350 liter\nJadi, banyak air yang diperlukan adalah 1.350 liter.\nJawaban: D",
   "gambar_pembahasan": [
    "/soal-img/c0f790007f98416fae7812c07e66ede1.png"
   ]
@@ -727,7 +727,7 @@
   "paket": 9,
   "no": 45,
   "bagian": "TIU",
-  "soal": "Diketahui $x$ dan $y$ merupakan bilangan real. Berapakah nilai dari $3x-2y$?\n(1) $2x+y=11$\n(2) $12x-8y=24$",
+  "soal": "Diketahui x dan y merupakan bilangan real. Berapakah nilai dari 3x-2y?\n(1) 2x+y=11\n(2) 12x-8y=24",
   "opsi": {
    "A": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
    "B": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
@@ -736,7 +736,7 @@
    "E": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
   },
   "kunci": "B",
-  "pembahasan": "(1) $2x+y=11$\nUbah persamaan menjadi:$y=11-2x$\nSubstitusikan ke bentuk yang ditanyakan:\n$\\begin{aligned} 3x - 2y &= 3x - 2 \\left( 11 - 2x \\right) \\\\ &= 3x - 22 + 4x \\\\ &= 7x - 22 \\end{aligned}$\nKarena nilai $x$ belum diketahui, nilai $3x-2y$ tidak dapat ditentukan secara pasti.\nJadi, pernyataan (1) saja tidak cukup.\n\n(2) $12x-8y=24$\nKedua ruas dibagi 4, sehingga diperoleh:\n$\\begin{aligned} 12x - 8y &= 24 \\\\ 3x - 2y &= 6 \\end{aligned}$\nNilai yang ditanyakan sudah pasti, yaitu 6.\nJadi, pernyataan (2) saja cukup.\nDengan demikian, pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.\nJawaban: B"
+  "pembahasan": "(1) 2x+y=11\nUbah persamaan menjadi:y=11-2x\nSubstitusikan ke bentuk yang ditanyakan:\n3x - 2y = 3x - 2 ( 11 - 2x )\n= 3x - 22 + 4x\n= 7x - 22\nKarena nilai x belum diketahui, nilai 3x-2y tidak dapat ditentukan secara pasti.\nJadi, pernyataan (1) saja tidak cukup.\n\n(2) 12x-8y=24\nKedua ruas dibagi 4, sehingga diperoleh:\n12x - 8y = 24\n3x - 2y = 6\nNilai yang ditanyakan sudah pasti, yaitu 6.\nJadi, pernyataan (2) saja cukup.\nDengan demikian, pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.\nJawaban: B"
  },
  {
   "id": "S09-046",
@@ -752,7 +752,7 @@
    "E": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
   },
   "kunci": "C",
-  "pembahasan": "Jumlah buku yang dihasilkan:\n\nJumlah Produksi = Kecepatan × Waktu\n\n(1) Kedua mesin menghasilkan jumlah buku yang sama.\nKarena waktu kerja kedua mesin belum diketahui, jumlah buku yang dihasilkan belum dapat ditentukan.\nJadi, pernyataan (1) SAJA tidak cukup.\n\n(2) Mesin A beroperasi selama 5 jam.\nJumlah buku yang dihasilkan mesin A:\n$P_{A}$ = 40 × 5\n= 200 buku\nKarena belum diketahui hubungan jumlah produksi mesin A dan B, waktu kerja mesin B tidak dapat ditentukan.\nJadi, pernyataan (2) SAJA tidak cukup.\n\nGabungan pernyataan (1) dan (2):\nKedua mesin menghasilkan jumlah buku yang sama, yaitu 200 buku.\nWaktu kerja mesin B:\n$t_{B}$ = $\\frac{200}{50}$\n??????? = 4 jam\nJadi, kedua pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan.\nJawaban: C",
+  "pembahasan": "Jumlah buku yang dihasilkan:\n\nJumlah Produksi = Kecepatan × Waktu\n\n(1) Kedua mesin menghasilkan jumlah buku yang sama.\nKarena waktu kerja kedua mesin belum diketahui, jumlah buku yang dihasilkan belum dapat ditentukan.\nJadi, pernyataan (1) SAJA tidak cukup.\n\n(2) Mesin A beroperasi selama 5 jam.\nJumlah buku yang dihasilkan mesin A:\nP_A = 40 × 5\n= 200 buku\nKarena belum diketahui hubungan jumlah produksi mesin A dan B, waktu kerja mesin B tidak dapat ditentukan.\nJadi, pernyataan (2) SAJA tidak cukup.\n\nGabungan pernyataan (1) dan (2):\nKedua mesin menghasilkan jumlah buku yang sama, yaitu 200 buku.\nWaktu kerja mesin B:\nt_B = 200/50\n??????? = 4 jam\nJadi, kedua pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan.\nJawaban: C",
   "gambar": [
    "/soal-img/7b70690fe7354400ac8578f80da107ac.png"
   ]
@@ -762,7 +762,7 @@
   "paket": 9,
   "no": 47,
   "bagian": "TIU",
-  "soal": "Sebuah kontraktor mengerjakan dua proyek pengecatan dengan luas dinding masing-masing 600 $m^2$ dan jam kerja harian yang sama. Berikut data kedua proyek tersebut.\n\nApakah Proyek B dapat diselesaikan dalam waktu paling lama 9 hari?\nPutuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut!\n(1) Proyek B dikerjakan oleh 15 pekerja.\n(2) Kemampuan kerja setiap pekerja pada kedua proyek sama.",
+  "soal": "Sebuah kontraktor mengerjakan dua proyek pengecatan dengan luas dinding masing-masing 600 m² dan jam kerja harian yang sama. Berikut data kedua proyek tersebut.\n\nApakah Proyek B dapat diselesaikan dalam waktu paling lama 9 hari?\nPutuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut!\n(1) Proyek B dikerjakan oleh 15 pekerja.\n(2) Kemampuan kerja setiap pekerja pada kedua proyek sama.",
   "opsi": {
    "A": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
    "B": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
@@ -771,7 +771,7 @@
    "E": "Pernyataan (1) dan (2) BERSAMA-SAMA tidak cukup untuk menjawab pertanyaan."
   },
   "kunci": "C",
-  "pembahasan": "(1) Proyek B dikerjakan oleh 15 pekerja.\nJumlah pekerja Proyek B diketahui, tetapi kemampuan kerja setiap pekerja belum diketahui.\nJadi, pernyataan (1) saja tidak cukup.\n\n(2) Kemampuan kerja setiap pekerja pada kedua proyek sama.\nKemampuan kerja setiap pekerja diketahui sama, tetapi jumlah pekerja Proyek B belum diketahui.\nJadi, pernyataan (2) saja tidak cukup.\n\nGabungan Pernyataan (1) dan (2):\nKarena jumlah pekerjaan dan kemampuan kerja setiap pekerja sama, digunakan perbandingan berbalik nilai.\n\n$t$ = $\\frac{10 \\times 15}{15}$\n= 10 hari\nKarena 10 hari lebih lama daripada 9 hari, Proyek B tidak dapat diselesaikan dalam waktu paling lama 9 hari.\nJadi, kedua pernyataan BERSAMA-SAMA cukup, tetapi masing-masing pernyataan SAJA tidak cukup.\nJawaban: C",
+  "pembahasan": "(1) Proyek B dikerjakan oleh 15 pekerja.\nJumlah pekerja Proyek B diketahui, tetapi kemampuan kerja setiap pekerja belum diketahui.\nJadi, pernyataan (1) saja tidak cukup.\n\n(2) Kemampuan kerja setiap pekerja pada kedua proyek sama.\nKemampuan kerja setiap pekerja diketahui sama, tetapi jumlah pekerja Proyek B belum diketahui.\nJadi, pernyataan (2) saja tidak cukup.\n\nGabungan Pernyataan (1) dan (2):\nKarena jumlah pekerjaan dan kemampuan kerja setiap pekerja sama, digunakan perbandingan berbalik nilai.\n\nt = (10 × 15)/15\n= 10 hari\nKarena 10 hari lebih lama daripada 9 hari, Proyek B tidak dapat diselesaikan dalam waktu paling lama 9 hari.\nJadi, kedua pernyataan BERSAMA-SAMA cukup, tetapi masing-masing pernyataan SAJA tidak cukup.\nJawaban: C",
   "gambar": [
    "/soal-img/0e3cdc16fb6d4aa4976277658067803d.png"
   ],
@@ -784,7 +784,7 @@
   "paket": 9,
   "no": 48,
   "bagian": "TIU",
-  "soal": "Sebuah usaha suvenir menerima pesanan dari dua penyelenggara acara. Pesanan A terdiri atas 48 kotak suvenir dengan isi 12 gantungan kunci per kotak. Sementara itu, pesanan B terdiri atas $p$ kotak suvenir dengan isi $q$ gantungan kunci per kotak.\nBerapakah jumlah seluruh gantungan kunci pada pesanan B?\nPutuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut!\nPernyataan (1): Jumlah kotak suvenir pada pesanan B adalah 16 kotak lebih banyak daripada pesanan A.\nPernyataan (2): Perbandingan jumlah gantungan kunci per kotak pada pesanan A dan B adalah 4 : 3.",
+  "soal": "Sebuah usaha suvenir menerima pesanan dari dua penyelenggara acara. Pesanan A terdiri atas 48 kotak suvenir dengan isi 12 gantungan kunci per kotak. Sementara itu, pesanan B terdiri atas p kotak suvenir dengan isi q gantungan kunci per kotak.\nBerapakah jumlah seluruh gantungan kunci pada pesanan B?\nPutuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut!\nPernyataan (1): Jumlah kotak suvenir pada pesanan B adalah 16 kotak lebih banyak daripada pesanan A.\nPernyataan (2): Perbandingan jumlah gantungan kunci per kotak pada pesanan A dan B adalah 4 : 3.",
   "opsi": {
    "A": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup",
    "B": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup",
@@ -793,7 +793,7 @@
    "E": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan"
   },
   "kunci": "C",
-  "pembahasan": "Diketahui:\nPesanan A:\n• Jumlah kotak = 48\n• Jumlah gantungan kunci per kotak = 12\nPesanan B:\n• Jumlah kotak = $p$\n• Jumlah gantungan kunci per kotak = $q$\nJumlah seluruh gantungan kunci pada pesanan B, yaitu $T=p×q$\n\nPernyataan (1): Jumlah kotak suvenir pada pesanan B adalah 16 kotak lebih banyak daripada pesanan A.\nJumlah kotak Pesanan B:\n$p=48+16=64$\nDiperoleh jumlah kotak pesanan B sebanyak 64 kotak. Namun, jumlah gantungan kunci per kotak $q$ belum diketahui sehingga jumlah seluruh gantungan kunci belum dapat ditentukan.\nPernyataan (1) SAJA tidak cukup.\n\nPernyataan (2): Perbandingan jumlah gantungan kunci per kotak pada pesanan A dan B adalah 4 : 3.\n$\\frac{12}{q}=\\frac{4}{3}$\n$4q=12×3$\n$4q=36$\n$\\ \\ q=\\frac{36}{4}$\n$\\ \\ q=9$\nDiperoleh jumlah gantungan kunci pada setiap kotak pesanan B adalah 9 buah. Namun, jumlah kotak pesanan B belum diketahui sehingga jumlah seluruh gantungan kunci belum dapat ditentukan.\nPernyataan (2) SAJA tidak cukup.\n\nPernyataan (1) dan (2) bersama-sama:\nDari pernyataan (1), diperoleh $p=64$\nDari pernyataan (2), diperoleh $q=9$\nMaka, jumlah seluruh gantungan kunci pada pesanan B adalah:\n$T=p×q$\n$T=64×9$\n$T=576$\nJadi, kedua pernyataan secara bersama-sama cukup untuk menentukan jumlah seluruh gantungan kunci pada pesanan B.\nJawaban: C"
+  "pembahasan": "Diketahui:\nPesanan A:\n• Jumlah kotak = 48\n• Jumlah gantungan kunci per kotak = 12\nPesanan B:\n• Jumlah kotak = p\n• Jumlah gantungan kunci per kotak = q\nJumlah seluruh gantungan kunci pada pesanan B, yaitu T=p × q\n\nPernyataan (1): Jumlah kotak suvenir pada pesanan B adalah 16 kotak lebih banyak daripada pesanan A.\nJumlah kotak Pesanan B:\np=48+16=64\nDiperoleh jumlah kotak pesanan B sebanyak 64 kotak. Namun, jumlah gantungan kunci per kotak q belum diketahui sehingga jumlah seluruh gantungan kunci belum dapat ditentukan.\nPernyataan (1) SAJA tidak cukup.\n\nPernyataan (2): Perbandingan jumlah gantungan kunci per kotak pada pesanan A dan B adalah 4 : 3.\n12/q=4/3\n4q=12 × 3\n4q=36\nq=36/4\nq=9\nDiperoleh jumlah gantungan kunci pada setiap kotak pesanan B adalah 9 buah. Namun, jumlah kotak pesanan B belum diketahui sehingga jumlah seluruh gantungan kunci belum dapat ditentukan.\nPernyataan (2) SAJA tidak cukup.\n\nPernyataan (1) dan (2) bersama-sama:\nDari pernyataan (1), diperoleh p=64\nDari pernyataan (2), diperoleh q=9\nMaka, jumlah seluruh gantungan kunci pada pesanan B adalah:\nT=p × q\nT=64 × 9\nT=576\nJadi, kedua pernyataan secara bersama-sama cukup untuk menentukan jumlah seluruh gantungan kunci pada pesanan B.\nJawaban: C"
  },
  {
   "id": "S09-049",
@@ -809,7 +809,7 @@
    "E": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan"
   },
   "kunci": "C",
-  "pembahasan": "(1) Perusahaan saat ini menggunakan 12 robot pembersih untuk mengerjakan pekerjaan tersebut.\nJika ditambah 6 robot pembersih, jumlahnya menjadi:\nJumlah robot pembersih = 12 + 6 = 18 robot\nNamun, total beban pekerjaan belum diketahui sehingga waktu penyelesaian pekerjaan tidak dapat ditentukan.\nPernyataan (1) SAJA tidak cukup.\n\n(2) Total pekerjaan yang harus diselesaikan setara dengan 180 jam kerja jika dikerjakan oleh satu robot pembersih.\nDiketahui total beban pekerjaan adalah 180 jam kerja robot. Namun jumlah robot yang digunakan perusahaan saat ini belum diketahui, sehingga jumlah robot setelah penambahan 6 unit juga belum dapat ditentukan. Akibatnya, waktu penyelesaian pekerjaan tidak dapat ditentukan.\nPernyataan (2) SAJA tidak cukup.\n\nPernyataan (1) dan (2) bersama-sama:\nDari pernyataan (1), diperoleh jumlah robot setelah penambahan sebanyak 18 robot.\nDari pernyataan (2), diketahui total beban pekerjaan sebesar 180 jam kerja robot.\nWaktu penyelesaian pekerjaan adalah:\nWaktu = $\\frac{\\mathrm{Total}\\ \\mathrm{beban}\\ \\mathrm{pekerjaan}}{\\mathrm{Jumlah}\\ \\mathrm{robot}}$ = $\\frac{180}{18}$ = 10 jam\nKarena 10 < 12, maka pekerjaan dapat diselesaikan dalam waktu kurang dari 12 jam.\nJadi, kedua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi masing-masing pernyataan saja tidak cukup.\nJawaban: C"
+  "pembahasan": "(1) Perusahaan saat ini menggunakan 12 robot pembersih untuk mengerjakan pekerjaan tersebut.\nJika ditambah 6 robot pembersih, jumlahnya menjadi:\nJumlah robot pembersih = 12 + 6 = 18 robot\nNamun, total beban pekerjaan belum diketahui sehingga waktu penyelesaian pekerjaan tidak dapat ditentukan.\nPernyataan (1) SAJA tidak cukup.\n\n(2) Total pekerjaan yang harus diselesaikan setara dengan 180 jam kerja jika dikerjakan oleh satu robot pembersih.\nDiketahui total beban pekerjaan adalah 180 jam kerja robot. Namun jumlah robot yang digunakan perusahaan saat ini belum diketahui, sehingga jumlah robot setelah penambahan 6 unit juga belum dapat ditentukan. Akibatnya, waktu penyelesaian pekerjaan tidak dapat ditentukan.\nPernyataan (2) SAJA tidak cukup.\n\nPernyataan (1) dan (2) bersama-sama:\nDari pernyataan (1), diperoleh jumlah robot setelah penambahan sebanyak 18 robot.\nDari pernyataan (2), diketahui total beban pekerjaan sebesar 180 jam kerja robot.\nWaktu penyelesaian pekerjaan adalah:\nWaktu = (Total beban pekerjaan)/(Jumlah robot) = 180/18 = 10 jam\nKarena 10 < 12, maka pekerjaan dapat diselesaikan dalam waktu kurang dari 12 jam.\nJadi, kedua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi masing-masing pernyataan saja tidak cukup.\nJawaban: C"
  },
  {
   "id": "S09-050",
@@ -844,7 +844,7 @@
    "E": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan"
   },
   "kunci": "D",
-  "pembahasan": "Pertanyaan: Apakah Tim B dapat menyelesaikan pekerjaan dalam waktu paling lama 12 hari?\n\nPernyataan (1): Tim B memiliki 15 orang petugas.\nDiketahui setiap petugas memiliki kecepatan kerja yang sama dan jumlah pekerjaan kedua tim sama. Maka, digunakan konsep perbandingan berbalik nilai.\n\n$x=\\frac{6\\times 20}{15}=8\\ \\mathrm{hari}$\nKarena 8 hari kurang dari 12 hari, Tim B dapat menyelesaikan pekerjaan sesuai target.\nPernyataan (1) SAJA cukup.\n\nPernyataan (2): Jumlah petugas Tim B lebih dari dua kali jumlah petugas Tim A.\nDiketahui jumlah petugas Tim A adalah 6 orang. Maka, jumlah petugas Tim B adalah:\n$n>2A$\n$n\\gt 2\\left(6\\right)$\n$n>12$\n\nWaktu penyelesaian Tim B dapat dinyatakan sebagai:\n\n$x=\\frac{6\\times 20}{n}=\\frac{120}{n}\\ \\mathrm{hari}$\n\nKarena $n>12$, maka:\n$x\\lt \\frac{120}{12}$\n$x<10$ hari\nKarena $x<10$ hari, maka waktu penyelesaian pasti kurang dari 10 hari, sehingga juga kurang dari 12 hari.\nPernyataan (2) SAJA cukup.\n\nSehingga, pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.\nJawaban: D",
+  "pembahasan": "Pertanyaan: Apakah Tim B dapat menyelesaikan pekerjaan dalam waktu paling lama 12 hari?\n\nPernyataan (1): Tim B memiliki 15 orang petugas.\nDiketahui setiap petugas memiliki kecepatan kerja yang sama dan jumlah pekerjaan kedua tim sama. Maka, digunakan konsep perbandingan berbalik nilai.\n\nx=(6 × 20)/15=8 hari\nKarena 8 hari kurang dari 12 hari, Tim B dapat menyelesaikan pekerjaan sesuai target.\nPernyataan (1) SAJA cukup.\n\nPernyataan (2): Jumlah petugas Tim B lebih dari dua kali jumlah petugas Tim A.\nDiketahui jumlah petugas Tim A adalah 6 orang. Maka, jumlah petugas Tim B adalah:\nn>2A\nn> 2(6)\nn>12\n\nWaktu penyelesaian Tim B dapat dinyatakan sebagai:\n\nx=(6 × 20)/n=120/n hari\n\nKarena n>12, maka:\nx< 120/12\nx<10 hari\nKarena x<10 hari, maka waktu penyelesaian pasti kurang dari 10 hari, sehingga juga kurang dari 12 hari.\nPernyataan (2) SAJA cukup.\n\nSehingga, pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.\nJawaban: D",
   "gambar": [
    "/soal-img/7033316a8527452d911da2f02d9fef5b.png"
   ],
@@ -867,7 +867,7 @@
    "E": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
   },
   "kunci": "E",
-  "pembahasan": "Ditanyakan:\nJumlah kupon makanan yang terjual di stan Cita Rasa.\n\nPernyataan (1): Stan Nusantara berhasil menjual sebanyak 3.750 kupon makanan.\nInformasi tersebut hanya menunjukkan jumlah penjualan stan Nusantara, sedangkan jumlah penjualan stan Cita Rasa belum diketahui.\nMaka, Pernyataan (1) tidak cukup.\n\nPernyataan (2): Jumlah kupon yang terjual di stan Cita Rasa lebih banyak daripada stan Nusantara.\nInformasi tersebut hanya menunjukkan:\nMisalkan:\n$N=$ jumlah kupon stan Nusantara\n$C=$ jumlah kupon stan Cita Rasa\nBerdasarkan pernyataan (2), diperoleh:\n$C>N$\nNamun, jumlah pasti kupon yang terjual di kedua stan tidak diketahui.\nMaka, Pernyataan (2) tidak cukup.\n\nPernyataan (1) dan (2) bersama-sama:\nDiketahui:\n$N=3.750$\ndan\n$C>N$\nMaka:\n$C>3.750$\nNamun nilai pasti $C$ masih belum diketahui. Sehingga, kedua pernyataan tetap tidak cukup.\nJawaban: E"
+  "pembahasan": "Ditanyakan:\nJumlah kupon makanan yang terjual di stan Cita Rasa.\n\nPernyataan (1): Stan Nusantara berhasil menjual sebanyak 3.750 kupon makanan.\nInformasi tersebut hanya menunjukkan jumlah penjualan stan Nusantara, sedangkan jumlah penjualan stan Cita Rasa belum diketahui.\nMaka, Pernyataan (1) tidak cukup.\n\nPernyataan (2): Jumlah kupon yang terjual di stan Cita Rasa lebih banyak daripada stan Nusantara.\nInformasi tersebut hanya menunjukkan:\nMisalkan:\nN= jumlah kupon stan Nusantara\nC= jumlah kupon stan Cita Rasa\nBerdasarkan pernyataan (2), diperoleh:\nC>N\nNamun, jumlah pasti kupon yang terjual di kedua stan tidak diketahui.\nMaka, Pernyataan (2) tidak cukup.\n\nPernyataan (1) dan (2) bersama-sama:\nDiketahui:\nN=3.750\ndan\nC>N\nMaka:\nC>3.750\nNamun nilai pasti C masih belum diketahui. Sehingga, kedua pernyataan tetap tidak cukup.\nJawaban: E"
  },
  {
   "id": "S09-053",
