@@ -18,7 +18,7 @@ export default function Latihan() {
     <>
       <h3>Paket try out SKD</h3>
       <motion.div className="cards" variants={daftar} initial="hidden" animate="show">
-        {CONFIG.paketSkd.filter((p) => sum[p]).map((p) => (
+        {[...CONFIG.paketSkd].reverse().filter((p) => sum[p]).map((p) => (
           <motion.div key={p} className="pkg" variants={kartu} whileHover={{ y: -4 }} transition={{ type: "spring", stiffness: 300, damping: 22 }}>
             <img className="cover" src={sampulSrc(p)} alt={`SKD CPNS paket ${p}`} width="1200" height="600" loading="lazy" />
             <h4>Paket {p}</h4>

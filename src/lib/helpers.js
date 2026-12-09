@@ -9,7 +9,7 @@ export const d2 = (n) => String(n).padStart(2, "0");
 export const TOTAL_SOAL = CONFIG.skd.jumlah.TWK + CONFIG.skd.jumlah.TIU + CONFIG.skd.jumlah.TKP;
 export const waktuSubtes = (b) => Math.round((CONFIG.skd.waktuMenit * CONFIG.skd.jumlah[b]) / TOTAL_SOAL);
 
-const SAMPUL = { 1: "Buku", 2: "Lampu", 3: "Target", 4: "Perisai", 5: "Piala" };
+const SAMPUL = { 1: "Buku", 2: "Lampu", 3: "Target", 4: "Perisai", 5: "Piala", 6: "Roket" };
 export const sampulSrc = (p) => `/asset/skd-cpns-paket-${p}-${SAMPUL[p] || SAMPUL[1 + ((p - 1) % 5)]}.png`;
 
 const dasar = { answers: {}, doubt: {}, idx: 0, selesai: false };

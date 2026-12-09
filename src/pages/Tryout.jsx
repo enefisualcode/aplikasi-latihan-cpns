@@ -12,7 +12,7 @@ export const kartu = { hidden: { opacity: 0, y: 22 }, show: { opacity: 1, y: 0, 
 export default function Tryout() {
   const { go, mulai } = useApp();
   const sum = summarize();
-  const pakets = CONFIG.paketSkd.filter((p) => sum[p]);
+  const pakets = [...CONFIG.paketSkd].reverse().filter((p) => sum[p]);
   return (
     <>
       <button className="link back" onClick={() => go("home")}><Icon n="back" /> Kembali</button>

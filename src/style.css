@@ -180,7 +180,7 @@ main.full{max-width:none;padding:0}
 .chip .ci{flex:none;display:grid;place-items:center;width:36px;height:36px;border-radius:11px;color:#fff}
 .chip.a{gap:10px;padding:6px 11px 6px 6px;border-radius:15px}
 .chip.a b{font-size:12.5px}.chip.a span{font-size:11.5px}.chip.a .ci{width:30px;height:30px;border-radius:9px}
-.chip.a{left:6%;top:6%;z-index:2}.chip.c{left:6%;bottom:4%;z-index:2}.chip.b{right:4%;top:52%;z-index:2}
+.chip.a{left:6%;top:6%;z-index:2}.chip.c{left:6%;bottom:4%;z-index:2}.chip.b{right:3%;top:30%;z-index:0}
 .mapel{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin-top:13px}
 .mapel div{background:var(--card);border:1px solid var(--line);border-radius:var(--r-k);padding:8px 5px;text-align:center;line-height:1.3}
 .mapel b{display:block;font-size:16px;font-weight:700}
