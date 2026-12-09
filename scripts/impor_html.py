@@ -32,11 +32,21 @@ def poin_tkp(pem):
     return hasil if sorted(hasil) == list(HURUF) else None
 
 
+def poin_dari_urutan(pem):
+    """Cadangan bila skor tidak tertulis: pembahasan menyebut opsi dari terbaik ke terburuk -> 5,4,3,2,1."""
+    teks = pem.split("SKOR JAWABAN:")[-1]
+    urut = []
+    for m in re.finditer(r"(?:[Pp]ilihan |[Oo]psi |(?<=[ ,.]))([A-E])(?=\s+(?:[a-z]|juga|baru)|\s*$)", teks):
+        if m.group(1) not in urut:
+            urut.append(m.group(1))
+    return {h: 5 - i for i, h in enumerate(urut)} if sorted(urut) == list(HURUF) else None
+
+
 def main(src, paket, out, folder="public/soal-img"):
     folder = Path(folder)
     folder.mkdir(parents=True, exist_ok=True)
     h = Path(src).read_text(encoding="utf-8")
-    items, gagal = [], []
+    items, gagal, tebakan = [], [], []
     for b in re.split(r'(?=<div class="q" id="s\d+">)', h)[1:]:
         no = int(re.search(r'id="s(\d+)"', b).group(1))
         bagian = "TWK" if no <= 30 else "TIU" if no <= 65 else "TKP"
@@ -62,6 +72,12 @@ def main(src, paket, out, folder="public/soal-img"):
         if bagian == "TKP":
             p = poin_tkp(pem)
             if p is None:
+                p = poin_dari_urutan(pem)
+                if p and p[kunci] == 5:
+                    tebakan.append(no)
+                else:
+                    p = None
+            if p is None:
                 gagal.append(no)
             else:
                 q["poin"] = p
@@ -70,7 +86,7 @@ def main(src, paket, out, folder="public/soal-img"):
         if gpem: q["gambar_pembahasan"] = gpem
         items.append(q)
     Path(out).write_text(json.dumps(items, ensure_ascii=False, indent=1), encoding="utf-8")
-    print(len(items), "soal; TKP poin gagal:", gagal)
+    print(len(items), "soal; TKP poin gagal:", gagal, "; poin disimpulkan dari urutan:", tebakan, "; pembahasan kosong:", [q["no"] for q in items if not q["pembahasan"]])
 
 
 if __name__ == "__main__":

@@ -3,7 +3,7 @@ import react from "@vitejs/plugin-react";
 import { cpSync, mkdirSync, readFileSync } from "node:fs";
 
 // Bank soal tetap di folder data/ (dipakai skrip Python); di sini hanya disajikan dan disalin ke dist/.
-const FILES = ["bank_skd_5paket.json", "bank_sisa_latihan.json", "bank_paket6.json"];
+const FILES = ["bank_skd_5paket.json", "bank_sisa_latihan.json", "bank_paket6.json", "bank_paket7.json", "bank_paket8.json"];
 const bankSoal = () => ({
   name: "bank-soal",
   configureServer(server) {
