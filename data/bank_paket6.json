@@ -596,16 +596,16 @@
   "paket": 6,
   "no": 38,
   "bagian": "TIU",
-  "soal": "Nilai dari 455 × 42/35 adalah...",
+  "soal": "Nilai dari $455\\times\\frac{42}{35}$ adalah...",
   "opsi": {
-   "A": "536",
-   "B": "546",
-   "C": "556",
-   "D": "566",
-   "E": "576"
+   "A": "$536$",
+   "B": "$546$",
+   "C": "$556$",
+   "D": "$566$",
+   "E": "$576$"
   },
   "kunci": "B",
-  "pembahasan": "455 × 42/35=4̶5̶5̶ × 42/3̶5̶\n=13 × 42\n=546\nJawaban: B"
+  "pembahasan": "$455\\times\\frac{42}{35}=\\cancel{455}\\times\\frac{42}{\\cancel{35}}$\n$=13\\times42$\n$=546$\nJawaban: B"
  },
  {
   "id": "S06-039",
@@ -614,11 +614,11 @@
   "bagian": "TIU",
   "soal": "Sebuah perusahaan ekspedisi sedang menentukan kombinasi jumlah perjalanan dan kapasitas barang yang dapat diangkut pada setiap perjalanan. Kombinasi yang menghasilkan total kapasitas angkut yang sama adalah...",
   "opsi": {
-   "A": "16 × 450 sama dengan 20 × 350",
-   "B": "24 × 375 sama dengan 30 × 280",
-   "C": "28 × 320 sama dengan 32 × 280",
-   "D": "36 × 240 sama dengan 40 × 210",
-   "E": "27 × 280 sama dengan 30 × 240"
+   "A": "$16\\times450$ sama dengan $20\\times350$",
+   "B": "$24\\times375$ sama dengan $30\\times280$",
+   "C": "$28\\times320$ sama dengan $32\\times280$",
+   "D": "$36\\times240$ sama dengan $40\\times210$",
+   "E": "$27\\times280$ sama dengan $30\\times240$"
   },
   "kunci": "C",
   "pembahasan": "Untuk menentukan pasangan yang menghasilkan total kapasitas angkut yang sama, cukup hitung hasil perkalian kedua bilangan pada setiap opsi.\nA. 16 × 450=7200 sama dengan 20 × 350=7000 (muatan tidak sama)\nB. 24 × 375=9000 sama dengan 30 × 280=8400 (muatan tidak sama)\nC. 28 × 320=8960 sama dengan 32 × 280=8960 (muatan sama)\nD. 36 × 240=8640 sama dengan 40 × 210=8400 (muatan tidak sama)\nE. 27 × 280=7560 sama dengan 30 × 240=7200 (muatan tidak sama)\nJawaban: C"
@@ -630,14 +630,14 @@
   "bagian": "TIU",
   "soal": "Sebuah gudang memiliki sejumlah kaleng minuman yang akan disusun ke dalam beberapa rak. Kombinasi yang menghasilkan jumlah kaleng pada setiap rak yang sama adalah...",
   "opsi": {
-   "A": "720 ÷ 18 sama dengan 950 ÷ 25",
-   "B": "840 ÷ 21 sama dengan 1120 ÷ 32",
-   "C": "900 ÷ 25 sama dengan 1250 ÷ 25",
-   "D": "1120 ÷ 28 sama dengan 1440 ÷ 36",
-   "E": "1260 ÷ 35 sama dengan 1500 ÷ 50"
+   "A": "$720\\div18$ sama dengan $950\\div25$",
+   "B": "$840\\div21$ sama dengan $1120\\div32$",
+   "C": "$900\\div25$ sama dengan $1250\\div25$",
+   "D": "$1120\\div28$ sama dengan $1440\\div36$",
+   "E": "$1260\\div35$ sama dengan $1500\\div50$"
   },
   "kunci": "D",
-  "pembahasan": "A. 720 ÷ 18=40 dan 950 ÷ 25=38 (jumlah tidak sama)\nB. 840 ÷ 21=40 dan 1120 ÷ 32=35 (jumlah tidak sama)\nC. 900 ÷ 25=36 dan 1250 ÷ 25=50 (jumlah tidak sama)\nD. 1120 ÷ 28=40 dan 1440 ÷ 36=40 (jumlah sama)\nE. 1260 ÷ 35=36 dan 1500 ÷ 50=30 (jumlah tidak sama)\nJawaban: D"
+  "pembahasan": "A. $720\\div18=40$ dan $950\\div25=38$ (jumlah tidak sama)\nB. $840\\div21=40$ dan $1120\\div32=35$ (jumlah tidak sama)\nC. $900\\div25=36$ dan $1250\\div25=50$ (jumlah tidak sama)\nD. $1120\\div28=40$ dan $1440\\div36=40$ (jumlah sama)\nE. $1260\\div35=36$ dan $1500\\div50=30$ (jumlah tidak sama)\nJawaban: D"
  },
  {
   "id": "S06-041",
@@ -646,11 +646,11 @@
   "bagian": "TIU",
   "soal": "Sebuah toko akan mengemas sejumlah kelereng ke dalam beberapa kantong. Kombinasi yang menghasilkan jumlah kelereng per kantong yang sama adalah...",
   "opsi": {
-   "A": "864 ÷ 24 sama dengan 980 ÷ 28",
-   "B": "945 ÷ 27 sama dengan 1152 ÷ 32",
-   "C": "1120 ÷ 28 sama dengan 1350 ÷ 30",
-   "D": "1260 ÷ 28 sama dengan 1710 ÷ 38",
-   "E": "1500 ÷ 30 sama dengan 1764 ÷ 36"
+   "A": "$864\\div24$ sama dengan $980\\div28$",
+   "B": "$945\\div27$ sama dengan $1152\\div32$",
+   "C": "$1120\\div28$ sama dengan $1350\\div30$",
+   "D": "$1260\\div28$ sama dengan $1710\\div38$",
+   "E": "$1500\\div30$ sama dengan $1764\\div36$"
   },
   "kunci": "D",
   "pembahasan": "A. 864 ÷ 24 = 36 sama dengan 980 ÷ 28 = 35 (jumlah tidak sama)\nB. 945 ÷ 27 = 35 sama dengan 1.152 ÷ 32 = 36 (jumlah tidak sama)\nC. 1.120 ÷ 28 = 40 sama dengan 1.350 ÷ 30 = 45 (jumlah tidak sama)\nD. 1.260 ÷ 28 = 45 sama dengan 1.710 ÷ 38 = 45 (jumlah sama)\nE. 1.500 ÷ 30 = 50 sama dengan 1.764 ÷ 36 = 49 (jumlah tidak sama)\nJawaban: D"
@@ -701,7 +701,7 @@
   "paket": 6,
   "no": 44,
   "bagian": "TIU",
-  "soal": "Tentukan nilai x.\n\nPilihan jawaban:",
+  "soal": "Tentukan nilai $x$.\n\nPilihan jawaban:",
   "opsi": {
    "A": "−8",
    "B": "−4",
@@ -710,7 +710,7 @@
    "E": "6"
   },
   "kunci": "D",
-  "pembahasan": "Perhatikan bilangan pada tabel, bilangan tersebut memiliki pola sebagai berikut.\n\nMaka, diperoleh nilai x = 4.\nJawaban: D",
+  "pembahasan": "Perhatikan bilangan pada tabel, bilangan tersebut memiliki pola sebagai berikut.\n\nMaka, diperoleh nilai $x$ = 4.\nJawaban: D",
   "gambar": [
    "/soal-img/734750bd7c084964b55c446acfbd07c4.png"
   ],
@@ -723,7 +723,7 @@
   "paket": 6,
   "no": 45,
   "bagian": "TIU",
-  "soal": "Diketahui bahwa variabel x dan y merupakan bilangan real yang memenuhi persamaan x + y = 7. Berapakah nilai dari 2x + y?\nPilihlah informasi yang cukup untuk menjawab pertanyaan tersebut.\n(1) Diketahui x − y = 1\n(2) Diketahui 2x − y = 5",
+  "soal": "Diketahui bahwa variabel $x$ dan $y$ merupakan bilangan real yang memenuhi persamaan $x$ + $y$ = 7. Berapakah nilai dari 2$x$ + $y$?\nPilihlah informasi yang cukup untuk menjawab pertanyaan tersebut.\n(1) Diketahui $x$ − $y$ = 1\n(2) Diketahui 2$x$ − $y$ = 5",
   "opsi": {
    "A": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
    "B": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
@@ -739,7 +739,7 @@
   "paket": 6,
   "no": 46,
   "bagian": "TIU",
-  "soal": "Variabel x dan y merupakan bilangan real yang memenuhi persamaan, 2x + 3y = 12. Berapakah nilai x + y?\nPilihlah informasi yang cukup untuk menjawab pertanyaan tersebut.\n(1) 4x + 6y = 24\n(2) x = 6 − (3/2)y",
+  "soal": "Variabel x dan y merupakan bilangan real yang memenuhi persamaan, 2x + 3y = 12. Berapakah nilai x + y?\nPilihlah informasi yang cukup untuk menjawab pertanyaan tersebut.\n(1) 4x + 6y = 24\n(2) x = 6 − $\\frac{3}{2}$y",
   "opsi": {
    "A": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
    "B": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
@@ -748,7 +748,7 @@
    "E": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
   },
   "kunci": "E",
-  "pembahasan": "Nilai yang ditanyakan: x + y\nPernyataan (1): 4x + 6y = 24\nDiketahui: 2x + 3y = 12\nJika 4x + 6y = 24 dibagi 2, maka akan menghasilkan 2x + 3y = 12\nPernyataan (1) hanya memberikan informasi yang sama persis dengan persamaan awal sehingga nilai x + y tidak bisa ditentukan.\nJadi, pernyataan (1) saja tidak cukup.\n\nPernyataan (2): x = 6 − (3/2)y\nDiketahui: 2x + 3y = 12\nx = 6 − (3/2)y\nx + (3/2)y = 6 (× 2) → 2x + 3y = 12\nPernyataan (2) juga hanya menyatakan kembali persamaan awal\nJadi, Pernyataan (2) SAJA tidak cukup.\n\nKedua Pernyataan Bersama-sama:\nPernyataan (1) dan (2) tetap hanya memberikan satu persamaan yang sama:\n2x + 3y = 12\nSehingga, dua pernyataan bersama-sama tidak cukup untuk menjawab pertanyaan\nJawaban: E"
+  "pembahasan": "Nilai yang ditanyakan: x + y\nPernyataan (1): 4x + 6y = 24\nDiketahui: 2x + 3y = 12\nJika 4x + 6y = 24 dibagi 2, maka akan menghasilkan 2x + 3y = 12\nPernyataan (1) hanya memberikan informasi yang sama persis dengan persamaan awal sehingga nilai x + y tidak bisa ditentukan.\nJadi, pernyataan (1) saja tidak cukup.\n\nPernyataan (2): x = 6 − $\\frac{3}{2}$y\nDiketahui: 2x + 3y = 12\nx = 6 − $\\frac{3}{2}$y\nx + $\\frac{3}{2}$y = 6 (× 2) → 2x + 3y = 12\nPernyataan (2) juga hanya menyatakan kembali persamaan awal\nJadi, Pernyataan (2) SAJA tidak cukup.\n\nKedua Pernyataan Bersama-sama:\nPernyataan (1) dan (2) tetap hanya memberikan satu persamaan yang sama:\n2x + 3y = 12\nSehingga, dua pernyataan bersama-sama tidak cukup untuk menjawab pertanyaan\nJawaban: E"
  },
  {
   "id": "S06-047",
@@ -783,7 +783,7 @@
    "E": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
   },
   "kunci": "C",
-  "pembahasan": "Pernyataan (1):\nDiketahui setiap mesin memiliki kemampuan produksi yang sama dan sistem ekspres menggunakan 12 mesin. Namun, belum diketahui apakah jumlah buku yang harus dicetak pada sistem ekspres sama dengan jumlah buku pada sistem reguler.\nJika jumlah pesanannya berbeda, waktu yang dibutuhkan juga dapat berbeda.\nJadi, Pernyataan (1) SAJA tidak cukup.\n\nPernyataan (2):\nDiketahui jumlah buku yang dicetak oleh kedua sistem sama. Namun, belum diketahui jumlah mesin yang digunakan pada sistem ekspres maupun apakah kemampuan setiap mesinnya sama.\nOleh karena itu, waktu penyelesaian sistem ekspres belum dapat ditentukan.\nJadi, Pernyataan (2) SAJA tidak cukup.\n\nKedua Pernyataan Digunakan Bersama-sama:\nJumlah buku yang dikerjakan sama dan kemampuan setiap mesin juga sama.\nMaka berlaku, perbandingan tak senilai\n\nt = (6 × 18)/12\n= 18/2\n= 9 jam\n\nSistem produksi ekspres memerlukan waktu tepat 9 jam.\nKarena 9 jam masih memenuhi batas maksimal 9 jam, maka pertanyaan dapat dijawab dengan pasti.\nJadi, DUA pernyataan BERSAMA-SAMA cukup, tetapi masing-masing pernyataan saja tidak cukup.\nJawaban: C",
+  "pembahasan": "Pernyataan (1):\nDiketahui setiap mesin memiliki kemampuan produksi yang sama dan sistem ekspres menggunakan 12 mesin. Namun, belum diketahui apakah jumlah buku yang harus dicetak pada sistem ekspres sama dengan jumlah buku pada sistem reguler.\nJika jumlah pesanannya berbeda, waktu yang dibutuhkan juga dapat berbeda.\nJadi, Pernyataan (1) SAJA tidak cukup.\n\nPernyataan (2):\nDiketahui jumlah buku yang dicetak oleh kedua sistem sama. Namun, belum diketahui jumlah mesin yang digunakan pada sistem ekspres maupun apakah kemampuan setiap mesinnya sama.\nOleh karena itu, waktu penyelesaian sistem ekspres belum dapat ditentukan.\nJadi, Pernyataan (2) SAJA tidak cukup.\n\nKedua Pernyataan Digunakan Bersama-sama:\nJumlah buku yang dikerjakan sama dan kemampuan setiap mesin juga sama.\nMaka berlaku, perbandingan tak senilai\n\n$t$ = $\\frac{6\\times 18}{12}$\n= $\\frac{18}{2}$\n= 9 jam\n\nSistem produksi ekspres memerlukan waktu tepat 9 jam.\nKarena 9 jam masih memenuhi batas maksimal 9 jam, maka pertanyaan dapat dijawab dengan pasti.\nJadi, DUA pernyataan BERSAMA-SAMA cukup, tetapi masing-masing pernyataan saja tidak cukup.\nJawaban: C",
   "gambar": [
    "/soal-img/21617b44ac03464aa910e9b8c053b4f7.png"
   ],
@@ -805,7 +805,7 @@
    "E": "Kedua informasi tidak cukup"
   },
   "kunci": "A",
-  "pembahasan": "(1) 15 pompa dapat mengosongkan kolam dalam waktu 10 jam. Informasi (1) memberikan hubungan antara jumlah pompa dan waktu untuk mengosongkan kolam.\nDiketahui:\n\nKarena semakin banyak pompa, waktu yang dibutuhkan semakin sedikit, maka digunakan perbandingan berbalik nilai.\nx = (15 × 10)/20\nx = 15/2\n= 71/2 jam\nKarena 71/2 jam > 6 jam, maka waktu yang diperlukan untuk mengosongkan kolam tidak kurang dari 6 jam.\nJadi, pernyataan (1) cukup.\n\n(2) Volume air yang terdapat di dalam kolam adalah 18.000 liter.\nInformasi (2) hanya menyebutkan volume kolam, tetapi tidak memberikan hubungan antara jumlah pompa dan waktu yang diperlukan untuk mengosongkan kolam, sehingga tidak dapat digunakan untuk menjawab pertanyaan.\nMaka, pernyataan (2) tidak cukup\nJawaban: A",
+  "pembahasan": "(1) 15 pompa dapat mengosongkan kolam dalam waktu 10 jam. Informasi (1) memberikan hubungan antara jumlah pompa dan waktu untuk mengosongkan kolam.\nDiketahui:\n\nKarena semakin banyak pompa, waktu yang dibutuhkan semakin sedikit, maka digunakan perbandingan berbalik nilai.\nx = $\\frac{15\\times 10}{20}$\nx = $\\frac{15}{2}$\n= 7$\\frac{1}{2}$ jam\nKarena 7$\\frac{1}{2}$ jam > 6 jam, maka waktu yang diperlukan untuk mengosongkan kolam tidak kurang dari 6 jam.\nJadi, pernyataan (1) cukup.\n\n(2) Volume air yang terdapat di dalam kolam adalah 18.000 liter.\nInformasi (2) hanya menyebutkan volume kolam, tetapi tidak memberikan hubungan antara jumlah pompa dan waktu yang diperlukan untuk mengosongkan kolam, sehingga tidak dapat digunakan untuk menjawab pertanyaan.\nMaka, pernyataan (2) tidak cukup\nJawaban: A",
   "gambar_pembahasan": [
    "/soal-img/59a881cd884c4560a284ed64b6bdae86.png"
   ]
@@ -824,7 +824,7 @@
    "E": "Pernyataan (1) DAN (2) bersama-sama TIDAK cukup."
   },
   "kunci": "C",
-  "pembahasan": "(1) Tim Penataan Taman B terdiri dari 10 petugas dan setiap petugas memiliki kecepatan kerja yang sama dengan petugas pada Tim Penataan Taman A.\nDiketahui Tim B memiliki 10 petugas dengan kecepatan kerja yang sama. Namun, luas taman yang harus ditata Tim B belum diketahui, sehingga belum dapat ditentukan waktu yang diperlukan.\nPernyataan (1) saja → tidak cukup\n\n(2) Luas taman yang harus ditata oleh Tim Penataan Taman B sama persis dengan luas taman yang ditata oleh Tim Penataan Taman A.\nDiketahui luas taman yang ditangani kedua tim sama. Namun, jumlah petugas dan kecepatan kerja Tim B belum diketahui, sehingga waktu penyelesaiannya belum dapat ditentukan.\nPernyataan (2) saja → tidak cukup.\n\nPernyataan (1) dan (2) bersama-sama → cukup.\nDiketahui:\n\nKecepatan setiap petugas sama.\nLuas taman yang ditangani kedua tim sama.\nMaka,\nx = (6 × 15)/10\nx = 18/2\n= 9 hari\nKarena 9 hari ≤ 10 hari, maka Tim Penataan Taman B dapat menyelesaikan pekerjaannya dalam waktu maksimal 10 hari. Jadi, dua pernyataan bersama-sama cukup untuk menjawab.\nJawaban: C",
+  "pembahasan": "(1) Tim Penataan Taman B terdiri dari 10 petugas dan setiap petugas memiliki kecepatan kerja yang sama dengan petugas pada Tim Penataan Taman A.\nDiketahui Tim B memiliki 10 petugas dengan kecepatan kerja yang sama. Namun, luas taman yang harus ditata Tim B belum diketahui, sehingga belum dapat ditentukan waktu yang diperlukan.\nPernyataan (1) saja → tidak cukup\n\n(2) Luas taman yang harus ditata oleh Tim Penataan Taman B sama persis dengan luas taman yang ditata oleh Tim Penataan Taman A.\nDiketahui luas taman yang ditangani kedua tim sama. Namun, jumlah petugas dan kecepatan kerja Tim B belum diketahui, sehingga waktu penyelesaiannya belum dapat ditentukan.\nPernyataan (2) saja → tidak cukup.\n\nPernyataan (1) dan (2) bersama-sama → cukup.\nDiketahui:\n\nKecepatan setiap petugas sama.\nLuas taman yang ditangani kedua tim sama.\nMaka,\nx = $\\frac{6\\times 15}{10}$\nx = $\\frac{18}{2}$\n= 9 hari\nKarena 9 hari ≤ 10 hari, maka Tim Penataan Taman B dapat menyelesaikan pekerjaannya dalam waktu maksimal 10 hari. Jadi, dua pernyataan bersama-sama cukup untuk menjawab.\nJawaban: C",
   "gambar": [
    "/soal-img/1b46f60a486c426abce1fb4b07496b0c.png"
   ],
@@ -846,7 +846,7 @@
    "E": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
   },
   "kunci": "B",
-  "pembahasan": "(1) Anggaran Dekorasi adalah Rp2.400.000,00.\nHanya diketahui anggaran dekorasi. Namun, anggaran Konsumsi belum diketahui. Jadi, jumlah seluruh anggaran belum dapat ditentukan.\nSehingga, pernyataan (1) saja tidak cukup untuk menjawab pertanyaan.\n\n(2) Anggaran Konsumsi adalah Rp3.000.000,00, dan jumlah tersebut 25% lebih besar daripada anggaran Dekorasi.\n3.000.000 = 125% × Dekorasi\n3.000.000 = 125/100 × Dekorasi\nDekorasi = (3.000.000 × 100)/125\nDekorasi = 2.400.000\nMaka jumlah seluruh anggaran adalah 2.400.000 + 3.000.000 = Rp5.400.000\nSehingga, pernyataan (2) saja sudah cukup untuk menjawab pertanyaan.\n\nJadi, pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.\nJawaban: B",
+  "pembahasan": "(1) Anggaran Dekorasi adalah Rp2.400.000,00.\nHanya diketahui anggaran dekorasi. Namun, anggaran Konsumsi belum diketahui. Jadi, jumlah seluruh anggaran belum dapat ditentukan.\nSehingga, pernyataan (1) saja tidak cukup untuk menjawab pertanyaan.\n\n(2) Anggaran Konsumsi adalah Rp3.000.000,00, dan jumlah tersebut 25% lebih besar daripada anggaran Dekorasi.\n3.000.000 = 125% × Dekorasi\n3.000.000 = $\\frac{125}{100}$ × Dekorasi\nDekorasi = $\\frac{3.000.000\\times 100}{125}$\nDekorasi = 2.400.000\nMaka jumlah seluruh anggaran adalah 2.400.000 + 3.000.000 = Rp5.400.000\nSehingga, pernyataan (2) saja sudah cukup untuk menjawab pertanyaan.\n\nJadi, pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.\nJawaban: B",
   "gambar": [
    "/soal-img/bb3f8f5234af493e9a87c401108d06d8.png"
   ]
@@ -865,7 +865,7 @@
    "E": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
   },
   "kunci": "C",
-  "pembahasan": "Yang ditanyakan: Apakah Tim B dapat menyelesaikan pekerjaan tersebut dalam waktu paling lama 12 hari?\n\nPernyataan (1): Setiap pekerja memiliki kecepatan kerja yang sama, dan Tim B terdiri atas 10 orang.\nDari pernyataan tersebut belum diketahui apakah target yang dihasilkan sama atau tidak, karena kecepatan kerja yang sama jika jumlah anggota tim atau waktunya yang berbeda, belum tentu menghasilkan jumlah produksi sama.\nPernyataan (1) tidak cukup\n\nPernyataan (2): Jumlah buku yang harus dicetak oleh Tim A dan Tim B sama.\nNamun, belum diketahui jumlah pekerja Tim B dan kecepatan kerja setiap pekerjanya.\nSehingga, waktu yang diperlukan Tim B belum dapat ditentukan.\nBelum bisa menjawab pertanyaan, maka Pernyataan (2) saja tidak cukup.\n\nPernyataan (1) dan (2)\nDiketahui,\n• Tim A = 6 pekerja\n• Waktu pengerjaan = 20 hari\n• Tim B = 10 pekerja\n• Kecepatan setiap pekerja sama\n• Jumlah buku yang harus dicetak oleh Tim A dan Tim B sama.\n\nUntuk menyelesaikannya dapat kita gunakan perbandingan berbalik nilai.\n\n6/10=x/20\nx=(20 × 6)/10\nx=120/10\nx = 12 hari\n\nPertanyaannya adalah apakah pekerjaan dapat diselesaikan dalam paling lama 12 hari.\nKarena 12 ≤ 12, maka jawabannya iya.\nPernyataan (1) & (2) bersama-sama cukup.\nJawaban: C",
+  "pembahasan": "Yang ditanyakan: Apakah Tim B dapat menyelesaikan pekerjaan tersebut dalam waktu paling lama 12 hari?\n\nPernyataan (1): Setiap pekerja memiliki kecepatan kerja yang sama, dan Tim B terdiri atas 10 orang.\nDari pernyataan tersebut belum diketahui apakah target yang dihasilkan sama atau tidak, karena kecepatan kerja yang sama jika jumlah anggota tim atau waktunya yang berbeda, belum tentu menghasilkan jumlah produksi sama.\nPernyataan (1) tidak cukup\n\nPernyataan (2): Jumlah buku yang harus dicetak oleh Tim A dan Tim B sama.\nNamun, belum diketahui jumlah pekerja Tim B dan kecepatan kerja setiap pekerjanya.\nSehingga, waktu yang diperlukan Tim B belum dapat ditentukan.\nBelum bisa menjawab pertanyaan, maka Pernyataan (2) saja tidak cukup.\n\nPernyataan (1) dan (2)\nDiketahui,\n• Tim A = 6 pekerja\n• Waktu pengerjaan = 20 hari\n• Tim B = 10 pekerja\n• Kecepatan setiap pekerja sama\n• Jumlah buku yang harus dicetak oleh Tim A dan Tim B sama.\n\nUntuk menyelesaikannya dapat kita gunakan perbandingan berbalik nilai.\n\n$\\frac{6}{10}=\\frac{x}{20}$\n$x=\\frac{20\\times 6}{10}$\n$x=\\frac{120}{10}$\n$x$ = 12 hari\n\nPertanyaannya adalah apakah pekerjaan dapat diselesaikan dalam paling lama 12 hari.\nKarena 12 ≤ 12, maka jawabannya iya.\nPernyataan (1) & (2) bersama-sama cukup.\nJawaban: C",
   "gambar": [
    "/soal-img/f914e1f88a7e4bbba1f7ace4f5bb2c2c.png"
   ],
@@ -887,7 +887,7 @@
    "E": "6.000 MB"
   },
   "kunci": "B",
-  "pembahasan": "Kenaikan baterai dari 10% menjadi 30%:\n30% − 10% = 20%\nKenaikan sebesar 20% mampu digunakan untuk mengunduh data sebesar 1.500 MB.\n\nBaterai kemudian dinaikkan dari 10% menjadi 70%:\n70%−10%=60%\n\nJadi, kenaikan baterai yang ditanyakan adalah 60%.\n\nUntuk menyelesaikan soal tersebut dapat kita gunakan perbandingan senilai.\n\n20/60=1500/x\n1/3=1500/x\nx = 3(1500)\nx = 4500 MB\n\nJawaban: B",
+  "pembahasan": "Kenaikan baterai dari 10% menjadi 30%:\n30% − 10% = 20%\nKenaikan sebesar 20% mampu digunakan untuk mengunduh data sebesar 1.500 MB.\n\nBaterai kemudian dinaikkan dari 10% menjadi 70%:\n70%−10%=60%\n\nJadi, kenaikan baterai yang ditanyakan adalah 60%.\n\nUntuk menyelesaikan soal tersebut dapat kita gunakan perbandingan senilai.\n\n$\\frac{20}{60}=\\frac{1500}{x}$\n$\\frac{1}{3}=\\frac{1500}{x}$\nx = 3(1500)\nx = 4500 MB\n\nJawaban: B",
   "gambar_pembahasan": [
    "/soal-img/a79891d9d90949f2b0ca6c64840c5155.png"
   ]

@@ -580,7 +580,7 @@
   "paket": 8,
   "no": 37,
   "bagian": "TIU",
-  "soal": "Estimasi terdekat dari hasil perhitungan (557 × 66)/31 berada pada nilai ...",
+  "soal": "Estimasi terdekat dari hasil perhitungan $\\frac{557\\times66}{31}$ berada pada nilai ...",
   "opsi": {
    "A": "800",
    "B": "1000",
@@ -589,7 +589,7 @@
    "E": "1600"
   },
   "kunci": "C",
-  "pembahasan": "(557 × 66)/31\nPakai pendekatan:\nKarena: 31 × 18 = 558\nmaka:\n557/31 ≈ 18\n\nSehingga: 18 × 66 = 1.188\nNilai sekitar:\n(557 × 66)/31 ≈ 18 × 66=1.188\nNilai yang paling mendekati adalah 1.200.\nJawaban: C"
+  "pembahasan": "$\\frac{557\\times66}{31}$\nPakai pendekatan:\nKarena: 31 × 18 = 558\nmaka:\n$\\frac{557}{31}\\approx18$\n\nSehingga: 18 × 66 = 1.188\nNilai sekitar:\n$\\frac{557\\times66}{31}\\approx18\\times66=1.188$\nNilai yang paling mendekati adalah 1.200.\nJawaban: C"
  },
  {
   "id": "S08-038",
@@ -605,7 +605,7 @@
    "E": "153"
   },
   "kunci": "C",
-  "pembahasan": "Lihat pola pada kolom nilai:\nSuku ke-1 → 4(1) + 3 = 7\nSuku ke-3 → 4(3) + 3 = 15\nSuku ke-6 → 4(6) + 3 = 27\nSuku ke-10 → 4(10) + 3 = 43\nSuku ke-15 → 4(15) + 3 = 63\n\nJadi polanya adalah\nU_n=4n+3\nMaka untuk suku ke-36:\nU₃₆ = 4(36) + 3 = 144 + 3 = 147\nJawaban: C",
+  "pembahasan": "Lihat pola pada kolom nilai:\nSuku ke-1 → 4(1) + 3 = 7\nSuku ke-3 → 4(3) + 3 = 15\nSuku ke-6 → 4(6) + 3 = 27\nSuku ke-10 → 4(10) + 3 = 43\nSuku ke-15 → 4(15) + 3 = 63\n\nJadi polanya adalah\n$U_n=4n+3$\nMaka untuk suku ke-36:\n$U_{36}$ = 4(36) + 3 = 144 + 3 = 147\nJawaban: C",
   "gambar": [
    "/soal-img/f1bb9ac3284e4c1094b1ada34636fc40.png"
   ]
@@ -624,7 +624,7 @@
    "E": "150"
   },
   "kunci": "C",
-  "pembahasan": "Nilai pada Kolom B diperoleh dengan menguadratkan nilai pada Kolom A, kemudian menambahkannya dengan tiga kali nilai pada Kolom A.\nB=A²+3A\n\nMaka, nilai yang tepat untuk mengisi tanda tanya (?) adalah 130.\nJawaban: C",
+  "pembahasan": "Nilai pada Kolom B diperoleh dengan menguadratkan nilai pada Kolom A, kemudian menambahkannya dengan tiga kali nilai pada Kolom A.\n$B=A^2+3A$\n\nMaka, nilai yang tepat untuk mengisi tanda tanya (?) adalah 130.\nJawaban: C",
   "gambar": [
    "/soal-img/97c8ed047bbb456db37f3c1348071027.png"
   ],
@@ -637,7 +637,7 @@
   "paket": 8,
   "no": 40,
   "bagian": "TIU",
-  "soal": "Perhatikan pola bilangan pada tabel berikut!\n\nNilai x yang tepat adalah ....",
+  "soal": "Perhatikan pola bilangan pada tabel berikut!\n\nNilai $x$ yang tepat adalah ....",
   "opsi": {
    "A": "15",
    "B": "16",
@@ -646,7 +646,7 @@
    "E": "19"
   },
   "kunci": "B",
-  "pembahasan": "Amati pola pada setiap baris. Angka pada kolom ketiga diperoleh dari:\n(angka pertama)² + angka kedua\n\nMaka pada baris pertama: 3² + 7 = 9 + 7 = 16\nJadi x = 16\nJawaban: B",
+  "pembahasan": "Amati pola pada setiap baris. Angka pada kolom ketiga diperoleh dari:\n(angka pertama)² + angka kedua\n\nMaka pada baris pertama: $3^2$ + 7 = 9 + 7 = 16\nJadi $x$ = 16\nJawaban: B",
   "gambar": [
    "/soal-img/a19c41ac2471469a83379a07f57c4c65.png"
   ],
@@ -716,7 +716,7 @@
    "E": "3.500 liter"
   },
   "kunci": "C",
-  "pembahasan": "Diketahui:\n• Dari 20% menjadi 50% berarti bertambah 30%\n• Pertambahan 30% = 1.500 liter\nDitanya: Dari 20% menjadi 80% berarti bertambah:\n80% − 20% = 60%\n\nUntuk menyelesaikan soal tersebut dapat kita gunakan perbandingan senilai.\n30%/60% = 1.500/x\n1/2 = 1500/x\nx = 3000\nJadi, air yang harus ditambahkan adalah 3.000 liter.\nJawaban: C",
+  "pembahasan": "Diketahui:\n• Dari 20% menjadi 50% berarti bertambah 30%\n• Pertambahan 30% = 1.500 liter\nDitanya: Dari 20% menjadi 80% berarti bertambah:\n80% − 20% = 60%\n\nUntuk menyelesaikan soal tersebut dapat kita gunakan perbandingan senilai.\n$\\begin{aligned} \\frac{30\\%}{60\\%} &= \\frac{1.500}{x} \\\\ \\frac{1}{2} &= \\frac{1500}{x} \\\\ x &= 3000 \\end{aligned}$\nJadi, air yang harus ditambahkan adalah 3.000 liter.\nJawaban: C",
   "gambar_pembahasan": [
    "/soal-img/78131df535614bc5b3753faee0574af7.png"
   ]
@@ -735,7 +735,7 @@
    "E": "9 jam"
   },
   "kunci": "B",
-  "pembahasan": "Kecepatan masing-masing keran\nKeran A: 1/6 tangki/jam\nKeran B: 1/15 tangki/jam\nKeran C: -1/10 tangki/jam\nKarena Keran C mengosongkan tangki, lajunya dianggap negatif.\nSelama 2 jam pertama, Keran A dan B bekerja bersama.\nLaju gabungan A dan B,\n\n1/6+1/15=5/30+2/30=7/30\n\nDalam 2 jam, bagian tangki yang terisi adalah\n2 × 7/30=7/15 bagian\nSisa tangki → 1-7/15=8/15\n\nSelanjutnya, ketiga keran bekerja secara bersamaan. Sehingga laju gabungannya adalah\n1/6+1/15-1/10\n= 5/30+2/30-3/30\n= 4/30\n= 2/15\n\nArtinya, dalam 1 jam ketiga keran mengisi 2/15 bagian tangki.\nWaktu untuk mengisi sisa 8/15 bagian:\n\n(8/15)/(2/15)=4 jam\n\nJadi, total waktu yang diperlukan sejak awal hingga tangki terisi penuh adalah 2 + 4 = 6 jam\nJawaban: B"
+  "pembahasan": "Kecepatan masing-masing keran\nKeran A: $\\frac{1}{6}\\ tangki/jam$\nKeran B: $\\frac{1}{15}\\ tangki/jam$\nKeran C: $-\\frac{1}{10}\\ tangki/jam$\nKarena Keran C mengosongkan tangki, lajunya dianggap negatif.\nSelama 2 jam pertama, Keran A dan B bekerja bersama.\nLaju gabungan A dan B,\n\n$\\frac{1}{6}+\\frac{1}{15}=\\frac{5}{30}+\\frac{2}{30}=\\frac{7}{30}$\n\nDalam 2 jam, bagian tangki yang terisi adalah\n$2\\times\\frac{7}{30}=\\frac{7}{15}\\ bagian$\nSisa tangki → $1-\\frac{7}{15}=\\frac{8}{15}$\n\nSelanjutnya, ketiga keran bekerja secara bersamaan. Sehingga laju gabungannya adalah\n$\\frac{1}{6}+\\frac{1}{15}-\\frac{1}{10}$\n= $\\frac{5}{30}+\\frac{2}{30}-\\frac{3}{30}$\n= $\\frac{4}{30}$\n= $\\frac{2}{15}$\n\nArtinya, dalam 1 jam ketiga keran mengisi $\\frac{2}{15}$ bagian tangki.\nWaktu untuk mengisi sisa $\\frac{8}{15}$ bagian:\n\n$\\frac{\\frac{8}{15}}{\\frac{2}{15}}=4\\mathrm{\\ jam}$\n\nJadi, total waktu yang diperlukan sejak awal hingga tangki terisi penuh adalah 2 + 4 = 6 jam\nJawaban: B"
  },
  {
   "id": "S08-046",
@@ -751,7 +751,7 @@
    "E": "Pernyataan (1) DAN (2) bersama-sama TIDAK cukup"
   },
   "kunci": "A",
-  "pembahasan": "Jarak tempuh diperoleh dengan mengalikan kecepatan dan waktu: s=v × t\n(1) Motor Listrik A menempuh jarak yang sama dengan Motor Listrik B.\ns_A=s_B\ns_A=30 × 5\ns_A=150 km\nJadi, pernyataan (1) SAJA cukup.\n\n(2) Motor Listrik A mulai melakukan perjalanan pukul 08.00.\nPernyataan (2) tidak cukup karena jam keberangkatan tidak memberi tahu lama perjalanan A sehingga informasi tidak cukup untuk mengetahui jarak yang ditempuh oleh Motor Listrik A.\nJadi, pernyataan (2) SAJA tidak cukup.\nJawaban: A",
+  "pembahasan": "Jarak tempuh diperoleh dengan mengalikan kecepatan dan waktu: $s=v\\times t$\n(1) Motor Listrik A menempuh jarak yang sama dengan Motor Listrik B.\n$s_A=s_B$\n$s_A=30\\times5$\n$s_A=150\\ km$\nJadi, pernyataan (1) SAJA cukup.\n\n(2) Motor Listrik A mulai melakukan perjalanan pukul 08.00.\nPernyataan (2) tidak cukup karena jam keberangkatan tidak memberi tahu lama perjalanan A sehingga informasi tidak cukup untuk mengetahui jarak yang ditempuh oleh Motor Listrik A.\nJadi, pernyataan (2) SAJA tidak cukup.\nJawaban: A",
   "gambar": [
    "/soal-img/16599e6f8d0247da8b18df381c207d30.png"
   ]
@@ -761,7 +761,7 @@
   "paket": 8,
   "no": 47,
   "bagian": "TIU",
-  "soal": "Berapakah nilai dari x-3y?\nPutuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut\n(1) 3x-9y=15\n(2) x+y=4",
+  "soal": "Berapakah nilai dari $x-3y$?\nPutuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut\n(1) $3x-9y=15$\n(2) $x+y=4$",
   "opsi": {
    "A": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup",
    "B": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup",
@@ -770,7 +770,7 @@
    "E": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pernyataan"
   },
   "kunci": "A",
-  "pembahasan": "(1) Diketahui 3x-9y=15\nKedua ruas dibagi 3, sehingga diperoleh\n3x-9y = 15 (÷ 3)\nx-3y = 5\nNilai yang ditanyakan sudah pasti, yaitu 5. Jadi, pernyataan (1) saja cukup.\n\n(2) Diketahui x+y = 4\nDiperoleh x=4-y. Substitusikan ke bentuk yang ditanyakan:\nx-3y=4-y-3y\n=4-4y\nKarena nilai y belum diketahui, nilai x-3y belum dapat ditentukan secara pasti. Jadi, pernyataan (2) saja tidak cukup.\nDengan demikian, pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.\nJawaban: A"
+  "pembahasan": "(1) Diketahui $3x-9y=15$\nKedua ruas dibagi 3, sehingga diperoleh\n$3x-9y$ = 15 (÷ 3)\n$\\ x-3y$ = 5\nNilai yang ditanyakan sudah pasti, yaitu 5. Jadi, pernyataan (1) saja cukup.\n\n(2) Diketahui $x+y$ = 4\nDiperoleh $x=4-y$. Substitusikan ke bentuk yang ditanyakan:\n$x-3y=4-y-3y$\n$\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ =4-4y$\nKarena nilai $y$ belum diketahui, nilai $x-3y$ belum dapat ditentukan secara pasti. Jadi, pernyataan (2) saja tidak cukup.\nDengan demikian, pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.\nJawaban: A"
  },
  {
   "id": "S08-048",
@@ -786,7 +786,7 @@
    "E": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
   },
   "kunci": "C",
-  "pembahasan": "Diketahui Tim Digitalisasi Arsip terdiri atas 8 petugas dan dapat menyelesaikan pekerjaan dalam 15 hari.\n(1) Tim Klasifikasi Arsip terdiri dari 10 petugas dan setiap petugas memiliki kecepatan kerja yang sama dengan petugas Tim Digitalisasi Arsip.\nNamun, belum diketahui apakah jumlah pekerjaan Tim Klasifikasi Arsip sama dengan jumlah pekerjaan Tim Digitalisasi Arsip. Jika jumlah pekerjaannya berbeda, waktu penyelesaiannya juga dapat berbeda.\nJadi, pernyataan (1) saja tidak cukup.\n\n(2) Jumlah pekerjaan kedua tim sama.\nJumlah pekerjaan Tim Klasifikasi Arsip sama dengan jumlah pekerjaan Tim Digitalisasi Arsip. Namun, jumlah petugas Tim Klasifikasi Arsip dan kecepatan kerja tiap petugas belum diketahui.\nJadi, pernyataan (2) saja tidak cukup.\n\nPernyataan (1) dan (2) bersama-sama:\n\nJumlah pekerjaan kedua tim sama dan setiap petugas memiliki kecepatan kerja yang sama, sehingga dapat kita selesaikan dengan perbandingan tak senilai\nt=(8 × 15)/10\n=(4 × 15)/5\n=4 × 3\n= 12 hari\nKarena, 12 > 11\nMaka, Tim Klasifikasi Arsip tidak dapat menyelesaikan pekerjaan dalam waktu maksimal 11 hari.\nPernyataan (1) & (2) bersama-sama cukup menjawab pertanyaan\nJawaban: C",
+  "pembahasan": "Diketahui Tim Digitalisasi Arsip terdiri atas 8 petugas dan dapat menyelesaikan pekerjaan dalam 15 hari.\n(1) Tim Klasifikasi Arsip terdiri dari 10 petugas dan setiap petugas memiliki kecepatan kerja yang sama dengan petugas Tim Digitalisasi Arsip.\nNamun, belum diketahui apakah jumlah pekerjaan Tim Klasifikasi Arsip sama dengan jumlah pekerjaan Tim Digitalisasi Arsip. Jika jumlah pekerjaannya berbeda, waktu penyelesaiannya juga dapat berbeda.\nJadi, pernyataan (1) saja tidak cukup.\n\n(2) Jumlah pekerjaan kedua tim sama.\nJumlah pekerjaan Tim Klasifikasi Arsip sama dengan jumlah pekerjaan Tim Digitalisasi Arsip. Namun, jumlah petugas Tim Klasifikasi Arsip dan kecepatan kerja tiap petugas belum diketahui.\nJadi, pernyataan (2) saja tidak cukup.\n\nPernyataan (1) dan (2) bersama-sama:\n\nJumlah pekerjaan kedua tim sama dan setiap petugas memiliki kecepatan kerja yang sama, sehingga dapat kita selesaikan dengan perbandingan tak senilai\n$t=\\frac{8\\times15}{10}$\n$\\ \\ \\ =\\frac{4\\times15}{5}$\n$\\ \\ \\ =4\\times3$\n= 12 hari\nKarena, 12 > 11\nMaka, Tim Klasifikasi Arsip tidak dapat menyelesaikan pekerjaan dalam waktu maksimal 11 hari.\nPernyataan (1) & (2) bersama-sama cukup menjawab pertanyaan\nJawaban: C",
   "gambar": [
    "/soal-img/6594a06a64e349449db6db3460f28885.png"
   ],
@@ -799,7 +799,7 @@
   "paket": 8,
   "no": 49,
   "bagian": "TIU",
-  "soal": "Sebuah unit produksi memiliki dua tim perakitan. Tim A terdiri atas 120 pekerja, dengan setiap pekerja mampu merakit 6 unit produk per hari. Sementara itu, Tim B terdiri atas m pekerja, dengan kemampuan setiap pekerja merakit n unit produk per hari.\nBerapakah jumlah produk yang dapat dirakit Tim B setiap hari?\n\nPilihlah informasi yang dapat digunakan untuk menjawab pertanyaan tersebut!\n(1) Jumlah pekerja Tim A 30 orang lebih banyak daripada jumlah pekerja Tim B.\n(2) Rasio jumlah pekerja Tim A dan Tim B adalah 4 : 3.",
+  "soal": "Sebuah unit produksi memiliki dua tim perakitan. Tim A terdiri atas 120 pekerja, dengan setiap pekerja mampu merakit 6 unit produk per hari. Sementara itu, Tim B terdiri atas $m$ pekerja, dengan kemampuan setiap pekerja merakit $n$ unit produk per hari.\nBerapakah jumlah produk yang dapat dirakit Tim B setiap hari?\n\nPilihlah informasi yang dapat digunakan untuk menjawab pertanyaan tersebut!\n(1) Jumlah pekerja Tim A 30 orang lebih banyak daripada jumlah pekerja Tim B.\n(2) Rasio jumlah pekerja Tim A dan Tim B adalah 4 : 3.",
   "opsi": {
    "A": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
    "B": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
@@ -808,7 +808,7 @@
    "E": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
   },
   "kunci": "E",
-  "pembahasan": "Diketahui:\n• Tim A terdiri atas 120 pekerja, dengan setiap pekerja mampu merakit 6 unit produk per hari.\n• Tim B terdiri atas m pekerja, dengan kemampuan setiap pekerja merakit n unit produk per hari.\n\nPernyataan (1):\nJumlah pekerja Tim A 30 orang lebih banyak daripada jumlah pekerja Tim B.\n30+Tim B=Tim A\nTim B=Tim A-30\nTim B=120-30\nTim B=90 orang\n\nNamun nilai n belum dapat ditentukan karena produktivitas tiap pekerja Tim B belum tentu sama dengan Tim A.\nPernyataan (1) saja tidak cukup.\n\nPernyataan (2):\nRasio jumlah pekerja Tim A dan Tim B adalah 4 : 3\n120 : m=4 : 3\n120/m=4/3\n4m=120 × 3\n4m= 360\nm=360/4\nm=90\nNamun nilai n belum dapat ditentukan karena produktivitas tiap pekerja Tim B belum tentu sama dengan Tim A.\nPernyataan (2) saja tidak cukup.\n\nKedua pernyataan bersama-sama hanya memberikan nilai m, tetapi tidak ada informasi tambahan lain untuk menentukan nilai n.\nPernyataan (1) dan (2) tidak cukup.\nJawaban: E"
+  "pembahasan": "Diketahui:\n• Tim A terdiri atas 120 pekerja, dengan setiap pekerja mampu merakit 6 unit produk per hari.\n• Tim B terdiri atas $m$ pekerja, dengan kemampuan setiap pekerja merakit $n$ unit produk per hari.\n\nPernyataan (1):\nJumlah pekerja Tim A 30 orang lebih banyak daripada jumlah pekerja Tim B.\n$30+Tim\\ B=Tim\\ A$\n$\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ Tim\\ B=Tim\\ A-30$\n$\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ Tim\\ B=120-30$\n$\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ Tim\\ B=90$ orang\n\nNamun nilai $n$ belum dapat ditentukan karena produktivitas tiap pekerja Tim B belum tentu sama dengan Tim A.\nPernyataan (1) saja tidak cukup.\n\nPernyataan (2):\nRasio jumlah pekerja Tim A dan Tim B adalah 4 : 3\n$120\\ :\\ m=4\\ :\\ 3$\n$\\ \\ \\ \\ \\ \\ \\ \\ \\frac{120}{m}=\\frac{4}{3}$\n$\\ \\ \\ \\ \\ \\ \\ \\ \\ 4m=120\\times3$\n$\\ \\ \\ \\ \\ \\ \\ \\ \\ 4m=\\ 360$\n$\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ m=\\frac{360}{4}$\n$\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ m=90$\nNamun nilai $n$ belum dapat ditentukan karena produktivitas tiap pekerja Tim B belum tentu sama dengan Tim A.\nPernyataan (2) saja tidak cukup.\n\nKedua pernyataan bersama-sama hanya memberikan nilai $m$, tetapi tidak ada informasi tambahan lain untuk menentukan nilai $n$.\nPernyataan (1) dan (2) tidak cukup.\nJawaban: E"
  },
  {
   "id": "S08-050",
@@ -824,7 +824,7 @@
    "E": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
   },
   "kunci": "A",
-  "pembahasan": "Pernyataan (1):\n18 mesin pemindai dapat menyelesaikan pekerjaan dalam 16 jam. Jika jumlah mesin ditambah 6, maka:\n\nKarena semakin banyak mesin, waktu yang dibutuhkan semakin sedikit, maka digunakan perbandingan berbalik nilai.\nx=(18 × 16)/24\nx=(3 × 16)/4\nx =(3 × 4)/1\n= 12 jam\nKarena, 12 jam > 8 jam, maka waktu yang diperlukan tidak kurang dari 8 jam.\nSehingga pekerjaan tidak dapat diselesaikan dalam waktu kurang dari 8 jam.\nPernyataan (1) saja cukup menjawab pertanyaan\n\nPenyataan (2):\nDiketahui terdapat 2.400 dokumen yang harus dipindai.\nInformasi tersebut hanya menunjukkan jumlah dokumen, tetapi tidak memberikan informasi mengenai jumlah mesin maupun waktu yang diperlukan untuk menyelesaikan pekerjaan.\nPernyataan (2) saja tidak cukup.\n\nSehingga, Pernyataan (1) SAJA cukup, sedangkan pernyataan (2) SAJA tidak cukup.\nJawaban: A",
+  "pembahasan": "Pernyataan (1):\n18 mesin pemindai dapat menyelesaikan pekerjaan dalam 16 jam. Jika jumlah mesin ditambah 6, maka:\n\nKarena semakin banyak mesin, waktu yang dibutuhkan semakin sedikit, maka digunakan perbandingan berbalik nilai.\n$x=\\frac{18\\times16}{24}$\n$x=\\frac{3\\times16}{4}$\n$x\\ =\\frac{3\\times4}{1}$\n= 12 jam\nKarena, 12 jam > 8 jam, maka waktu yang diperlukan tidak kurang dari 8 jam.\nSehingga pekerjaan tidak dapat diselesaikan dalam waktu kurang dari 8 jam.\nPernyataan (1) saja cukup menjawab pertanyaan\n\nPenyataan (2):\nDiketahui terdapat 2.400 dokumen yang harus dipindai.\nInformasi tersebut hanya menunjukkan jumlah dokumen, tetapi tidak memberikan informasi mengenai jumlah mesin maupun waktu yang diperlukan untuk menyelesaikan pekerjaan.\nPernyataan (2) saja tidak cukup.\n\nSehingga, Pernyataan (1) SAJA cukup, sedangkan pernyataan (2) SAJA tidak cukup.\nJawaban: A",
   "gambar_pembahasan": [
    "/soal-img/3c3c670ad218454eb587cbe01d860bc6.png"
   ]
@@ -862,7 +862,7 @@
    "E": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
   },
   "kunci": "C",
-  "pembahasan": "Yang ditanyakan: Apakah Kolam B dapat terisi penuh dalam waktu paling lama 12 menit?\nPernyataan (1): Kolam B menggunakan 5 saluran air.\nNamun, belum diketahui apakah kapasitas Kolam A dan Kolam B sama. Oleh karena itu, waktu yang diperlukan untuk mengisi Kolam B belum dapat ditentukan.\nBelum bisa menjawab pertanyaan, maka Pernyataan (1) saja tidak cukup.\n\nPernyataan (2): Kapasitas Kolam A dan Kolam B sama.\nNamun, jumlah saluran yang digunakan untuk mengisi Kolam B belum diketahui. Oleh karena itu, waktu pengisian Kolam B belum dapat ditentukan.\nBelum bisa menjawab pertanyaan, maka Pernyataan (2) saja tidak cukup.\n\nPernyataan (1) dan (2) bersama-sama:\nDiketahui:\nKolam A = 3 saluran\nWaktu pengisian Kolam A = 20 menit\nKolam B = 5 saluran\nKapasitas kedua kolam sama\nKarena setiap saluran memiliki debit yang sama, maka:\n3 × 20 = 5 × t\n60 = 5t\nt = 12 menit\nJadi, waktu yang diperlukan untuk mengisi Kolam B adalah 12 menit.\nKarena waktu pengisian Kolam B adalah 12 menit, maka Kolam B dapat terisi penuh dalam waktu paling lama 12 menit atau t ≤ 12 menit.\nJadi, kedua pernyataan harus digunakan bersama-sama untuk mendapatkan jawaban.\nJawaban: C",
+  "pembahasan": "Yang ditanyakan: Apakah Kolam B dapat terisi penuh dalam waktu paling lama 12 menit?\nPernyataan (1): Kolam B menggunakan 5 saluran air.\nNamun, belum diketahui apakah kapasitas Kolam A dan Kolam B sama. Oleh karena itu, waktu yang diperlukan untuk mengisi Kolam B belum dapat ditentukan.\nBelum bisa menjawab pertanyaan, maka Pernyataan (1) saja tidak cukup.\n\nPernyataan (2): Kapasitas Kolam A dan Kolam B sama.\nNamun, jumlah saluran yang digunakan untuk mengisi Kolam B belum diketahui. Oleh karena itu, waktu pengisian Kolam B belum dapat ditentukan.\nBelum bisa menjawab pertanyaan, maka Pernyataan (2) saja tidak cukup.\n\nPernyataan (1) dan (2) bersama-sama:\nDiketahui:\nKolam A = 3 saluran\nWaktu pengisian Kolam A = 20 menit\nKolam B = 5 saluran\nKapasitas kedua kolam sama\nKarena setiap saluran memiliki debit yang sama, maka:\n3 × 20 = 5 × $t$\n60 = 5$t$\n$t$ = 12 menit\nJadi, waktu yang diperlukan untuk mengisi Kolam B adalah 12 menit.\nKarena waktu pengisian Kolam B adalah 12 menit, maka Kolam B dapat terisi penuh dalam waktu paling lama 12 menit atau $t$ ≤ 12 menit.\nJadi, kedua pernyataan harus digunakan bersama-sama untuk mendapatkan jawaban.\nJawaban: C",
   "gambar": [
    "/soal-img/f10c4aff43fb41aca61af3553f8d31d9.png"
   ]

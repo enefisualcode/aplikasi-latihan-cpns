@@ -1,4 +1,4 @@
-import { GambarSoal, GambarOpsi } from "../components/Gambar.jsx";
+import { GambarSoal, GambarOpsi, SoalTeks } from "../components/Gambar.jsx";
 import { useState } from "react";
 import { motion } from "motion/react";
 import { CONFIG, BAGIAN } from "../../config.js";
@@ -7,6 +7,7 @@ import { useApp } from "../lib/context.js";
 import { HURUF, isSim, paragraf } from "../lib/helpers.js";
 import CountUp from "../components/CountUp.jsx";
 import Icon from "../components/Icon.jsx";
+import Teks from "../components/Teks.jsx";
 
 const ease = [0.2, 0.7, 0.2, 1];
 export default function Result() {
@@ -56,20 +57,19 @@ function ResultIsi() {
         <div className="row between"><h3>Review soal</h3>
           <label>Tampilkan <select value={filter} onChange={(e) => setFilter(e.target.value)}><option value="salah">Salah / belum optimal</option><option value="semua">Semua</option></select></label></div>
         {tampil.length ? tampil.map((q) => {
-          const p = S.answers[q.id];
+          const p = S.answers[q.id], rm = q.id.startsWith("S");
           return (
             <motion.div key={q.id} initial={{ opacity: 0, y: 10 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, margin: "-40px" }} transition={{ duration: 0.3 }}>
               <hr />
               <div className="row between"><span className="tag">{q.bagian}</span><span className="muted">{q.id}</span></div>
-              <p className="soal">{q.soal}</p>
-              <GambarSoal list={q.gambar} />
+              <SoalTeks q={q} rm={rm} />
               {HURUF.map((h) => (
                 <div key={h} className={`opsi ${q.bagian !== "TKP" && h === q.kunci ? "ok" : h === p ? (q.bagian === "TKP" ? "sel" : "bad") : ""}`}>
-                  <b>{h}.</b><span>{q.gambar_opsi?.[h] ? <GambarOpsi src={q.gambar_opsi[h]} huruf={h} /> : q.opsi[h]}{q.bagian === "TKP" && <span className="muted"> (poin {q.poin[h]})</span>}{h === p && " (jawaban Anda)"}</span>
+                  <b>{h}.</b><span>{q.gambar_opsi?.[h] ? <GambarOpsi src={q.gambar_opsi[h]} huruf={h} /> : <Teks rumus={rm}>{q.opsi[h]}</Teks>}{q.bagian === "TKP" && <span className="muted"> (poin {q.poin[h]})</span>}{h === p && " (jawaban Anda)"}</span>
                 </div>
               ))}
               {!p && <p className="fail">Tidak dijawab</p>}
-              <div className="pembahasan">{paragraf(q.pembahasan)}<GambarSoal list={q.gambar_pembahasan} alt="Gambar pembahasan" /></div>
+              <div className="pembahasan"><Teks rumus={rm}>{paragraf(q.pembahasan)}</Teks><GambarSoal list={q.gambar_pembahasan} alt="Gambar pembahasan" /></div>
               <button onClick={() => report(q.id)}><Icon n="flag" /> Laporkan</button>
             </motion.div>
           );

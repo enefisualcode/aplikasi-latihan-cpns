@@ -1,9 +1,10 @@
-import { GambarSoal, GambarOpsi } from "../components/Gambar.jsx";
+import { GambarSoal, GambarOpsi, SoalTeks } from "../components/Gambar.jsx";
 import { useEffect, useRef, useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
 import { useApp } from "../lib/context.js";
 import { HURUF, addXp, d2, isSim, paragraf, xpFor } from "../lib/helpers.js";
 import Icon from "../components/Icon.jsx";
+import Teks from "../components/Teks.jsx";
 import Modal from "../components/Modal.jsx";
 
 const ease = [0.2, 0.7, 0.2, 1];
@@ -41,7 +42,7 @@ function QuizIsi() {
 
   const sim = isSim(S);
   const list = S.ids.map((id) => byId.get(id));
-  const q = list[S.idx], pilih = S.answers[q.id];
+  const q = list[S.idx], pilih = S.answers[q.id], rm = q.id.startsWith("S");
   const dikunci = !sim && !!pilih; // latihan: terkunci setelah menjawab
   const terjawab = Object.keys(S.answers).length;
   const t = Math.max(0, Math.ceil((sisa ?? 0) / 1000));
@@ -86,11 +87,10 @@ function QuizIsi() {
       <AnimatePresence mode="wait" custom={arah} initial={false}>
         <motion.div key={S.idx} className="card qcard" custom={arah} variants={geser} initial="masuk" animate="tengah" exit="keluar">
           <div className="between row"><span className="eyebrow">Soal nomor {S.idx + 1}</span><span className={`tagb b-${q.bagian}`}>{q.bagian}</span></div>
-          <p className="soal">{q.soal}</p>
-          <GambarSoal list={q.gambar} />
+          <SoalTeks q={q} rm={rm} />
           {HURUF.map((h) => (
             <motion.button key={h} className={kelas(h)} variants={naik} whileTap={dikunci ? undefined : { scale: 0.98 }} disabled={dikunci} onClick={() => jawab(h)}>
-              <b>{h}</b><span>{q.gambar_opsi?.[h] ? <GambarOpsi src={q.gambar_opsi[h]} huruf={h} /> : q.opsi[h]}</span>
+              <b>{h}</b><span>{q.gambar_opsi?.[h] ? <GambarOpsi src={q.gambar_opsi[h]} huruf={h} /> : <Teks rumus={rm}>{q.opsi[h]}</Teks>}</span>
             </motion.button>
           ))}
           <AnimatePresence initial={false}>
@@ -100,7 +100,7 @@ function QuizIsi() {
                   ? <b>Poin Anda: {q.poin[pilih]}/5</b>
                   : pilih === q.kunci ? <b className="pass">Benar</b> : <><b className="fail">Salah</b> · kunci: {q.kunci}</>}
                 {q.bagian === "TKP" && <> (poin terbaik: {HURUF.find((h) => q.poin[h] === 5)})</>}
-                <br />{paragraf(q.pembahasan)}
+                <br /><Teks rumus={rm}>{paragraf(q.pembahasan)}</Teks>
                 <GambarSoal list={q.gambar_pembahasan} alt="Gambar pembahasan" />
               </motion.div>
             )}
