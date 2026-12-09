@@ -3,7 +3,7 @@ import { AnimatePresence, motion } from "motion/react";
 import { CONFIG, BAGIAN, NAMA_BAGIAN } from "../../config.js";
 import { getQuestions, summarize } from "../../js/questions.js";
 import { useApp } from "../lib/context.js";
-import { TOTAL_SOAL, sampulSrc, sesiSim, sesiSubtes, store, waktuSubtes } from "../lib/helpers.js";
+import { TOTAL_SOAL, sampulSrc, sesiSim, sesiSubtes, waktuSubtes } from "../lib/helpers.js";
 import Modal from "../components/Modal.jsx";
 import { daftar, kartu } from "./Tryout.jsx";
 
@@ -14,10 +14,6 @@ export default function Latihan() {
   const { mulai } = useApp();
   const [atur, setAtur] = useState(null); // {bagian, paket}
   const sum = summarize();
-  const unduh = () => {
-    const blob = new Blob([JSON.stringify(store.get("reports", []), null, 2)], { type: "application/json" });
-    Object.assign(document.createElement("a"), { href: URL.createObjectURL(blob), download: "laporan-soal.json" }).click();
-  };
   return (
     <>
       <h3>Paket try out SKD</h3>
@@ -35,7 +31,6 @@ export default function Latihan() {
           </motion.div>
         ))}
       </motion.div>
-      <div className="row" style={{ marginTop: 16 }}><button onClick={unduh}>Unduh laporan soal ({store.get("reports", []).length})</button></div>
       <AnimatePresence>
         {atur && <AturSubtes key="a" {...atur} onClose={() => setAtur(null)} onMulai={(n, m) => { setAtur(null); mulai(sesiSubtes(atur.bagian, atur.paket, n, m)); }} />}
       </AnimatePresence>

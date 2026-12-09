@@ -43,7 +43,7 @@ export default function Landing() {
         </motion.div>
         <motion.div className="land-fig" initial={{ opacity: 0, y: 40 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, delay: 0.25, ease }}>
           <div className="hero-card">
-            <img src="/img/hero-orang.webp" alt="Peserta berbatik KORPRI" width="604" height="1075" fetchPriority="high" />
+            <img src="/img/hero-orang.webp" alt="Peserta berbatik KORPRI" width="720" height="1239" fetchPriority="high" />
             <MotionConfig reducedMotion="never">
             {CHIPS.map(([k, ic, warna, t, d], i) => (
               <motion.div key={k} className={`chip ${k}`} animate={{ y: [0, -7, 0, 5, 0], x: [0, 4, 0, -4, 0] }} transition={{ repeat: Infinity, duration: 6 + i * 0.8, ease: "easeInOut", delay: i * 0.5 }}>
