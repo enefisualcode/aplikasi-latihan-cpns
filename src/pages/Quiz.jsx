@@ -2,7 +2,7 @@ import { GambarSoal, GambarOpsi } from "../components/Gambar.jsx";
 import { useEffect, useRef, useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
 import { useApp } from "../lib/context.js";
-import { HURUF, addXp, d2, isSim, xpFor } from "../lib/helpers.js";
+import { HURUF, addXp, d2, isSim, paragraf, xpFor } from "../lib/helpers.js";
 import Icon from "../components/Icon.jsx";
 import Modal from "../components/Modal.jsx";
 
@@ -100,7 +100,7 @@ function QuizIsi() {
                   ? <b>Poin Anda: {q.poin[pilih]}/5</b>
                   : pilih === q.kunci ? <b className="pass">Benar</b> : <><b className="fail">Salah</b> · kunci: {q.kunci}</>}
                 {q.bagian === "TKP" && <> (poin terbaik: {HURUF.find((h) => q.poin[h] === 5)})</>}
-                <br />{q.pembahasan}
+                <br />{paragraf(q.pembahasan)}
                 <GambarSoal list={q.gambar_pembahasan} alt="Gambar pembahasan" />
               </motion.div>
             )}

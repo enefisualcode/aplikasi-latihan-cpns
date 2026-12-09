@@ -4,7 +4,7 @@ import { motion } from "motion/react";
 import { CONFIG, BAGIAN } from "../../config.js";
 import { scoreAnswer, scoreSession, evaluatePassing } from "../../js/scoring.js";
 import { useApp } from "../lib/context.js";
-import { HURUF, isSim } from "../lib/helpers.js";
+import { HURUF, isSim, paragraf } from "../lib/helpers.js";
 import CountUp from "../components/CountUp.jsx";
 import Icon from "../components/Icon.jsx";
 
@@ -69,7 +69,7 @@ function ResultIsi() {
                 </div>
               ))}
               {!p && <p className="fail">Tidak dijawab</p>}
-              <div className="pembahasan">{q.pembahasan}<GambarSoal list={q.gambar_pembahasan} alt="Gambar pembahasan" /></div>
+              <div className="pembahasan">{paragraf(q.pembahasan)}<GambarSoal list={q.gambar_pembahasan} alt="Gambar pembahasan" /></div>
               <button onClick={() => report(q.id)}><Icon n="flag" /> Laporkan</button>
             </motion.div>
           );

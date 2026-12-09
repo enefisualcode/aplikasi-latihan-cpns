@@ -46,3 +46,7 @@ export function selesaikanSesi(S, otomatis, byId) {
   return ns;
 }
 export { xpFor, addXp, store };
+
+// Pembahasan panjang dipecah jadi paragraf: tiap "Opsi X ..." dan kesimpulan mulai baris baru.
+export const paragraf = (t = "") =>
+  t.replace(/([.!?]) (Opsi [A-E]\b|Dengan demikian|Jadi,)/g, "$1\n\n$2").replace(/\n(Jawaban:)/g, "\n\n$1");
