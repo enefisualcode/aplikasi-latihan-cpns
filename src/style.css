@@ -83,6 +83,7 @@ div.opsi{cursor:default}
 .opsi:disabled{opacity:1;cursor:default}
 .opsi.ok:disabled:hover,.opsi.ok:hover{background:var(--ok-soft)}.opsi.bad:disabled:hover,.opsi.bad:hover{background:var(--bad-soft)}.opsi.sel:disabled:hover{background:var(--pri)}.opsi:disabled:hover{background:var(--sunk)}
 .pembahasan{background:var(--sunk);border-left:3px solid var(--pri);border-radius:0 var(--r-c) var(--r-c) 0;padding:13px 21px;margin-top:21px;white-space:pre-wrap;overflow-wrap:anywhere;font-size:16px}
+.pembahasan+button{margin-top:13px}
 
 /* tabel */
 table{width:100%;border-collapse:collapse;font-size:16px}
@@ -110,7 +111,7 @@ hr{border:0;border-top:1px solid var(--line2);margin:21px 0}
 .eyebrow{display:block;font-size:13px;font-weight:700;color:var(--pri);margin-bottom:8px}
 .qtop h1{font-size:21px;margin:0}
 .qtop,.qinfo .card,.qcard{margin-bottom:13px}
-.qinfo{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+.qinfo{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin-bottom:13px}
 .qinfo .card{margin-bottom:0;display:flex;flex-direction:column}
 .qinfo .eyebrow{margin-bottom:13px}
 .soft{margin:0;color:var(--ink2);font-weight:500}
