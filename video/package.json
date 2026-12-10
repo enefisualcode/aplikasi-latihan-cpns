@@ -5,7 +5,8 @@
   "type": "module",
   "scripts": {
     "studio": "remotion studio src/index.js",
-    "render": "remotion render src/index.js Paket10No37 out/paket10-no37.mp4"
+    "render": "remotion render src/index.js Paket10No37 out/paket10-no37.mp4",
+    "render:wanita": "remotion render src/index.js Paket10No37Wanita out/paket10-no37-wanita.mp4"
   },
   "dependencies": {
     "@remotion/cli": "4.0.250",
