@@ -637,7 +637,7 @@
    "E": "2.600"
   },
   "kunci": "D",
-  "pembahasan": "Bulatkan 803 menjadi 800. Karena 69 ÷ 23 = 3, diperoleh taksiran berikut.\n\n$\\frac{803\\ \\times\\ 69}{23}\\ \\approx\\ \\frac{800\\ \\times\\ 69}{23}$ × 6923 = 800 × 3 = 2.400\n\nUntuk memeriksa hasilnya, gunakan nilai awal.\n\n$\\frac{803\\ \\times\\ 69}{23}$ = 803 × 3 = 2.409\n\nPilihan yang paling dekat dengan 2.409 adalah 2.400, dengan selisih 9.\nJawaban: D"
+  "pembahasan": "Bulatkan 803 menjadi 800. Karena 69 ÷ 23 = 3, diperoleh taksiran berikut.\n\n$\\frac{803\\ \\times\\ 69}{23}\\ \\approx\\ \\frac{800\\ \\times\\ 69}{23}$ = 800 × 3 = 2.400\n\nUntuk memeriksa hasilnya, gunakan nilai awal.\n\n$\\frac{803\\ \\times\\ 69}{23}$ = 803 × 3 = 2.409\n\nPilihan yang paling dekat dengan 2.409 adalah 2.400, dengan selisih 9.\nJawaban: D"
  },
  {
   "id": "S11-041",
