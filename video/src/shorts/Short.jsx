@@ -8,8 +8,9 @@ export const H = 1920;
 
 // Area aman YouTube Shorts: di luar kotak ini tertutup ikon (like, komentar,
 // bagikan), judul/caption, nama channel, dan tombol pencarian.
-export const SAFE = {left: 70, top: 250, right: 200, bottom: 500};
-const SAFE_W = W - SAFE.left - SAFE.right; // 810
+// Margin kiri dan kanan dibuat sama supaya tampilan simetris.
+export const SAFE = {left: 170, top: 250, right: 170, bottom: 500};
+const SAFE_W = W - SAFE.left - SAFE.right; // 740
 const SAFE_H = H - SAFE.top - SAFE.bottom; // 1170
 
 export const C = {
@@ -168,6 +169,7 @@ const Guides = () => (
     <div style={{position: 'absolute', left: 0, top: 0, width: W, height: SAFE.top, background: 'rgba(255,0,0,0.35)'}} />
     <div style={{position: 'absolute', left: 0, bottom: 0, width: W, height: SAFE.bottom, background: 'rgba(255,0,0,0.35)'}} />
     <div style={{position: 'absolute', right: 0, top: SAFE.top, width: SAFE.right, height: SAFE_H, background: 'rgba(255,0,0,0.35)'}} />
+    <div style={{position: 'absolute', left: 0, top: SAFE.top, width: SAFE.left, height: SAFE_H, background: 'rgba(255,0,0,0.18)'}} />
     {['♥', '💬', '↗', '⟳'].map((t, i) => (
       <div key={i} style={{position: 'absolute', right: 40, top: 1000 + i * 150, width: 100, height: 100, borderRadius: 50, background: 'rgba(0,0,0,0.55)', color: '#fff', fontSize: 50, display: 'flex', alignItems: 'center', justifyContent: 'center'}}>{t}</div>
     ))}
