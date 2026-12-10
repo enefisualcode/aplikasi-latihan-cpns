@@ -46,7 +46,7 @@ export default function Landing() {
             <img src="/img/hero-orang.webp" alt="Peserta berbatik KORPRI" width="720" height="1239" fetchPriority="high" />
             <MotionConfig reducedMotion="never">
             {CHIPS.map(([k, ic, warna, t, d], i) => (
-              <motion.div key={k} className={`chip ${k}`} animate={{ y: [0, -7, 0, 5, 0], x: [0, 4, 0, -4, 0] }} transition={{ repeat: Infinity, duration: 6 + i * 0.8, ease: "easeInOut", delay: i * 0.5 }}>
+              <motion.div key={k} className={`chip ${k}`} animate={{ y: [0, -7, 0, 5, 0], x: [0, 4, 0, -4, 0] }} transition={{ repeat: Infinity, duration: 6 + i * 0.8, ease: "easeInOut" }}>
                 <span className="ci" style={{ background: warna }}><Icon n={ic} size={20} /></span>
                 <div><b>{t}</b><span>{d}</span></div>
               </motion.div>
