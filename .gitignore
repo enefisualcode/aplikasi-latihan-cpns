@@ -3,3 +3,5 @@ dist/
 scripts/__pycache__/
 .env.local
 .env*.local
+
+.vercel
