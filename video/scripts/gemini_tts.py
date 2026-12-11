@@ -34,8 +34,8 @@ def tts(text, out):
                 w = wave.open(str(out), 'wb'); w.setnchannels(1); w.setsampwidth(2); w.setframerate(24000); w.writeframes(pcm); w.close()
                 return len(pcm) / 48000
             print('  kosong', c.get('finishReason'), flush=True)
-        except urllib.error.HTTPError as e:
-            print('  http', e.code, flush=True)
+        except (urllib.error.URLError, TimeoutError, OSError) as e:
+            print("  gagal", getattr(e, "code", e), flush=True)
         time.sleep(25)
     raise SystemExit('gagal membuat adegan')
 
