@@ -34,7 +34,7 @@ header .brand{display:flex;align-items:center;gap:13px;color:#fff}
 .brand-t{display:flex;flex-direction:column;line-height:1.15}
 .brand-t b{font-size:18px;font-weight:700;letter-spacing:0}
 .brand-t small{font-size:10px;font-weight:500;letter-spacing:.28em;color:var(--ink2);margin-top:4px}
-header nav{display:flex;gap:21px;flex-wrap:wrap;margin-left:auto}
+header nav{display:flex;gap:21px;flex-wrap:wrap;margin-left:auto;align-items:center}
 #timer{font-variant-numeric:tabular-nums}
 
 main{width:100%;flex:1;max-width:610px;margin:0 auto;padding:21px 21px 55px}
@@ -210,12 +210,13 @@ header .nav-x{display:none}
   header{gap:8px;padding:13px 21px}
   header .brand{margin-right:auto}
   header .burger{display:flex}
-  header nav{position:fixed;top:0;left:0;bottom:0;width:min(280px,80vw);z-index:12;flex-direction:column;flex-wrap:nowrap;gap:0;margin:0;padding:13px 21px;background:var(--solid);border-right:1px solid var(--line);box-shadow:8px 0 34px #0a164799;transform:translateX(-105%);visibility:hidden;transition:transform .25s var(--ease),visibility 0s .25s}
+  header nav{position:fixed;top:0;left:0;bottom:0;width:min(280px,80vw);z-index:12;flex-direction:column;align-items:stretch;flex-wrap:nowrap;gap:0;margin:0;padding:13px 21px;background:var(--solid);border-right:1px solid var(--line);box-shadow:8px 0 34px #0a164799;transform:translateX(-105%);visibility:hidden;transition:transform .25s var(--ease),visibility 0s .25s}
   header.open nav{transform:none;visibility:visible;transition:transform .25s var(--ease)}
   header.open::after{content:"";position:fixed;inset:0;background:#0a1647a6;z-index:11}
   header nav .nav-x{display:inline-flex;align-self:flex-end;border:0;padding:5px;margin-bottom:13px;background:none}
   header nav a{padding:13px 5px;border-bottom:1px solid var(--line2)}
   header nav a:last-of-type{border-bottom:0}
+  header nav .akun-btn{max-width:none;width:100%;margin-top:auto;padding:12px 13px;font-size:15px;text-align:center}
 }
 
 /* progres */
