@@ -325,3 +325,21 @@ header .bell .dot{position:absolute;top:9px;right:10px;width:8px;height:8px;bord
 .info-cta{max-width:987px;width:calc(100% - 42px);margin:0 auto;padding:21px;display:flex;flex-direction:column;gap:13px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:var(--r-k)}
 .info-cta h2{margin:0 0 4px;font-size:22px}.info-cta p{margin:0;color:var(--ink2)}
 @media(min-width:800px){.info-stats{grid-template-columns:repeat(4,1fr)}.info-cta{flex-direction:row;align-items:center;justify-content:space-between}}
+
+/* login / daftar */
+input[type=email],input[type=password]{width:100%;font:inherit;padding:8px 13px;border:1px solid var(--line);border-radius:var(--r-c);background:var(--sunk);color:#fff}
+input[type=email]:disabled,input[type=password]:disabled{opacity:.45}
+.auth-form{display:flex;flex-direction:column;gap:13px;margin-top:13px}
+.auth-form label{display:flex;flex-direction:column;gap:5px;font-size:13px;font-weight:600;color:var(--ink2)}
+.auth-form button{width:100%}
+.auth-msg{margin:0;font-size:13px}
+.auth-ket{margin:0 0 13px;font-size:14px}
+.auth-tab{margin-top:8px}
+.auth-atau{text-align:center;margin:13px 0 8px}
+.auth-google{width:100%}
+.auth-link{display:flex;justify-content:space-between;gap:13px;margin-top:13px}
+.akun-info{margin:0 0 13px}
+header .akun-btn{max-width:150px;padding:8px 13px;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:inline-block}
+.gbanner{display:flex;align-items:center;justify-content:space-between;gap:13px;flex-wrap:wrap;margin-bottom:13px;padding:13px 21px;border:1px solid var(--line);border-radius:var(--r-k);background:var(--pri-soft);color:var(--ink2);font-size:14px;font-weight:500}
+.gbanner .pill{padding:5px 21px;font-size:14px}
+.toast{position:fixed;left:50%;bottom:21px;transform:translateX(-50%);z-index:30;display:flex;align-items:center;gap:13px;max-width:min(480px,calc(100vw - 42px));padding:13px 21px;border:1px solid var(--line);border-radius:var(--r-k);background:var(--solid);box-shadow:0 21px 55px #0a164799;font-size:14px}

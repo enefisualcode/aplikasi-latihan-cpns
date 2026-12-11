@@ -6,6 +6,9 @@ import { HURUF, addXp, d2, isSim, paragraf, rapikan, xpFor } from "../lib/helper
 import Icon from "../components/Icon.jsx";
 import Teks from "../components/Teks.jsx";
 import Modal from "../components/Modal.jsx";
+import GuestBanner from "../components/GuestBanner.jsx";
+import { useAuth } from "../lib/AuthContext.jsx";
+import { BATAS_GRATIS, bacaGratis, catatGratis } from "../lib/gratis.js";
 
 const ease = [0.2, 0.7, 0.2, 1];
 const geser = {
@@ -27,6 +30,8 @@ export default function Quiz() {
 function QuizIsi() {
   const { S, setS, byId, go, finish, confirm, report } = useApp();
   const [daftar, setDaftar] = useState(false);
+  const { aktif, user, loading, bukaAuth, tutupAuth } = useAuth();
+  const [gratis, setGratis] = useState(bacaGratis);
   const [sisa, setSisa] = useState(S.akhir ? S.akhir - Date.now() : null);
   const sebelum = useRef(S.idx);
   const arah = S.idx >= sebelum.current ? 1 : -1;
@@ -47,8 +52,19 @@ function QuizIsi() {
   const terjawab = Object.keys(S.answers).length;
   const t = Math.max(0, Math.ceil((sisa ?? 0) / 1000));
 
+  // tamu: jatah BATAS_GRATIS soal berbeda per perangkat; soal ke-6 dst. tertutup sampai login
+  const tamu = aktif && !loading && !user;
+  const terkunci = tamu && gratis.length >= BATAS_GRATIS && !gratis.includes(q.id);
+  const nomorGratis = gratis.includes(q.id) ? gratis.indexOf(q.id) + 1 : gratis.length + 1;
+  useEffect(() => {
+    if (!terkunci) return;
+    bukaAuth({ wajib: true, onBatal: () => go("home") });
+    return () => tutupAuth(true);
+  }, [terkunci, bukaAuth, tutupAuth, go]);
+
   const jawab = (h) => {
-    if (dikunci) return;
+    if (dikunci || terkunci) return;
+    if (tamu) setGratis(catatGratis(q.id));
     setS({ ...S, answers: { ...S.answers, [q.id]: h } });
     if (!sim) addXp(xpFor(q, h));
   };
@@ -84,6 +100,14 @@ function QuizIsi() {
         </div>
       </div>
 
+      {tamu && !terkunci && <GuestBanner nomor={nomorGratis} onLogin={() => bukaAuth({})} />}
+      {terkunci ? (
+        <div className="card qcard">
+          <span className="eyebrow">Soal nomor {S.idx + 1}</span>
+          <p className="soft">Jatah {BATAS_GRATIS} soal gratis sudah habis. Masuk atau daftar untuk melanjutkan.</p>
+          <button className="pri" onClick={() => bukaAuth({ wajib: true, onBatal: () => go("home") })}>Log in</button>
+        </div>
+      ) : (
       <AnimatePresence mode="wait" custom={arah} initial={false}>
         <motion.div key={S.idx} className="card qcard" custom={arah} variants={geser} initial="masuk" animate="tengah" exit="keluar">
           <div className="between row"><span className="eyebrow">Soal nomor {S.idx + 1}</span><span className={`tagb b-${q.bagian}`}>{q.bagian}</span></div>
@@ -111,6 +135,7 @@ function QuizIsi() {
           </div>
         </motion.div>
       </AnimatePresence>
+      )}
 
       <div className="qnav">
         <button className="pri pill" disabled={S.idx === 0} onClick={() => pindah(S.idx - 1)}><Icon n="left" /> Sebelumnya</button>

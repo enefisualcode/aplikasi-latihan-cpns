@@ -8,6 +8,8 @@ import { HURUF, isSim, paragraf, rapikan } from "../lib/helpers.js";
 import CountUp from "../components/CountUp.jsx";
 import Icon from "../components/Icon.jsx";
 import Teks from "../components/Teks.jsx";
+import { useAuth } from "../lib/AuthContext.jsx";
+import { bacaGratis } from "../lib/gratis.js";
 
 const ease = [0.2, 0.7, 0.2, 1];
 export default function Result() {
@@ -17,6 +19,9 @@ export default function Result() {
 
 function ResultIsi() {
   const { S, byId, go, report } = useApp();
+  const { aktif, user, loading, bukaAuth } = useAuth();
+  const tamu = aktif && !loading && !user;
+  const gratis = tamu ? bacaGratis() : null; // tamu hanya boleh melihat pembahasan soal gratisnya
   const [filter, setFilter] = useState("salah");
   const list = S.ids.map((id) => byId.get(id));
   const skor = scoreSession(list, S.answers), sim = isSim(S), penuh = S.mode === "simulasi";
@@ -24,6 +29,7 @@ function ResultIsi() {
   const f = S.skala ?? 1;
   const tampil = list.filter((q) => {
     const p = S.answers[q.id];
+    if (gratis && !gratis.includes(q.id)) return false;
     if (filter === "semua") return true;
     return q.bagian === "TKP" ? scoreAnswer(q, p) < 5 : p !== q.kunci; // salah/kosong; TKP: belum optimal
   });
@@ -56,6 +62,7 @@ function ResultIsi() {
       <div className="card">
         <div className="row between"><h3>Review soal</h3>
           <label>Tampilkan <select value={filter} onChange={(e) => setFilter(e.target.value)}><option value="salah">Salah / belum optimal</option><option value="semua">Semua</option></select></label></div>
+        {tamu && <p className="gbanner"><span>Pembahasan soal lainnya hanya untuk pengguna yang sudah masuk.</span><button className="pri pill" onClick={() => bukaAuth({})}>Log in</button></p>}
         {tampil.length ? tampil.map((q) => {
           const p = S.answers[q.id], rm = q.id.startsWith("S");
           return (

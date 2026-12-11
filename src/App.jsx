@@ -3,6 +3,7 @@ import { AnimatePresence, MotionConfig, motion } from "motion/react";
 import { loadBank } from "../js/questions.js";
 import { addReport } from "../js/storage.js";
 import { AppCtx } from "./lib/context.js";
+import { useAuth } from "./lib/AuthContext.jsx";
 import { isSim, selesaikanSesi, store } from "./lib/helpers.js";
 import Header from "./components/Header.jsx";
 import Footer from "./components/Footer.jsx";
@@ -26,6 +27,7 @@ export default function App() {
   const [dlg, setDlg] = useState(null);
   const [, setRev] = useState(0);
   const Sref = useRef(S); Sref.current = S;
+  const { user } = useAuth(); // berlangganan konteks: halaman membaca ulang data saat sinkronisasi selesai
 
   useEffect(() => {
     loadBank().then((bank) => {
@@ -38,6 +40,12 @@ export default function App() {
 
   useEffect(() => { if (S && !S.selesai) store.set("session", S); }, [S]);
   useEffect(() => { window.scrollTo(0, 0); }, [view]);
+  useEffect(() => { // kembali dari login Google: lanjutkan sesi yang sedang dikerjakan
+    if (!user || !byId || !store.get("lanjutSetelahLogin", false)) return;
+    store.del("lanjutSetelahLogin");
+    const saved = store.get("session", null);
+    if (saved && !saved.selesai && saved.ids.every((id) => byId.has(id))) { setS(saved); setView("quiz"); }
+  }, [user, byId]);
   useEffect(() => { if (view === "quiz" && !S) setView("home"); }, [view, S]);
 
   const confirm = useCallback((text, okLabel, onOk) => setDlg({ type: "confirm", text, okLabel, onOk }), []);
