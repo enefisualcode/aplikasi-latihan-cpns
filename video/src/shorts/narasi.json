@@ -68,5 +68,19 @@
   "Sekarang premis kedua. [1]Tidak ada pemegang akses yang masuk tanpa kartu, [2]artinya semua pemegang akses masuk dengan kartu identitas resmi. Kita sebut er. [3]Maka semua ki adalah er.",
   "Saatnya menggabungkan keduanya. [1]Semua pe adalah ki, [2]dan semua ki adalah er. [3]Maka semua pe adalah er. Mahasiswa bimbingan skripsi pasti masuk dengan kartu identitas resmi.",
   "Jadi, [1]semua mahasiswa bimbingan skripsi tidak mungkin masuk tanpa kartu identitas resmi. [2]Itu sesuai dengan pilihan D. [3]Selamat berlatih bersama Latihan Cepe-Enes!"
+ ],
+ "S11-036": [
+  "Halo! Kita bahas soal silogisme dari Latihan Cepe-Enes, paket sebelas, nomor tiga puluh enam. [1]Premis pertama, semua buku sumbangan warga dicatat dalam katalog digital. [2]Premis kedua, semua buku yang tercatat dalam katalog memiliki kode inventaris. [3]Kita diminta menilai dua kesimpulan.",
+  "Pertama, susun himpunannya. [1]Buku sumbangan warga, kita sebut es, [2]berada di dalam buku katalog digital, yaitu ka. [3]Dan semua buku katalog punya kode inventaris, yaitu i.",
+  "Sekarang kesimpulan kedua, [1]semua buku sumbangan warga memiliki kode inventaris. [2]Es berada di dalam ka, [3]dan ka berada di dalam i. Jadi kesimpulan kedua pasti benar.",
+  "Lalu kesimpulan pertama, [1]semua buku berkode inventaris adalah buku sumbangan warga. [2]Padahal di area kode inventaris masih ada buku lain, misalnya buku yang dibeli perpustakaan. [3]Jadi kesimpulan pertama belum tentu benar.",
+  "Jadi, [1]hanya kesimpulan kedua yang pasti benar. [2]Itu sesuai dengan pilihan B. [3]Selamat berlatih bersama Latihan Cepe-Enes!"
+ ],
+ "S11-035": [
+  "Halo! Kita bahas soal penalaran dari Latihan Cepe-Enes, paket sebelas, nomor tiga puluh lima. [1]Argumennya, semakin banyak rambu petunjuk arah dipasang, [2]semakin singkat waktu pengunjung mencapai ruang pamer. [3]Kita diminta mencari pernyataan yang memperlemah argumen ini.",
+  "Pertama, pahami argumennya. [1]Satu rambu membantu pengunjung menemukan arah. [2]Ditambah beberapa rambu lagi, [3]waktu tempuh makin singkat. Itulah yang diklaim argumen.",
+  "Untuk memperlemah, kita cari keadaan yang menunjukkan sebaliknya. [1]Bayangkan terlalu banyak rambu menumpuk di satu persimpangan. [2]Pengunjung bingung memilih arah, [3]sehingga waktunya justru lebih lama.",
+  "Sekarang periksa pilihannya. [1]Pilihan A dan E justru mendukung manfaat rambu. [2]Pilihan B dan D membahas warna dan tulisan, bukan jumlah rambu. [3]Pilihan C menunjukkan rambu yang berlebihan membuat pengunjung lebih lambat.",
+  "Jadi, [1]pernyataan yang memperlemah argumen adalah pilihan C, [2]yaitu terlalu banyak rambu membuat pengunjung lebih lama menentukan arah. [3]Selamat berlatih bersama Latihan Cepe-Enes!"
  ]
 }

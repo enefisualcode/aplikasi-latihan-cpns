@@ -11,10 +11,10 @@ export const totalFrames = () => Math.round(timing[ID].dur * FPS);
 const SC = () => timing[ID].scenes;
 const cue = (i, k) => SC()[i].cues[k];
 
-const clamp01 = (x) => Math.min(1, Math.max(0, x));
-const ease = (x) => { const t = clamp01(x); return t * t * (3 - 2 * t); };
-const lerp = (a, b, t) => a + (b - a) * t;
-const pop = (t, at, dur = 0.35) => { const x = clamp01((t - at) / dur); return x === 0 ? 0 : 1 + 0.25 * Math.sin(x * Math.PI) * (1 - x) - (1 - ease(x)) * 1; };
+export const clamp01 = (x) => Math.min(1, Math.max(0, x));
+export const ease = (x) => { const t = clamp01(x); return t * t * (3 - 2 * t); };
+export const lerp = (a, b, t) => a + (b - a) * t;
+export const pop = (t, at, dur = 0.35) => { const x = clamp01((t - at) / dur); return x === 0 ? 0 : 1 + 0.25 * Math.sin(x * Math.PI) * (1 - x) - (1 - ease(x)) * 1; };
 
 // ------------------------------------------------------------------ label (teks di dalam 3D)
 const makeLabel = (text, {color = '#fff', bg = 'rgba(15,31,102,0.92)', w = 512, h = 128, size = 64} = {}) => {
@@ -35,7 +35,7 @@ const makeLabel = (text, {color = '#fff', bg = 'rgba(15,31,102,0.92)', w = 512, 
   t.colorSpace = THREE.SRGBColorSpace;
   return t;
 };
-const Label = ({text, pos, size = [3, 0.75], scale = 1, ...o}) => {
+export const Label = ({text, pos, size = [3, 0.75], scale = 1, ...o}) => {
   const lw = o.w || Math.round(size[0] * 200), lh = o.h || Math.round(size[1] * 200);
   const map = useMemo(() => makeLabel(text, {...o, w: lw, h: lh, size: Math.round(lh * 0.55)}), [text]);
   return (
@@ -47,7 +47,7 @@ const Label = ({text, pos, size = [3, 0.75], scale = 1, ...o}) => {
 };
 
 // ------------------------------------------------------------------ orang
-const Person = ({x, z, y = 0, color, badge = 0, card = 0, rotY = 0, bob = 0, shake = 0, cross = 0}) => (
+export const Person = ({x, z, y = 0, color, badge = 0, card = 0, rotY = 0, bob = 0, shake = 0, cross = 0}) => (
   <group position={[x + shake, y + bob, z]} rotation={[0, rotY, 0]}>
     <mesh position={[0, 0.62, 0]}>
       <capsuleGeometry args={[0.3, 0.62, 4, 12]} />
@@ -120,7 +120,7 @@ const Building = () => (
 );
 
 // ------------------------------------------------------------------ kotak himpunan
-const SetBox = ({w, h, d, z, color, grow, label, labelColor}) => {
+export const SetBox = ({w, h, d, z, color, grow, label, labelColor}) => {
   const geo = useMemo(() => new THREE.EdgesGeometry(new THREE.BoxGeometry(1, 1, 1)), []);
   if (grow <= 0) return null;
   return (
@@ -243,7 +243,7 @@ const World = ({t}) => {
 };
 
 import {useThree} from '@react-three/fiber';
-const Cam = ({pos, look}) => {
+export const Cam = ({pos, look}) => {
   const {camera} = useThree();
   camera.position.set(pos[0], pos[1], pos[2]);
   camera.lookAt(look[0], look[1], look[2]);
@@ -257,20 +257,20 @@ const useRev = (at) => {
   const {fps} = useVideoConfig();
   return spring({frame: f - Math.round(at * fps), fps, config: {damping: 200}, durationInFrames: 14});
 };
-const Rv = ({at, children, style}) => {
+export const Rv = ({at, children, style}) => {
   const p = useRev(at);
   return <div style={{opacity: p, transform: `translateY(${(1 - p) * 20}px)`, ...style}}>{children}</div>;
 };
-const Chip = ({color, letter, children}) => (
+export const Chip = ({color, letter, children}) => (
   <div style={{display: 'flex', alignItems: 'center', gap: 16, background: C.card, border: `3px solid ${color}`, borderRadius: 24, padding: '14px 22px', fontSize: 29, fontWeight: 700, lineHeight: 1.2}}>
-    {letter && <span style={{background: color, color: '#0f1f66', borderRadius: 14, width: 52, height: 52, display: 'inline-flex', alignItems: 'center', justifyContent: 'center', fontWeight: 800, fontSize: 34, flex: 'none'}}>{letter}</span>}
+    {letter && <span style={{background: color, color: '#0f1f66', borderRadius: 14, minWidth: 52, padding: '0 10px', height: 52, display: 'inline-flex', alignItems: 'center', justifyContent: 'center', fontWeight: 800, fontSize: 34, flex: 'none'}}>{letter}</span>}
     <span>{children}</span>
   </div>
 );
-const Formula = ({children, color = C.gold, size = 54}) => (
+export const Formula = ({children, color = C.gold, size = 54}) => (
   <div style={{background: 'rgba(15,31,102,0.55)', border: `4px solid ${color}`, borderRadius: 28, padding: '16px 26px', fontSize: size, fontWeight: 800, textAlign: 'center', color}}>{children}</div>
 );
-const P = ({c, children}) => <span style={{color: c, fontWeight: 800}}>{children}</span>;
+export const P = ({c, children}) => <span style={{color: c, fontWeight: 800}}>{children}</span>;
 const PQ = ({a, b}) => (
   <>Semua <P c="#38bdf8">{a}</P> <span style={{color: C.soft}}>→</span> <P c={b === 'q' ? '#2dd4bf' : '#fbbf24'}>{b}</P></>
 );
@@ -329,8 +329,8 @@ const Overlay = ({i}) => {
   );
 };
 
-const CueCtxLocal = React.createContext([0]);
-const CueRv = ({k, children}) => {
+export const CueCtxLocal = React.createContext([0]);
+export const CueRv = ({k, children}) => {
   const cues = React.useContext(CueCtxLocal);
   return <Rv at={cues[k] ?? 0}>{children}</Rv>;
 };
