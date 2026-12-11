@@ -10,14 +10,14 @@ export const H = 1920;
 // bagikan), judul/caption, nama channel, dan tombol pencarian.
 // Margin kiri dan kanan dibuat sama supaya tampilan simetris.
 export const SAFE = {left: 170, top: 250, right: 170, bottom: 500};
-const SAFE_W = W - SAFE.left - SAFE.right; // 740
-const SAFE_H = H - SAFE.top - SAFE.bottom; // 1170
+export const SAFE_W = W - SAFE.left - SAFE.right; // 740
+export const SAFE_H = H - SAFE.top - SAFE.bottom; // 1170
 
 export const C = {
   text: '#ffffff', soft: '#b8c4f5', gold: '#fbbf24', green: '#2dd4bf', red: '#f87171', sky: '#7dd3fc',
   card: 'rgba(255,255,255,0.10)', line: 'rgba(255,255,255,0.22)', navy: '#0f1f66',
 };
-const font = {fontFamily: 'Montserrat, Inter, "Segoe UI", Arial, sans-serif'};
+export const font = {fontFamily: 'Montserrat, Inter, "Segoe UI", Arial, sans-serif'};
 
 // ---------- waktu cue ----------
 const CueCtx = createContext([0]);
@@ -91,7 +91,7 @@ export const Between = ({lo, val, hi, dlo, dhi, pick, diffAt, pickAt}) => {
 };
 
 // ---------- bingkai ----------
-const Header = ({id}) => (
+export const Header = ({id}) => (
   <div style={{display: 'flex', alignItems: 'center', justifyContent: 'space-between', height: 84}}>
     <div style={{display: 'flex', alignItems: 'center', gap: 16}}>
       <Img src={staticFile('logo-latihan-cpns-ikon.png')} style={{width: 76, height: 76, borderRadius: 22}} />

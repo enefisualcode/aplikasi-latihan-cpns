@@ -5,6 +5,7 @@ import {VideoV2, TOTAL_FRAMES as TF2, FPS as FPS2} from './VideoV2.jsx';
 import {Short, totalFrames, FPS as SFPS, W, H} from './shorts/Short.jsx';
 import {SOAL} from './shorts/data.jsx';
 import timing from './shorts/timing.json';
+import {Silogisme3D, totalFrames as tf3d} from './shorts3d/Silogisme3D.jsx';
 
 const ShortById = ({id, guides}) => <Short q={SOAL.find((q) => q.id === id)} guides={guides} />;
 
@@ -15,5 +16,6 @@ export const Root = () => (
     {SOAL.filter((q) => timing[q.id]).map((q) => (
       <Composition key={q.id} id={`Short-${q.id}`} component={ShortById} durationInFrames={totalFrames(q.id)} fps={SFPS} width={W} height={H} defaultProps={{id: q.id, guides: false}} />
     ))}
+    {timing['S11-034'] && <Composition id="Short3D-S11-034" component={Silogisme3D} durationInFrames={tf3d()} fps={SFPS} width={W} height={H} defaultProps={{guides: false}} />}
   </>
 );
