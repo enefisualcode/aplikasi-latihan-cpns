@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { useAuth } from "../lib/AuthContext.jsx";
 import Modal from "./Modal.jsx";
 import Icon from "./Icon.jsx";
@@ -7,7 +7,7 @@ import { BATAS_GRATIS } from "../lib/gratis.js";
 const JUDUL = { masuk: "Masuk", daftar: "Daftar", lupa: "Lupa password", setpass: "Buat password baru" };
 
 export default function AuthModal({ opsi, onTutup }) {
-  const { signInGoogle, signInEmail, signUpEmail, resetPassword, updatePassword } = useAuth();
+  const { googleId, signInGoogleToken, signInEmail, signUpEmail, resetPassword, updatePassword } = useAuth();
   const [mode, setMode] = useState(opsi.mode || "masuk");
   const [email, setEmail] = useState("");
   const [pw, setPw] = useState("");
@@ -35,10 +35,12 @@ export default function AuthModal({ opsi, onTutup }) {
     if (r.info) return setInfo(r.info);
     onTutup(); // masuk/ubah password berhasil
   };
-  const google = async () => {
+  const tokenGoogle = async (token) => {
     setProses(true); setGalat("");
-    const r = await signInGoogle();
-    if (!r.ok) { setProses(false); setGalat(r.pesan); }
+    const r = await signInGoogleToken(token);
+    setProses(false);
+    if (!r.ok) return setGalat(r.pesan);
+    onTutup();
   };
 
   return (
@@ -77,7 +79,9 @@ export default function AuthModal({ opsi, onTutup }) {
       {(mode === "masuk" || mode === "daftar") && (
         <>
           <p className="muted auth-atau">atau</p>
-          <button type="button" className="auth-google" onClick={google} disabled={proses}>{proses ? "Memproses…" : "Lanjut dengan Google"}</button>
+          {googleId
+            ? <TombolGoogle clientId={googleId} onToken={tokenGoogle} />
+            : <p className="muted">Login Google belum dikonfigurasi.</p>}
         </>
       )}
       <div className="auth-link">
@@ -87,4 +91,37 @@ export default function AuthModal({ opsi, onTutup }) {
       </div>
     </Modal>
   );
+}
+
+// Skrip Google Identity Services, dimuat sekali.
+let gsi = null;
+function muatGsi() {
+  if (window.google?.accounts?.id) return Promise.resolve();
+  if (!gsi) gsi = new Promise((res, rej) => {
+    const el = document.createElement("script");
+    el.src = "https://accounts.google.com/gsi/client";
+    el.async = true;
+    el.onload = res;
+    el.onerror = () => { gsi = null; rej(new Error("gsi")); };
+    document.head.appendChild(el);
+  });
+  return gsi;
+}
+
+// Tombol resmi Google: popup Google muncul di dalam aplikasi, lalu token dikirim ke Supabase.
+function TombolGoogle({ clientId, onToken }) {
+  const ref = useRef(null);
+  const kirim = useRef(onToken);
+  kirim.current = onToken;
+  useEffect(() => {
+    let batal = false;
+    muatGsi().then(() => {
+      if (batal || !ref.current) return;
+      window.google.accounts.id.initialize({ client_id: clientId, callback: (r) => kirim.current(r.credential) });
+      ref.current.innerHTML = "";
+      window.google.accounts.id.renderButton(ref.current, { type: "standard", theme: "filled_black", size: "large", text: "continue_with", shape: "pill", width: 300 });
+    }).catch(() => { if (!batal && ref.current) ref.current.textContent = "Tombol Google tidak bisa dimuat. Periksa koneksi lalu muat ulang halaman."; });
+    return () => { batal = true; };
+  }, [clientId]);
+  return <div ref={ref} className="g-btn" />;
 }

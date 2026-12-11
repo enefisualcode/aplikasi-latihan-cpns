@@ -343,3 +343,5 @@ header .akun-btn{max-width:150px;padding:8px 13px;font-size:14px;white-space:now
 .gbanner{display:flex;align-items:center;justify-content:space-between;gap:13px;flex-wrap:wrap;margin-bottom:13px;padding:13px 21px;border:1px solid var(--line);border-radius:var(--r-k);background:var(--pri-soft);color:var(--ink2);font-size:14px;font-weight:500}
 .gbanner .pill{padding:5px 21px;font-size:14px}
 .toast{position:fixed;left:50%;bottom:21px;transform:translateX(-50%);z-index:30;display:flex;align-items:center;gap:13px;max-width:min(480px,calc(100vw - 42px));padding:13px 21px;border:1px solid var(--line);border-radius:var(--r-k);background:var(--solid);box-shadow:0 21px 55px #0a164799;font-size:14px}
+
+.g-btn{display:flex;justify-content:center;min-height:44px}

@@ -40,12 +40,7 @@ export default function App() {
 
   useEffect(() => { if (S && !S.selesai) store.set("session", S); }, [S]);
   useEffect(() => { window.scrollTo(0, 0); }, [view]);
-  useEffect(() => { // kembali dari login Google: lanjutkan sesi yang sedang dikerjakan
-    if (!user || !byId || !store.get("lanjutSetelahLogin", false)) return;
-    store.del("lanjutSetelahLogin");
-    const saved = store.get("session", null);
-    if (saved && !saved.selesai && saved.ids.every((id) => byId.has(id))) { setS(saved); setView("quiz"); }
-  }, [user, byId]);
+
   useEffect(() => { if (view === "quiz" && !S) setView("home"); }, [view, S]);
 
   const confirm = useCallback((text, okLabel, onOk) => setDlg({ type: "confirm", text, okLabel, onOk }), []);

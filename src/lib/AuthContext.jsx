@@ -2,12 +2,12 @@ import { createContext, useCallback, useContext, useEffect, useMemo, useRef, use
 import { AnimatePresence, motion } from "motion/react";
 import { supabase, remote } from "./supabase.js";
 import { pesanGalat, galatOAuth } from "./galat.js";
-import { masuk as masukData, keluar as keluarData, pasangPendengar, store } from "../../js/storage.js";
+import { masuk as masukData, keluar as keluarData, pasangPendengar } from "../../js/storage.js";
 import AuthModal from "../components/AuthModal.jsx";
 
 const AuthCtx = createContext(null);
 export const useAuth = () => useContext(AuthCtx);
-const BASE = () => window.location.origin;
+const GOOGLE_ID = import.meta.env.VITE_GOOGLE_CLIENT_ID || "";
 const OK = { ok: true }, gagal = (e) => ({ ok: false, pesan: pesanGalat(e) });
 
 export function AuthProvider({ children }) {
@@ -57,27 +57,24 @@ export function AuthProvider({ children }) {
   const tutupAuth = useCallback((hanyaWajib) => setModal((m) => (hanyaWajib && !m?.wajib ? m : null)), []);
 
   const api = useMemo(() => ({
-    async signInGoogle() {
-      try {
-        store.set("lanjutSetelahLogin", true);
-        const { error } = await supabase.auth.signInWithOAuth({ provider: "google", options: { redirectTo: BASE() } });
-        if (error) throw error;
-        return OK; // browser berpindah ke Google
-      } catch (e) { store.del("lanjutSetelahLogin"); return gagal(e); }
+    // token ID dari Google (popup Google Identity Services) ditukar ke sesi Supabase
+    async signInGoogleToken(token) {
+      const { error } = await supabase.auth.signInWithIdToken({ provider: "google", token }).catch((e) => ({ error: e }));
+      return error ? gagal(error) : OK;
     },
     async signInEmail(email, password) {
       const { error } = await supabase.auth.signInWithPassword({ email, password }).catch((e) => ({ error: e }));
       return error ? gagal(error) : OK;
     },
     async signUpEmail(email, password) {
-      const { data, error } = await supabase.auth.signUp({ email, password, options: { emailRedirectTo: BASE() } }).catch((e) => ({ error: e }));
+      const { data, error } = await supabase.auth.signUp({ email, password, options: { emailRedirectTo: window.location.origin } }).catch((e) => ({ error: e }));
       if (error) return gagal(error);
       if (data.session) return OK; // verifikasi email dimatikan di proyek
       if (data.user && data.user.identities?.length === 0) return { ok: false, pesan: "Email sudah terdaftar" };
       return { ok: true, info: "Cek email kamu untuk konfirmasi" };
     },
     async resetPassword(email) {
-      const { error } = await supabase.auth.resetPasswordForEmail(email, { redirectTo: BASE() }).catch((e) => ({ error: e }));
+      const { error } = await supabase.auth.resetPasswordForEmail(email, { redirectTo: window.location.origin }).catch((e) => ({ error: e }));
       return error ? gagal(error) : { ok: true, info: "Cek email kamu untuk tautan reset password" };
     },
     async updatePassword(password) {
@@ -92,7 +89,7 @@ export function AuthProvider({ children }) {
   }), []);
 
   const nama = user ? (user.user_metadata?.full_name || user.user_metadata?.name || user.email?.split("@")[0] || "Akun") : null;
-  const value = useMemo(() => ({ aktif, session, user, nama, loading, dataRev, bukaAuth, tutupAuth, ...api }),
+  const value = useMemo(() => ({ aktif, googleId: GOOGLE_ID, session, user, nama, loading, dataRev, bukaAuth, tutupAuth, ...api }),
     [aktif, session, user, nama, loading, dataRev, bukaAuth, tutupAuth, api]);
 
   return (
