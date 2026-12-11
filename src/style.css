@@ -205,7 +205,7 @@ header .burger i{display:block;height:2px;background:#fff;border-radius:2px;tran
 header.open .burger i:nth-child(1){transform:translateY(7px) rotate(45deg)}
 header.open .burger i:nth-child(2){opacity:0}
 header.open .burger i:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
-header .nav-x{display:none}
+header .nav-x,header nav a .nav-ic{display:none}
 @media(max-width:700px){
   header{gap:8px;padding:13px 21px}
   header .brand{margin-right:auto}
@@ -214,7 +214,9 @@ header .nav-x{display:none}
   header.open nav{transform:none;visibility:visible;transition:transform .25s var(--ease)}
   header.open::after{content:"";position:fixed;inset:0;background:#0a1647a6;z-index:11}
   header nav .nav-x{display:inline-flex;align-self:flex-end;border:0;padding:5px;margin-bottom:13px;background:none}
-  header nav a{padding:13px 5px;border-bottom:1px solid var(--line2)}
+  header nav a{display:flex;align-items:center;gap:14px;padding:13px 5px;border-bottom:1px solid var(--line2)}
+  header nav a .nav-ic{display:block;flex-shrink:0;color:#9fb4ff}
+  header nav a.on .nav-ic{color:#f5c76b}
   header nav a:last-of-type{border-bottom:0}
   header nav .akun-btn{max-width:none;width:100%;margin-top:auto;padding:12px 13px;font-size:15px;text-align:center}
 }

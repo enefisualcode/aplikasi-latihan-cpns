@@ -7,7 +7,9 @@ import Icon from "./Icon.jsx";
 import Brand from "./Brand.jsx";
 import Modal from "./Modal.jsx";
 
-const LINKS = [["home", "Home"], ["tryout", "Try Out"], ["info", "Informasi CPNS"], ["dashboard", "Latihan"], ["progress", "Progres"], ["history", "Riwayat"]];
+import { Home, ClipboardCheck, Info, Pencil, LineChart, History } from "lucide-react";
+
+const LINKS = [["home", "Home", Home], ["tryout", "Try Out", ClipboardCheck], ["info", "Informasi CPNS", Info], ["dashboard", "Latihan", Pencil], ["progress", "Progres", LineChart], ["history", "Riwayat", History]];
 
 export default function Header() {
   const { view, S, go, resumeSaved, dropSaved } = useApp();
@@ -28,7 +30,7 @@ export default function Header() {
       </a>
       <nav id="menu-nav">
         <button className="nav-x" aria-label="Tutup menu" onClick={() => setOpen(false)}><Icon n="x" /></button>
-        {LINKS.map(([v, t]) => <a key={v} href="#" className={act === v ? "on" : ""} onClick={(e) => pergi(e, v)}>{t}</a>)}
+        {LINKS.map(([v, t, Ic]) => <a key={v} href="#" className={act === v ? "on" : ""} onClick={(e) => pergi(e, v)}><Ic className="nav-ic" size={22} aria-hidden="true" />{t}</a>)}
         {aktif && !loading && (user
           ? <button className="akun-btn" title={user.email} onClick={() => { setOpen(false); setAkunOpen(true); }}>{nama}</button>
           : <button className="pri pill akun-btn" onClick={() => { setOpen(false); bukaAuth({}); }}>Masuk</button>)}
