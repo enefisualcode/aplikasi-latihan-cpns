@@ -1,0 +1,79 @@
+import { motion } from "motion/react";
+import { useApp } from "../lib/context.js";
+import { JADWAL, INSTANSI, RINGKAS, SKD, AMBANG, SYARAT, KHUSUS, SKB, NILAI_LAMA } from "../data/infoCpns.js";
+
+const Daftar = ({ items }) => <ul className="info-list">{items.map((t) => <li key={t}>{t}</li>)}</ul>;
+
+function Bagian({ judul, buka, children }) {
+  return (
+    <details className="card info-sec" open={buka}>
+      <summary><h3>{judul}</h3></summary>
+      <div className="info-body">{children}</div>
+    </details>
+  );
+}
+
+export default function InfoCpns() {
+  const { go } = useApp();
+  return (
+    <>
+      <motion.div className="card info-head" initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }}>
+        <h2>Informasi CPNS 2026</h2>
+        <p className="muted">Ringkasan jadwal, instansi, dan kisi-kisi seleksi CPNS TA 2026 berdasarkan Kepmenpan RB No. 674 Tahun 2026 dan surat dinas BKN No. 7758/B-KS.04.01/SD/K/2026. Selalu cek pengumuman resmi di portal SSCASN.</p>
+        <div className="info-stats">{RINGKAS.map(([a, b]) => <div key={b}><b>{a}</b><span>{b}</span></div>)}</div>
+      </motion.div>
+
+      <Bagian judul="Jadwal seleksi CPNS 2026" buka>
+        <table className="info-tbl">
+          <thead><tr><th>No</th><th>Kegiatan</th><th>Jadwal</th></tr></thead>
+          <tbody>{JADWAL.map(([k, j], i) => <tr key={i}><td>{i + 1}</td><td>{k}</td><td>{j}</td></tr>)}</tbody>
+        </table>
+      </Bagian>
+
+      <Bagian judul={`Daftar instansi pembuka formasi (${INSTANSI.length})`}>
+        <ol className="info-list num">{INSTANSI.map((t) => <li key={t}>{t}</li>)}</ol>
+        <p className="muted small">Sumber: lampiran surat dinas BKN tanggal 24 November 2026.</p>
+      </Bagian>
+
+      <Bagian judul="Kisi-kisi SKD: struktur dan penilaian" buka>
+        <table className="info-tbl">
+          <thead><tr><th>Tes</th><th>Soal</th><th>Nilai maks</th><th>Ambang batas</th></tr></thead>
+          <tbody>
+            {SKD.struktur.map(([k, n, s, m, a]) => <tr key={k}><td><b>{k}</b> {n}</td><td>{s}</td><td>{m}</td><td>{a}</td></tr>)}
+            <tr><td><b>Total</b></td><td>110</td><td>550</td><td></td></tr>
+          </tbody>
+        </table>
+        <Daftar items={SKD.skor} />
+      </Bagian>
+
+      <Bagian judul="Kisi-kisi SKD: materi per tes">
+        {SKD.materi.map(([k, items]) => <div key={k}><h4>{k}</h4><Daftar items={items} /></div>)}
+      </Bagian>
+
+      <Bagian judul="Nilai ambang batas SKD 2026">
+        <table className="info-tbl">
+          <thead><tr><th>Jenis kebutuhan</th><th>Ambang batas</th></tr></thead>
+          <tbody>{AMBANG.map(([a, b]) => <tr key={a}><td>{a}</td><td>{b}</td></tr>)}</tbody>
+        </table>
+      </Bagian>
+
+      <Bagian judul="Persyaratan pelamar">
+        <Daftar items={SYARAT} />
+      </Bagian>
+
+      <Bagian judul="Kebutuhan khusus">
+        <dl className="info-dl">{KHUSUS.map(([a, b]) => <div key={a}><dt>{a}</dt><dd>{b}</dd></div>)}</dl>
+      </Bagian>
+
+      <Bagian judul="Seleksi Kompetensi Bidang (SKB)">
+        <Daftar items={SKB} />
+      </Bagian>
+
+      <Bagian judul="Penggunaan nilai SKD tahun 2024">
+        <Daftar items={NILAI_LAMA} />
+      </Bagian>
+
+      <div className="row"><button className="pri" onClick={() => go("tryout")}>Mulai try out SKD</button><button onClick={() => go("home")}>Kembali</button></div>
+    </>
+  );
+}

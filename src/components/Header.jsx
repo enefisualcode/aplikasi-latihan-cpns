@@ -6,7 +6,7 @@ import Icon from "./Icon.jsx";
 import Brand from "./Brand.jsx";
 import Modal from "./Modal.jsx";
 
-const LINKS = [["home", "Home"], ["tryout", "Try Out"], ["dashboard", "Latihan"], ["progress", "Progres"], ["history", "Riwayat"]];
+const LINKS = [["home", "Home"], ["tryout", "Try Out"], ["info", "Informasi CPNS"], ["dashboard", "Latihan"], ["progress", "Progres"], ["history", "Riwayat"]];
 
 export default function Header() {
   const { view, S, go, resumeSaved, dropSaved } = useApp();

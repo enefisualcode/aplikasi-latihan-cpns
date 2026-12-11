@@ -14,8 +14,9 @@ import Quiz from "./pages/Quiz.jsx";
 import Result from "./pages/Result.jsx";
 import History from "./pages/History.jsx";
 import Progress from "./pages/Progress.jsx";
+import InfoCpns from "./pages/InfoCpns.jsx";
 
-const LEBAR = { home: "full", tryout: "wide", dashboard: "wide", quiz: "", history: "", progress: "" };
+const LEBAR = { home: "full", tryout: "wide", dashboard: "wide", quiz: "", history: "", progress: "", info: "wide" };
 
 export default function App() {
   const [byId, setById] = useState(null);
@@ -74,6 +75,7 @@ export default function App() {
   else if (view === "dashboard") halaman = <Latihan />;
   else if (view === "history") halaman = <History />;
   else if (view === "progress") halaman = <Progress />;
+  else if (view === "info") halaman = <InfoCpns />;
   else if (view === "quiz" && S) {
     if (S.selesai) { halaman = <Result />; kunci = "hasil"; lebar = "wide"; }
     else { halaman = <Quiz />; kunci = "quiz"; }

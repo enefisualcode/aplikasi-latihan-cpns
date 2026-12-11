@@ -303,3 +303,25 @@ header .bell .dot{position:absolute;top:9px;right:10px;width:8px;height:8px;bord
 .opsi{font-size:14px;line-height:1.55}
 .pembahasan{font-size:14px;line-height:1.7}
 .gambar-opsi{max-height:130px}
+
+/* Informasi CPNS */
+.info-head h2{margin:0 0 8px}
+.info-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:13px;margin-top:13px}
+.info-stats div{background:var(--sunk);border-radius:var(--r-c);padding:13px;display:flex;flex-direction:column;gap:2px}
+.info-stats b{font-size:22px;color:var(--pri)}.info-stats span{font-size:13px;color:var(--ink2)}
+.info-sec{padding:0}
+.info-sec summary{cursor:pointer;padding:16px 21px;list-style:none;display:flex;justify-content:space-between;align-items:center}
+.info-sec summary::-webkit-details-marker{display:none}
+.info-sec summary::after{content:"+";font-size:22px;color:var(--pri);line-height:1}
+.info-sec[open] summary::after{content:"−"}
+.info-sec h3{margin:0;font-size:16px}
+.info-body{padding:0 21px 21px;overflow-x:auto}
+.info-body h4{margin:13px 0 4px;color:var(--pri)}
+.info-tbl{width:100%;border-collapse:collapse;font-size:14px;margin-bottom:8px}
+.info-tbl th,.info-tbl td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line2);vertical-align:top}
+.info-list{margin:8px 0 0;padding-left:20px;font-size:14px;color:var(--ink2);display:grid;gap:6px}
+.info-dl{margin:0;display:grid;gap:13px}.info-dl dt{font-weight:700}.info-dl dd{margin:2px 0 0;font-size:14px;color:var(--ink2)}
+.small{font-size:12px}
+.info-cta{max-width:987px;margin:0 auto;padding:21px;display:flex;flex-direction:column;gap:13px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:var(--r-k)}
+.info-cta h2{margin:0 0 4px;font-size:22px}.info-cta p{margin:0;color:var(--ink2)}
+@media(min-width:800px){.info-stats{grid-template-columns:repeat(4,1fr)}.info-cta{flex-direction:row;align-items:center;justify-content:space-between}}

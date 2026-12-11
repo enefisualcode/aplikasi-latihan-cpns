@@ -58,6 +58,13 @@ export default function Landing() {
           </div>
         </motion.div>
       </section>
+      <section className="info-cta">
+        <div>
+          <h2>Informasi CPNS 2026</h2>
+          <p>Jadwal seleksi, daftar instansi, dan kisi-kisi SKD terbaru dalam satu halaman.</p>
+        </div>
+        <button className="cta" onClick={() => go("info")}>Lihat informasi <Icon n="arrow" /></button>
+      </section>
       <section className="fitur">
         <motion.h2 initial={{ opacity: 0, y: 18 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, margin: "-60px" }} transition={{ duration: 0.5, ease }}>Kelebihan Latihan CPNS</motion.h2>
         <motion.ul variants={tumbuh} initial="hidden" whileInView="show" viewport={{ once: true, margin: "-60px" }}>
