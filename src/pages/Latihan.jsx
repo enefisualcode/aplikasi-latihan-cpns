@@ -16,7 +16,7 @@ export default function Latihan() {
   const sum = summarize();
   return (
     <>
-      <h3>Paket try out SKD</h3>
+      <h1 className="h3">Latihan soal SKD CPNS per paket dan sub tes</h1>
       <motion.div className="cards" variants={daftar} initial="hidden" animate="show">
         {[...CONFIG.paketSkd].reverse().filter((p) => sum[p]).map((p) => (
           <motion.div key={p} className="pkg" variants={kartu} whileHover={{ y: -4 }} transition={{ type: "spring", stiffness: 300, damping: 22 }}>

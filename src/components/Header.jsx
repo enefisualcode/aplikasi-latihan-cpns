@@ -6,6 +6,7 @@ import { useAuth } from "../lib/AuthContext.jsx";
 import Icon from "./Icon.jsx";
 import Brand from "./Brand.jsx";
 import Modal from "./Modal.jsx";
+import { pathDariView } from "../lib/rute.js";
 
 import { Home, ClipboardCheck, Info, Pencil, LineChart, History } from "lucide-react";
 
@@ -25,12 +26,12 @@ export default function Header() {
 
   return (
     <header id="top" className={open ? "open" : ""} onClick={(e) => e.target === e.currentTarget && setOpen(false)}>
-      <a href="#" className="brand" onClick={(e) => pergi(e, "home")}>
+      <a href="/" className="brand" onClick={(e) => pergi(e, "home")}>
         <Brand />
       </a>
       <nav id="menu-nav">
         <button className="nav-x" aria-label="Tutup menu" onClick={() => setOpen(false)}><Icon n="x" /></button>
-        {LINKS.map(([v, t, Ic]) => <a key={v} href="#" className={act === v ? "on" : ""} onClick={(e) => pergi(e, v)}><Ic className="nav-ic" size={22} aria-hidden="true" />{t}</a>)}
+        {LINKS.map(([v, t, Ic]) => <a key={v} href={pathDariView(v)} className={act === v ? "on" : ""} onClick={(e) => pergi(e, v)}><Ic className="nav-ic" size={22} aria-hidden="true" />{t}</a>)}
         {aktif && !loading && (user
           ? <button className="akun-btn" title={user.email} onClick={() => { setOpen(false); setAkunOpen(true); }}>{nama}</button>
           : <button className="pri pill akun-btn" onClick={() => { setOpen(false); bukaAuth({}); }}>Masuk</button>)}

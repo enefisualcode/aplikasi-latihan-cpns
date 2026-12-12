@@ -1,0 +1,11 @@
+{
+  "name": "Latihan CPNS",
+  "short_name": "Latihan CPNS",
+  "description": "Latihan dan try out SKD CPNS gratis: TWK, TIU, TKP.",
+  "lang": "id",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#14266f",
+  "theme_color": "#14266f",
+  "icons": [{ "src": "/asset/logo-latihan-cpns-ikon.png", "type": "image/png", "sizes": "1024x1024" }]
+}

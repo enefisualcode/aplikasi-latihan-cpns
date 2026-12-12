@@ -16,7 +16,7 @@ export default function Tryout() {
   return (
     <>
       <button className="link back" onClick={() => go("home")}><Icon n="back" /> Kembali</button>
-      <h3>Pilih try out SKD</h3>
+      <h1 className="h3">Pilih try out SKD CPNS</h1>
       <motion.div className="tolist" variants={daftar} initial="hidden" animate="show">
         {pakets.map((p) => {
           const t = CONFIG.tingkat[p] || "Sedang";

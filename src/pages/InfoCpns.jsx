@@ -18,7 +18,7 @@ export default function InfoCpns() {
   return (
     <>
       <motion.div className="card info-head" initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }}>
-        <h2>Informasi CPNS 2026</h2>
+        <h1 className="h2">Informasi CPNS 2026</h1>
         <p className="muted">Ringkasan jadwal, instansi, dan kisi-kisi seleksi CPNS TA 2026 berdasarkan Kepmenpan RB No. 674 Tahun 2026 dan surat dinas BKN No. 7758/B-KS.04.01/SD/K/2026. Selalu cek pengumuman resmi di portal SSCASN.</p>
         <div className="info-stats">{RINGKAS.map(([a, b]) => <div key={b}><b>{a}</b><span>{b}</span></div>)}</div>
       </motion.div>

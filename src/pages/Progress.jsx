@@ -12,7 +12,7 @@ export default function Progress() {
   const per = Object.fromEntries(BAGIAN.map((b) => [b, lemah.filter((id) => byId.get(id).bagian === b).length]));
   return (
     <>
-      <h2>Progres</h2>
+      <h1 className="h2">Progres</h1>
       <p className="muted">Dari simulasi penuh dan per sub tes (12 terakhir). Batang biru tua = di atas batas lulus.</p>
       {h.length ? BAGIAN.map((b, bi) => {
         const rows = h.map((e) => ({ e, v: nilai(e, b) })).filter((r) => r.v !== null).slice(-12);

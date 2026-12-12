@@ -8,7 +8,7 @@ export default function History() {
   return (
     <>
       <div className="card">
-        <h2>Riwayat</h2>
+        <h1 className="h2">Riwayat</h1>
         {h.length ? (
           <table>
             <thead><tr><th>Waktu</th><th>Jenis</th><th>Skor</th><th></th></tr></thead>

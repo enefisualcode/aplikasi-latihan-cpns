@@ -16,13 +16,28 @@ import Result from "./pages/Result.jsx";
 import History from "./pages/History.jsx";
 import Progress from "./pages/Progress.jsx";
 import InfoCpns from "./pages/InfoCpns.jsx";
+import { RUTE, SITUS, viewDariPath } from "./lib/rute.js";
+
+// Halaman ini tidak butuh bank soal, jadi kontennya tidak menunggu unduhan JSON (lebih cepat tampil & terbaca mesin pencari).
+const TANPA_BANK = new Set(["home", "info"]);
+
+function setMeta(sel, attr, nilai) {
+  let el = document.head.querySelector(sel);
+  if (!el) {
+    const [, tag, k, v] = sel.match(/^(\w+)\[(\w+)="([^"]+)"\]$/);
+    el = document.createElement(tag);
+    el.setAttribute(k, v);
+    document.head.appendChild(el);
+  }
+  el.setAttribute(attr, nilai);
+}
 
 const LEBAR = { home: "full", tryout: "wide", dashboard: "wide", quiz: "", history: "", progress: "", info: "wide" };
 
 export default function App() {
   const [byId, setById] = useState(null);
   const [galat, setGalat] = useState(null);
-  const [view, setView] = useState("home");
+  const [view, setView] = useState(() => viewDariPath(location.pathname));
   const [S, setS] = useState(null);
   const [dlg, setDlg] = useState(null);
   const [, setRev] = useState(0);
@@ -41,6 +56,21 @@ export default function App() {
   useEffect(() => { if (S && !S.selesai) store.set("session", S); }, [S]);
   useEffect(() => { window.scrollTo(0, 0); }, [view]);
 
+  // URL dan meta mengikuti halaman aktif; halaman soal tidak punya URL sendiri dan tidak diindeks.
+  useEffect(() => {
+    const r = RUTE[view];
+    if (r && location.pathname !== r.path) history.pushState(null, "", r.path);
+    const url = SITUS + (r ? r.path : "/");
+    const desc = r ? r.desc : RUTE.home.desc;
+    document.title = r ? r.title : "Mengerjakan soal | Latihan CPNS";
+    setMeta('meta[name="description"]', "content", desc);
+    setMeta('meta[name="robots"]', "content", r?.index ? "index, follow" : "noindex, follow");
+    setMeta('link[rel="canonical"]', "href", url);
+    setMeta('meta[property="og:url"]', "content", url);
+    setMeta('meta[property="og:title"]', "content", document.title);
+    setMeta('meta[property="og:description"]', "content", desc);
+  }, [view]);
+
   useEffect(() => { if (view === "quiz" && !S) setView("home"); }, [view, S]);
 
   const confirm = useCallback((text, okLabel, onOk) => setDlg({ type: "confirm", text, okLabel, onOk }), []);
@@ -58,6 +88,14 @@ export default function App() {
     setView(tujuan);
   }, [view, confirm]);
 
+  // tombol back/forward browser
+  const goRef = useRef(go); goRef.current = go;
+  useEffect(() => {
+    const f = () => goRef.current(viewDariPath(location.pathname));
+    addEventListener("popstate", f);
+    return () => removeEventListener("popstate", f);
+  }, []);
+
   const mulai = useCallback((sesi) => { if (!sesi) return; setS(sesi); setView("quiz"); }, []);
   const resumeSaved = useCallback((saved) => { setS(saved); setView("quiz"); }, []);
   const dropSaved = useCallback(() => { store.del("session"); setRev((r) => r + 1); }, []);
@@ -71,8 +109,8 @@ export default function App() {
     [view, S, byId, go, mulai, resumeSaved, dropSaved, finish, confirm, report]);
 
   let halaman = null, kunci = view, lebar = LEBAR[view];
-  if (galat) halaman = <div className="card fail">{galat}<p className="muted">Jalankan lewat <code>npm run dev</code> lalu buka alamat yang tampil di terminal.</p></div>;
-  else if (!byId) halaman = <p className="muted">Memuat…</p>;
+  if (galat && !TANPA_BANK.has(view)) halaman = <div className="card fail">{galat}<p className="muted">Jalankan lewat <code>npm run dev</code> lalu buka alamat yang tampil di terminal.</p></div>;
+  else if (!byId && !TANPA_BANK.has(view)) halaman = <p className="muted">Memuat…</p>;
   else if (view === "home") halaman = <Landing />;
   else if (view === "tryout") halaman = <Tryout />;
   else if (view === "dashboard") halaman = <Latihan />;
