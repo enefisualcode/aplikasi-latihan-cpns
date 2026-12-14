@@ -1,6 +1,6 @@
 // Peta halaman ↔ URL beserta judul dan deskripsi untuk SEO.
 // Dipakai aplikasi (judul tab, meta, canonical) dan vite.config.js (HTML per halaman + sitemap).
-export const SITUS = "https://aplikasi-latihan-cpns.vercel.app";
+export const SITUS = "https://latihancpns.site";
 export const NAMA_SITUS = "Latihan CPNS";
 
 export const RUTE = {

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://aplikasi-latihan-cpns.vercel.app/sitemap.xml
+Sitemap: https://latihancpns.site/sitemap.xml
