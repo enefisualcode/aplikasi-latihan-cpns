@@ -8,18 +8,22 @@ import { isSim, selesaikanSesi, store } from "./lib/helpers.js";
 import Header from "./components/Header.jsx";
 import Footer from "./components/Footer.jsx";
 import Modal from "./components/Modal.jsx";
+import BatasGalat from "./components/BatasGalat.jsx";
 import Landing from "./pages/Landing.jsx";
+// Halaman landing SEO dimuat langsung agar konten prerender tidak diganti "Memuat…" saat hidrasi.
+import InfoCpns from "./pages/InfoCpns.jsx";
+import Artikel from "./pages/Artikel.jsx";
+import { HALAMAN } from "./data/konten.js";
+import { RUTE, SITUS, viewDariPath } from "./lib/rute.js";
 const Tryout = lazy(() => import("./pages/Tryout.jsx"));
 const Latihan = lazy(() => import("./pages/Latihan.jsx"));
-const Quiz = lazy(() => import("./pages/Quiz.jsx"));
-const Result = lazy(() => import("./pages/Result.jsx"));
+const muatQuiz = () => import("./pages/Quiz.jsx");
+const muatResult = () => import("./pages/Result.jsx");
+const Quiz = lazy(muatQuiz);
+const Result = lazy(muatResult);
 const History = lazy(() => import("./pages/History.jsx"));
 const Progress = lazy(() => import("./pages/Progress.jsx"));
 const Ranking = lazy(() => import("./pages/Ranking.jsx"));
-const InfoCpns = lazy(() => import("./pages/InfoCpns.jsx"));
-import { HALAMAN } from "./data/konten.js";
-const Artikel = lazy(() => import("./pages/Artikel.jsx"));
-import { RUTE, SITUS, viewDariPath } from "./lib/rute.js";
 
 // Halaman ini tidak butuh bank soal, jadi kontennya tidak menunggu unduhan JSON (lebih cepat tampil & terbaca mesin pencari).
 const TANPA_BANK = new Set(["home", "info", "ranking", "passing", "kisi", "twk", "tiu", "tkp", "tips", "jadwal", "instansi"]);
@@ -53,6 +57,9 @@ export default function App() {
       const lama = store.get("session", null); // sesi dari bank lama (id tak dikenal) dibuang
       if (lama && !lama.ids.every((id) => m.has(id))) store.del("session");
       setById(m);
+      // Unduh halaman kuis & hasil di latar agar mulai/selesai ujian tidak menunggu jaringan.
+      muatQuiz().catch(() => {});
+      muatResult().catch(() => {});
     }).catch((e) => setGalat(e.message));
   }, []);
 
@@ -134,7 +141,7 @@ export default function App() {
         <main className={lebar || undefined}>
           <AnimatePresence mode="wait" initial={false}>
             <motion.div key={kunci} initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -8 }} transition={{ duration: 0.24, ease: [0.2, 0.7, 0.2, 1] }}>
-              <Suspense fallback={<p className="muted">Memuat…</p>}>{halaman}</Suspense>
+              <BatasGalat><Suspense fallback={<p className="muted">Memuat…</p>}>{halaman}</Suspense></BatasGalat>
             </motion.div>
           </AnimatePresence>
         </main>
