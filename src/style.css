@@ -356,3 +356,13 @@ header .akun-btn{max-width:150px;padding:8px 13px;font-size:14px;white-space:now
 .toast{position:fixed;left:50%;bottom:21px;transform:translateX(-50%);z-index:30;display:flex;align-items:center;gap:13px;max-width:min(480px,calc(100vw - 42px));padding:13px 21px;border:1px solid var(--line);border-radius:var(--r-k);background:var(--solid);box-shadow:0 21px 55px #0a164799;font-size:14px}
 
 .g-btn{display:flex;justify-content:center;min-height:44px}
+
+/* Gaya tombol kuis: persegi membulat; "Sebelumnya" redup, "Selanjutnya" solid, "Laporkan" garis (warna tema tetap) */
+.qnav .pill{border-radius:var(--r-c)}
+.qnav .pill:first-child{background:var(--pri-soft);border-color:transparent;color:var(--pri)}
+.qnav .pill:first-child:hover:not(:disabled){background:var(--pri);color:var(--on-pri)}
+.qnav .pill:first-child:disabled{opacity:.5}
+.qtools button{background:transparent;border-color:var(--pri);color:var(--pri);border-radius:var(--r-c)}
+.qtools button:hover{background:var(--pri-soft)}
+.qtools .ragu-btn.on{background:var(--pri);color:var(--on-pri)}
+.tab-pembahasan button{border-radius:var(--r-c)}
