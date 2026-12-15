@@ -367,17 +367,100 @@ header .akun-btn{max-width:150px;padding:8px 13px;font-size:14px;white-space:now
 .qtools .ragu-btn.on{background:var(--pri);color:var(--on-pri)}
 .tab-pembahasan button{border-radius:var(--r-c)}
 
-/* Daftar soal: kartu putih, kotak besar; hijau = benar, merah = salah (mode latihan) */
-.modal .card.putih{background:#fff;color:#1b2559;border-radius:24px;padding:24px}
-.putih h3{color:#1b2559;font-size:22px;margin:0}
-.putih .link{color:#6b7280}
-.putih .qgrid{gap:12px;margin:20px 0 14px}
-.putih .qn{background:#eef0f7;border:1px solid #d9deef;color:#1b2559;font-size:24px;padding:16px 0;border-radius:10px}
-.putih .qn i{top:5px;right:9px;font-size:12px}
-.putih .qn.done{background:var(--pri);border-color:var(--pri);color:var(--on-pri)}
-.putih .qn.bn{background:#12b34a;border-color:#12b34a;color:#fff}
-.putih .qn.sl{background:#f0453a;border-color:#f0453a;color:#fff}
-.putih .qn.ragu{box-shadow:inset 0 0 0 3px var(--pri)}
-.putih .qn.cur{box-shadow:0 0 0 3px var(--bg)}
-.putih .legend{color:#4b5563}
-.d.bn{background:#12b34a}.d.sl{background:#f0453a}
+/* Review hasil: kartu soal + sidebar tipe & daftar soal (warna tema tetap; hijau/merah = benar/salah) */
+.review{margin-top:0}
+.rv-grid{display:grid;gap:21px;align-items:start}
+@media(min-width:800px){.rv-grid{grid-template-columns:1fr 250px}}
+.rv-soal,.rv-side .card{margin-bottom:0}
+.rv-side{display:grid;gap:21px}
+.rv-side h4{margin:0 0 13px;font-size:15px;color:var(--pri)}
+.rv-head{display:flex;justify-content:space-between;align-items:center;gap:13px;flex-wrap:wrap;margin-bottom:21px}
+.rv-head h3{margin:0;font-size:18px}
+.rv-head h3 small{font-size:14px;font-weight:600;color:var(--muted)}
+.rv-tools{display:flex;gap:8px;align-items:center}
+.rv-tools button{padding:0;width:38px;height:38px;border-radius:10px;background:var(--pri-soft);border-color:transparent;color:var(--pri)}
+.rv-tools button.pri{background:var(--pri);color:var(--on-pri)}
+.rv-tools button:disabled{opacity:.4}
+.rv-tools .rv-lapor{background:#f0453a;color:#fff}
+.rv-tools select{height:38px;border-radius:10px;border:1px solid var(--line);background:var(--sunk);color:#fff;font-weight:600;font-size:13px;font-family:inherit;padding:0 10px}
+.rv-soal .opsi{font-size:14px;border-radius:12px;padding:13px 18px}
+.rv-soal .opsi.ok{background:var(--ok);border-color:var(--ok);color:#06301f;font-weight:600}
+.rv-soal .opsi.ok b{color:#06301f}
+.rv-soal .opsi.bad{background:#f0453a;border-color:#f0453a;color:#fff}
+.rv-soal .opsi.bad b{color:#fff}
+.rv-tipe{display:flex;flex-wrap:wrap;gap:8px}
+.rv-tipe button{padding:6px 14px;font-size:14px;border-radius:99px}
+.rv-tipe button.on{background:var(--pri);border-color:var(--pri);color:var(--on-pri)}
+.rv-nomor{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;max-height:50vh;overflow:auto;padding:3px}
+.rv-nomor button{position:relative;padding:10px 0;font-weight:700;font-size:15px;border-radius:8px;font-variant-numeric:tabular-nums}
+.rv-nomor button i{position:absolute;top:2px;right:5px;font-size:10px;font-style:normal}
+.rv-nomor .bn{background:var(--ok);border-color:var(--ok);color:#06301f}
+.rv-nomor .sl{background:#f0453a;border-color:#f0453a;color:#fff}
+.rv-nomor .sd{background:var(--pri);border-color:var(--pri);color:var(--on-pri)}
+.rv-nomor .cur{box-shadow:0 0 0 3px #fff}
+.rv-tools button.rv-tampil{width:auto;padding:0 14px;gap:6px;background:#12b34a;color:#fff;font-size:13px}
+.rv-tools button.rv-tampil:hover{background:#0e9a3f}
+.rv-soal .pembahasan{margin-top:0}
+.rv-soal .opsi+.pembahasan,.rv-soal .soal+.pembahasan{margin-top:21px}
+.rv-isi{overflow:hidden}
+.rv-tampil .ic{transition:transform .3s var(--ease)}
+.rv-tampil[aria-expanded="false"] .ic{transform:rotate(180deg)}
+.rv-soal .pembahasan{transition:margin .3s var(--ease)}
+.rv-isi{padding-bottom:21px}
+@media(max-width:799px){.rv-side{order:-1}}
+
+/* Sidebar ringkas: tombol "Pilih Soal" (buka daftar) dan pilihan tipe soal */
+.rv-ringkas h4{color:var(--pri)}
+.rv-pilih{display:flex;width:100%;justify-content:center;align-items:center;gap:8px;padding:11px 14px;border-radius:99px;border:0;background:var(--pri-soft);color:var(--pri);font:inherit;font-weight:600;font-size:14px;text-align:center;text-align-last:center;cursor:pointer}
+select.rv-pilih{appearance:none;-webkit-appearance:none}
+.rv-salah{margin-top:10px;padding:6px 14px;font-size:13px;border-radius:99px}
+.rv-salah.on{background:var(--pri);border-color:var(--pri);color:var(--on-pri)}
+.modal .rv-nomor{grid-template-columns:repeat(5,1fr);margin:13px 0}
+
+/* Kepala soal selalu satu baris: judul di kiri, tombol di kanan */
+.rv-head{flex-wrap:nowrap;gap:8px}
+.rv-head h3{white-space:nowrap;min-width:0}
+.rv-tools{flex:none;gap:6px}
+@media(max-width:560px){
+  .rv-head h3{font-size:14px}.rv-head h3 small{font-size:12px}
+  .rv-tools{gap:5px}
+  .rv-tools button{width:32px;height:32px;border-radius:8px}
+  .rv-tools button.rv-tampil{width:auto;padding:0 9px;font-size:12px;gap:4px}
+}
+
+/* Ringkasan hasil di bawah review: teks diperkecil */
+.rv-hasil{margin-top:21px}
+.rv-hasil h2{font-size:18px;margin:0 0 13px}
+.rv-hasil h3{font-size:14px;margin:13px 0 0}
+.rv-hasil table{font-size:12px}
+.rv-hasil th,.rv-hasil td{padding:6px 5px}
+.rv-hasil .muted{font-size:11px}
+.rv-hasil p.fail{font-size:13px}
+
+/* Halaman peringkat */
+.rk-login{display:flex;flex-direction:column;gap:13px;align-items:flex-start}.rk-login p{margin:0}
+.rk-saya{display:flex;align-items:baseline;gap:13px;flex-wrap:wrap}
+.rk-saya b{font-size:28px;color:var(--pri)}
+.rk-list{padding:8px 13px}
+.rk-row{display:flex;align-items:center;gap:13px;padding:11px 8px;border-bottom:1px solid var(--line2)}
+.rk-row:last-child{border-bottom:0}
+.rk-row.saya{background:var(--pri-soft);border-radius:var(--r-c);border-bottom-color:transparent}
+.rk-no{min-width:34px;text-align:center;font-weight:700;font-variant-numeric:tabular-nums}
+.rk-nama{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rk-xp{font-variant-numeric:tabular-nums;color:var(--pri)}
+
+/* Kartu hasil gaya tabel nilai: judul, total nilai di kanan, ranking + status, tabel per pelajaran */
+.hs-atas{display:flex;justify-content:space-between;align-items:flex-start;gap:13px}
+.rv-hasil h2{text-transform:uppercase;color:var(--pri);margin:0 0 10px}
+.hs-info{gap:10px 14px;font-size:13px;color:var(--ink2)}
+.hs-badge{font-size:11px;font-weight:700;padding:3px 10px;border-radius:99px}
+.hs-badge.ok{background:var(--ok-soft);color:var(--ok)}
+.hs-badge.no{background:var(--bad-soft);color:var(--bad)}
+.hs-total{text-align:right;flex:none}
+.hs-total small{display:block;font-size:11px;color:var(--muted)}
+.hs-total b{font-size:34px;line-height:1.1;color:var(--pri);font-weight:800}
+.hs-scroll{overflow-x:auto;margin-top:16px}
+.hs-tabel th{background:var(--sunk);color:var(--ink2);font-size:11px;text-transform:uppercase;white-space:nowrap}
+.hs-tabel th:first-child{border-radius:8px 0 0 8px}.hs-tabel th:last-child{border-radius:0 8px 8px 0}
+.hs-tabel td{font-size:13px}
+.rv-hasil .hs-tabel td:nth-child(2){min-width:110px}

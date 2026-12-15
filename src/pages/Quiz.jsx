@@ -145,34 +145,27 @@ function QuizIsi() {
       {!sim && <button className="link" onClick={() => go("dashboard")}>Keluar</button>}
 
       <AnimatePresence>
-        {daftar && <DaftarSoal list={list} S={S} sim={sim} onClose={() => setDaftar(false)} onPilih={(i) => { setDaftar(false); pindah(i); }} />}
+        {daftar && <DaftarSoal list={list} S={S} onClose={() => setDaftar(false)} onPilih={(i) => { setDaftar(false); pindah(i); }} />}
       </AnimatePresence>
     </>
   );
 }
 
-// Latihan: kotak hijau bila benar, merah bila salah. Simulasi: hasil disembunyikan, hanya "sudah dikerjakan".
-function kelasJawab(x, jwb, sim) {
-  if (!jwb) return "";
-  if (sim) return " done";
-  const benar = x.bagian === "TKP" ? x.poin?.[jwb] === 5 : jwb === x.kunci;
-  return benar ? " bn" : " sl";
-}
-function DaftarSoal({ list, S, sim, onClose, onPilih }) {
+function DaftarSoal({ list, S, onClose, onPilih }) {
   const cur = useRef(null);
   useEffect(() => { cur.current?.scrollIntoView({ block: "center" }); }, []);
   return (
-    <Modal onClose={onClose} kelas="putih">
-      <div className="row between"><h3>Daftar Soal</h3><button className="link" aria-label="Tutup" onClick={onClose}><Icon n="x" /></button></div>
+    <Modal onClose={onClose}>
+      <div className="row between"><h3>Daftar soal</h3><button className="link" aria-label="Tutup" onClick={onClose}><Icon n="x" /></button></div>
       <div className="qgrid">
         {list.map((x, i) => (
           <motion.button key={x.id} ref={i === S.idx ? cur : null} initial={{ opacity: 0, scale: 0.8 }} animate={{ opacity: 1, scale: 1 }} transition={{ delay: Math.min(i, 24) * 0.012, duration: 0.2 }}
-            className={`qn${kelasJawab(x, S.answers[x.id], sim)}${S.doubt[x.id] ? " ragu" : ""}${i === S.idx ? " cur" : ""}`} onClick={() => onPilih(i)}>
+            className={`qn${S.answers[x.id] ? " done" : ""}${S.doubt[x.id] ? " ragu" : ""}${i === S.idx ? " cur" : ""}`} onClick={() => onPilih(i)}>
             {i + 1}{S.answers[x.id] && <i>{S.answers[x.id]}</i>}
           </motion.button>
         ))}
       </div>
-      <div className="legend">{sim ? <span><i className="d dk" />Sudah dikerjakan</span> : <><span><i className="d bn" />Benar</span><span><i className="d sl" />Salah</span></>}<span><i className="d dc" />Sedang dikerjakan</span><span><i className="d dr" />Ragu</span></div>
+      <div className="legend"><span><i className="d dk" />Sudah dikerjakan</span><span><i className="d dc" />Sedang dikerjakan</span><span><i className="d dr" />Ragu</span></div>
     </Modal>
   );
 }

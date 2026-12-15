@@ -28,6 +28,12 @@ export const RUTE = {
     desc: "Ringkasan informasi CPNS 2026: jadwal seleksi lengkap, daftar instansi pembuka formasi, syarat pendaftaran, kisi-kisi dan passing grade SKD.",
     index: true,
   },
+  ranking: {
+    path: "/peringkat",
+    title: "Peringkat Pengguna | Latihan CPNS",
+    desc: "Papan peringkat total skor latihan SKD CPNS dari seluruh pengguna.",
+    index: false,
+  },
   progress: {
     path: "/progres",
     title: "Progres Latihan | Latihan CPNS",

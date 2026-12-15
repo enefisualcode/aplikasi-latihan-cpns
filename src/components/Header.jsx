@@ -8,9 +8,9 @@ import Brand from "./Brand.jsx";
 import Modal from "./Modal.jsx";
 import { pathDariView } from "../lib/rute.js";
 
-import { Home, ClipboardCheck, Info, Pencil, LineChart, History } from "lucide-react";
+import { Home, ClipboardCheck, Info, Pencil, LineChart, History, Trophy } from "lucide-react";
 
-const LINKS = [["home", "Home", Home], ["tryout", "Try Out", ClipboardCheck], ["info", "Informasi CPNS", Info], ["dashboard", "Latihan", Pencil], ["progress", "Progres", LineChart], ["history", "Riwayat", History]];
+const LINKS = [["home", "Home", Home], ["tryout", "Try Out", ClipboardCheck], ["info", "Informasi CPNS", Info], ["dashboard", "Latihan", Pencil], ["progress", "Progres", LineChart], ["history", "Riwayat", History], ["ranking", "Peringkat", Trophy]];
 
 export default function Header() {
   const { view, S, go, resumeSaved, dropSaved } = useApp();
