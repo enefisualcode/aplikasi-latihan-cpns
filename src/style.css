@@ -291,6 +291,10 @@ header .bell .dot{position:absolute;top:9px;right:10px;width:8px;height:8px;bord
 .gambar-soal{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 21px}
 .gambar-soal img{max-width:100%;max-height:380px;background:#fff;border-radius:var(--r-k);padding:6px}
 .pembahasan .gambar-soal{margin:14px 0 0}
+.kepala-pembahasan{margin-bottom:10px}
+.tab-pembahasan{display:flex;gap:6px;padding:5px;margin:0 0 14px;background:var(--sunk);border-radius:var(--r-c)}
+.tab-pembahasan button{flex:1;padding:8px 10px;font-size:14px;border-color:transparent;background:transparent;color:#ffffffb3}
+.tab-pembahasan button.on{background:var(--pri);color:var(--on-pri);border-color:var(--pri)}
 .video-pembahasan{margin:16px auto 0;width:100%;max-width:360px;aspect-ratio:9/16;border-radius:var(--r-c);overflow:hidden;background:#000}
 .video-pembahasan iframe{width:100%;height:100%;border:0;display:block}
 .gambar-opsi{max-width:100%;max-height:150px;background:#fff;border-radius:8px;padding:4px}

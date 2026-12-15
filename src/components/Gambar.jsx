@@ -1,4 +1,6 @@
-import { Fragment } from "react";
+import { Fragment, useState } from "react";
+import Icon from "./Icon.jsx";
+import { paragraf } from "../lib/helpers.js";
 import Teks from "./Teks.jsx";
 import { rapikan } from "../lib/helpers.js";
 // Gambar pada soal: di bawah teks soal, di dalam opsi, atau di bawah pembahasan.
@@ -29,6 +31,27 @@ export function VideoPembahasan({ url }) {
         allow="accelerometer; encrypted-media; picture-in-picture; fullscreen"
         allowFullScreen
       />
+    </div>
+  );
+}
+
+// Kotak pembahasan. Bila soal punya video_pembahasan, tampil dua tab: "Pembahasan Soal" dan "Video Pembahasan".
+export function PembahasanSoal({ q, rm, kepala }) {
+  const [tab, setTab] = useState("teks");
+  const ada = !!(q.video_pembahasan && idYoutube(q.video_pembahasan));
+  const teks = (
+    <><Teks rumus={rm}>{rapikan(paragraf(q.pembahasan))}</Teks><GambarSoal list={q.gambar_pembahasan} alt="Gambar pembahasan" /></>
+  );
+  const atas = kepala ? <div className="kepala-pembahasan">{kepala}</div> : null;
+  if (!ada) return <div className="pembahasan">{atas}{teks}</div>;
+  return (
+    <div className="pembahasan">
+      {atas}
+      <div className="tab-pembahasan" role="tablist">
+        <button role="tab" aria-selected={tab === "teks"} className={tab === "teks" ? "on" : ""} onClick={() => setTab("teks")}><Icon n="book" /> Pembahasan Soal</button>
+        <button role="tab" aria-selected={tab === "video"} className={tab === "video" ? "on" : ""} onClick={() => setTab("video")}><Icon n="play" /> Video Pembahasan</button>
+      </div>
+      {tab === "teks" ? teks : <VideoPembahasan url={q.video_pembahasan} />}
     </div>
   );
 }
