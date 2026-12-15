@@ -11,10 +11,26 @@ export function GambarSoal({ list, alt = "Gambar soal" }) {
   );
 }
 
-// Tautan video pembahasan (YouTube Shorts), hanya tampil bila soal punya video_pembahasan.
+// Video pembahasan (YouTube Shorts) disematkan langsung di bawah pembahasan, rasio 9:16.
+// Hanya tampil bila soal punya video_pembahasan. Mendukung tautan shorts/watch/youtu.be.
+function idYoutube(url) {
+  const m = String(url).match(/(?:shorts\/|youtu\.be\/|[?&]v=|embed\/)([\w-]{11})/);
+  return m ? m[1] : null;
+}
 export function VideoPembahasan({ url }) {
-  if (!url) return null;
-  return <a className="video-pembahasan" href={url} target="_blank" rel="noopener noreferrer">▶ Tonton video pembahasan</a>;
+  const id = url ? idYoutube(url) : null;
+  if (!id) return null;
+  return (
+    <div className="video-pembahasan">
+      <iframe
+        src={`https://www.youtube-nocookie.com/embed/${id}?rel=0&playsinline=1`}
+        title="Video pembahasan"
+        loading="lazy"
+        allow="accelerometer; encrypted-media; picture-in-picture; fullscreen"
+        allowFullScreen
+      />
+    </div>
+  );
 }
 
 export function GambarOpsi({ src, huruf }) {
