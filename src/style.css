@@ -366,3 +366,18 @@ header .akun-btn{max-width:150px;padding:8px 13px;font-size:14px;white-space:now
 .qtools button:hover{background:var(--pri-soft)}
 .qtools .ragu-btn.on{background:var(--pri);color:var(--on-pri)}
 .tab-pembahasan button{border-radius:var(--r-c)}
+
+/* Daftar soal: kartu putih, kotak besar; hijau = benar, merah = salah (mode latihan) */
+.modal .card.putih{background:#fff;color:#1b2559;border-radius:24px;padding:24px}
+.putih h3{color:#1b2559;font-size:22px;margin:0}
+.putih .link{color:#6b7280}
+.putih .qgrid{gap:12px;margin:20px 0 14px}
+.putih .qn{background:#eef0f7;border:1px solid #d9deef;color:#1b2559;font-size:24px;padding:16px 0;border-radius:10px}
+.putih .qn i{top:5px;right:9px;font-size:12px}
+.putih .qn.done{background:var(--pri);border-color:var(--pri);color:var(--on-pri)}
+.putih .qn.bn{background:#12b34a;border-color:#12b34a;color:#fff}
+.putih .qn.sl{background:#f0453a;border-color:#f0453a;color:#fff}
+.putih .qn.ragu{box-shadow:inset 0 0 0 3px var(--pri)}
+.putih .qn.cur{box-shadow:0 0 0 3px var(--bg)}
+.putih .legend{color:#4b5563}
+.d.bn{background:#12b34a}.d.sl{background:#f0453a}
