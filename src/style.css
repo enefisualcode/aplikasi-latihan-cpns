@@ -469,3 +469,4 @@ select.rv-pilih{appearance:none;-webkit-appearance:none}
 .hs-tabel th:first-child{border-radius:8px 0 0 8px}.hs-tabel th:last-child{border-radius:0 8px 8px 0}
 .hs-tabel td{font-size:13px}
 .rv-hasil .hs-tabel td:nth-child(2){min-width:110px}
+.artikel-sec{padding:21px 0 0}.artikel-sec>h2{margin:0;padding:0 21px}.artikel-sec .info-body p{margin:8px 0}.artikel .h4{margin:13px 0 4px;color:var(--pri);font-size:16px}.artikel>.card{margin-bottom:14px}

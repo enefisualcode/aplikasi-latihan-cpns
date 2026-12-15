@@ -17,10 +17,11 @@ import History from "./pages/History.jsx";
 import Progress from "./pages/Progress.jsx";
 import Ranking from "./pages/Ranking.jsx";
 import InfoCpns from "./pages/InfoCpns.jsx";
+import Artikel from "./pages/Artikel.jsx";
 import { RUTE, SITUS, viewDariPath } from "./lib/rute.js";
 
 // Halaman ini tidak butuh bank soal, jadi kontennya tidak menunggu unduhan JSON (lebih cepat tampil & terbaca mesin pencari).
-const TANPA_BANK = new Set(["home", "info", "ranking"]);
+const TANPA_BANK = new Set(["home", "info", "ranking", "passing", "kisi"]);
 
 function setMeta(sel, attr, nilai) {
   let el = document.head.querySelector(sel);
@@ -33,7 +34,7 @@ function setMeta(sel, attr, nilai) {
   el.setAttribute(attr, nilai);
 }
 
-const LEBAR = { home: "full", tryout: "wide", dashboard: "wide", quiz: "", history: "", progress: "", ranking: "", info: "wide" };
+const LEBAR = { home: "full", tryout: "wide", dashboard: "wide", quiz: "", history: "", progress: "", ranking: "", info: "wide", passing: "wide", kisi: "wide" };
 
 export default function App() {
   const [byId, setById] = useState(null);
@@ -117,6 +118,7 @@ export default function App() {
   else if (view === "dashboard") halaman = <Latihan />;
   else if (view === "history") halaman = <History />;
   else if (view === "progress") halaman = <Progress />;
+  else if (view === "passing" || view === "kisi") halaman = <Artikel kunci={view} />;
   else if (view === "ranking") halaman = <Ranking />;
   else if (view === "info") halaman = <InfoCpns />;
   else if (view === "quiz" && S) {

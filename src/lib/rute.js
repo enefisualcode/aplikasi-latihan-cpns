@@ -28,6 +28,18 @@ export const RUTE = {
     desc: "Ringkasan informasi CPNS 2026: jadwal seleksi lengkap, daftar instansi pembuka formasi, syarat pendaftaran, kisi-kisi dan passing grade SKD.",
     index: true,
   },
+  passing: {
+    path: "/passing-grade-skd-cpns-2026",
+    title: "Passing Grade SKD CPNS 2026: Nilai Ambang Batas TWK, TIU, TKP",
+    desc: "Passing grade SKD CPNS 2026: TWK 65, TIU 80, TKP 166 untuk kebutuhan umum, ambang batas kebutuhan khusus, cara menghitung skor, dan target nilai aman.",
+    index: true,
+  },
+  kisi: {
+    path: "/kisi-kisi-skd-cpns-2026",
+    title: "Kisi-kisi SKD CPNS 2026: Materi TWK, TIU, TKP Lengkap",
+    desc: "Kisi-kisi SKD CPNS 2026 lengkap: struktur 110 soal, materi TWK, TIU, TKP, penilaian, dan cara belajarnya.",
+    index: true,
+  },
   ranking: {
     path: "/peringkat",
     title: "Peringkat Pengguna | Latihan CPNS",
@@ -55,6 +67,8 @@ RUTE.tryout.h1 = "Try Out SKD CPNS 2026 Online";
 RUTE.tryout.isi = "Simulasi SKD CPNS 110 soal: 30 soal TWK, 35 soal TIU, dan 45 soal TKP dengan waktu 100 menit seperti tes CAT BKN. Skor dan pembahasan tampil langsung setelah selesai.";
 RUTE.dashboard.h1 = "Latihan Soal TWK, TIU, dan TKP";
 RUTE.dashboard.isi = "Pilih sub tes yang ingin diperkuat, atur jumlah soal dan waktu pengerjaan, lalu pelajari pembahasan tiap soal.";
+RUTE.passing.h1 = "Passing Grade SKD CPNS 2026";
+RUTE.kisi.h1 = "Kisi-kisi SKD CPNS 2026";
 RUTE.info.h1 = "Informasi CPNS 2026";
 RUTE.info.isi = "Jadwal seleksi CPNS 2026, daftar instansi pembuka formasi, syarat pendaftaran, kisi-kisi SKD, dan nilai ambang batas (passing grade) SKD.";
 

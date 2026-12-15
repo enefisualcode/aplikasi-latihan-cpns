@@ -2,6 +2,7 @@ import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 import { cpSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { RUTE, SITUS, FAQ, NAMA_SITUS } from "./src/lib/rute.js";
+import { HALAMAN, htmlKonten } from "./src/data/konten.js";
 
 // Bank soal tetap di folder data/ (dipakai skrip Python); di sini hanya disajikan dan disalin ke dist/.
 const FILES = ["bank_skd_5paket.json", "bank_sisa_latihan.json", "bank_paket6.json", "bank_paket7.json", "bank_paket8.json", "bank_paket9.json", "bank_paket10.json", "bank_paket11.json"];
@@ -31,11 +32,15 @@ const seo = () => ({
     const dasar = readFileSync("dist/index.html", "utf8");
     const home = RUTE.home;
     const hero = '<link rel="preload" as="image" href="/img/hero-wanita-2.webp" type="image/webp" fetchpriority="high">';
-    const nav = '<nav><a href="/">Beranda</a> · <a href="/tryout">Try out SKD</a> · <a href="/latihan">Latihan per sub tes</a> · <a href="/informasi-cpns">Informasi CPNS 2026</a></nav>';
-    for (const r of Object.values(RUTE)) {
+    const nav = '<nav><a href="/">Beranda</a> · <a href="/tryout">Try out SKD</a> · <a href="/latihan">Latihan per sub tes</a> · <a href="/informasi-cpns">Informasi CPNS 2026</a> · <a href="/passing-grade-skd-cpns-2026">Passing grade SKD</a> · <a href="/kisi-kisi-skd-cpns-2026">Kisi-kisi SKD</a></nav>';
+    for (const [kunci, r] of Object.entries(RUTE)) {
       const url = SITUS + r.path;
-      const isiRoot = r.h1 ? `<div id="root"><main><h1>${esc(r.h1)}</h1><p>${esc(r.isi)}</p>${nav}${r === home ? `<h2>Pertanyaan yang sering diajukan</h2>${FAQ.map(([q, a]) => `<h3>${esc(q)}</h3><p>${esc(a)}</p>`).join("")}` : ""}</main></div>` : null;
-      const ld = r === home
+      const isiRoot = HALAMAN[kunci] ? `<div id="root"><main>${htmlKonten(HALAMAN[kunci])}${nav}</main></div>` : r.h1 ? `<div id="root"><main><h1>${esc(r.h1)}</h1><p>${esc(r.isi)}</p>${nav}${r === home ? `<h2>Pertanyaan yang sering diajukan</h2>${FAQ.map(([q, a]) => `<h3>${esc(q)}</h3><p>${esc(a)}</p>`).join("")}` : ""}</main></div>` : null;
+      const crumb = { "@type": "BreadcrumbList", itemListElement: [
+        { "@type": "ListItem", position: 1, name: NAMA_SITUS, item: SITUS + "/" },
+        { "@type": "ListItem", position: 2, name: r.h1, item: url }] };
+      const faqLd = (f) => ({ "@type": "FAQPage", mainEntity: f.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) });
+      const ld = HALAMAN[kunci] ? jsonLd({ "@context": "https://schema.org", "@graph": [crumb, faqLd(HALAMAN[kunci].faq)] }) : r === home
         ? jsonLd({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: FAQ.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) })
         : r.index ? jsonLd({ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
             { "@type": "ListItem", position: 1, name: NAMA_SITUS, item: SITUS + "/" },
@@ -53,7 +58,7 @@ const seo = () => ({
       writeFileSync(r === home ? "dist/index.html" : `dist${r.path}.html`, html);
     }
     const tgl = new Date().toISOString().slice(0, 10);
-    const prio = { home: "1.0", tryout: "0.9", dashboard: "0.8", info: "0.8" };
+    const prio = { home: "1.0", tryout: "0.9", passing: "0.9", kisi: "0.9", dashboard: "0.8", info: "0.8" };
     const urls = Object.entries(RUTE).filter(([, r]) => r.index)
       .map(([k, r]) => `  <url><loc>${SITUS}${r.path}</loc><lastmod>${tgl}</lastmod><priority>${prio[k] || "0.5"}</priority></url>`).join("\n");
     writeFileSync("dist/sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`);

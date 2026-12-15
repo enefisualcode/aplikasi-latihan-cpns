@@ -10,7 +10,7 @@ export default function Footer() {
       <div className="foot-in">
         <div className="brand"><Brand size={28} /></div>
         <p>Latihan mandiri Seleksi Kompetensi Dasar (TWK, TIU, TKP). Tidak berafiliasi dengan BKN, dan hasil latihan tidak menjamin kelulusan.</p>
-        <nav aria-label="Pintasan">{l("tryout", "Try Out")}{l("info", "Informasi CPNS")}{l("dashboard", "Latihan")}{l("progress", "Progres")}{l("history", "Riwayat")}</nav>
+        <nav aria-label="Pintasan">{l("tryout", "Try Out")}{l("info", "Informasi CPNS")}{l("passing", "Passing Grade")}{l("kisi", "Kisi-kisi SKD")}{l("dashboard", "Latihan")}{l("progress", "Progres")}{l("history", "Riwayat")}</nav>
         <small>© {new Date().getFullYear()} Latihan CPNS</small>
       </div>
     </footer>
