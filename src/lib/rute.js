@@ -40,6 +40,30 @@ export const RUTE = {
     desc: "Kisi-kisi SKD CPNS 2026 lengkap: struktur 110 soal, materi TWK, TIU, TKP, penilaian, dan cara belajarnya.",
     index: true,
   },
+  twk: {
+    path: "/contoh-soal-twk-cpns",
+    title: "Contoh Soal TWK CPNS 2026 dan Pembahasannya | Latihan CPNS",
+    desc: "Contoh soal TWK CPNS 2026 lengkap dengan kunci jawaban dan pembahasan, serta cara mengerjakan soal Tes Wawasan Kebangsaan.",
+    index: true,
+  },
+  tiu: {
+    path: "/contoh-soal-tiu-cpns",
+    title: "Contoh Soal TIU CPNS 2026 dan Pembahasannya | Latihan CPNS",
+    desc: "Contoh soal TIU CPNS 2026: verbal, silogisme, dan hitungan dengan pembahasan, serta strategi mengerjakan Tes Intelegensia Umum.",
+    index: true,
+  },
+  tkp: {
+    path: "/contoh-soal-tkp-cpns",
+    title: "Contoh Soal TKP CPNS 2026 dan Pembahasannya | Latihan CPNS",
+    desc: "Contoh soal TKP CPNS 2026 dengan poin tiap jawaban dan pembahasan, serta cara mendapat skor tinggi di Tes Karakteristik Pribadi.",
+    index: true,
+  },
+  tips: {
+    path: "/tips-lulus-skd-cpns",
+    title: "Tips Lulus SKD CPNS 2026: Strategi Belajar dan Mengerjakan Soal",
+    desc: "Tips lulus SKD CPNS 2026: target nilai, strategi 110 soal dalam 100 menit, jadwal belajar, dan cara membaca hasil try out.",
+    index: true,
+  },
   ranking: {
     path: "/peringkat",
     title: "Peringkat Pengguna | Latihan CPNS",
@@ -69,6 +93,10 @@ RUTE.dashboard.h1 = "Latihan Soal TWK, TIU, dan TKP";
 RUTE.dashboard.isi = "Pilih sub tes yang ingin diperkuat, atur jumlah soal dan waktu pengerjaan, lalu pelajari pembahasan tiap soal.";
 RUTE.passing.h1 = "Passing Grade SKD CPNS 2026";
 RUTE.kisi.h1 = "Kisi-kisi SKD CPNS 2026";
+RUTE.twk.h1 = "Contoh Soal TWK CPNS 2026";
+RUTE.tiu.h1 = "Contoh Soal TIU CPNS 2026";
+RUTE.tkp.h1 = "Contoh Soal TKP CPNS 2026";
+RUTE.tips.h1 = "Tips Lulus SKD CPNS 2026";
 RUTE.info.h1 = "Informasi CPNS 2026";
 RUTE.info.isi = "Jadwal seleksi CPNS 2026, daftar instansi pembuka formasi, syarat pendaftaran, kisi-kisi SKD, dan nilai ambang batas (passing grade) SKD.";
 

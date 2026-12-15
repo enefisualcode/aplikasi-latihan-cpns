@@ -3,7 +3,8 @@ import { useApp } from "../lib/context.js";
 import Icon from "../components/Icon.jsx";
 import { CONFIG } from "../../config.js";
 import { TOTAL_SOAL } from "../lib/helpers.js";
-import { FAQ } from "../lib/rute.js";
+import { FAQ, pathDariView } from "../lib/rute.js";
+import { HALAMAN } from "../data/konten.js";
 
 const FITUR = [
   ["clock", "Simulasi penuh seperti tes CPNS", "110 soal dengan timer 100 menit, lengkap dengan daftar nomor soal dan tombol ragu-ragu."],
@@ -65,6 +66,10 @@ export default function Landing() {
           <p>Jadwal seleksi, daftar instansi, dan kisi-kisi SKD terbaru dalam satu halaman.</p>
         </div>
         <button className="cta" onClick={() => go("info")}>Lihat informasi <Icon n="arrow" /></button>
+      </section>
+      <section className="panduan" aria-labelledby="panduan-j">
+        <h2 id="panduan-j">Panduan SKD CPNS 2026</h2>
+        <ul>{Object.keys(HALAMAN).map((v) => <li key={v}><a href={pathDariView(v)} onClick={(e) => { e.preventDefault(); go(v); }}>{HALAMAN[v].h1}</a></li>)}</ul>
       </section>
       <section className="fitur">
         <motion.h2 initial={{ opacity: 0, y: 18 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, margin: "-60px" }} transition={{ duration: 0.5, ease }}>Kelebihan Latihan CPNS</motion.h2>

@@ -10,7 +10,7 @@ const Para = ({ items }) => (items || []).map((t) => <p key={t}>{t}</p>);
 export default function Artikel({ kunci }) {
   const { go } = useApp();
   const k = HALAMAN[kunci];
-  const lain = Object.keys(HALAMAN).find((v) => v !== kunci);
+  const lain = Object.keys(HALAMAN).filter((v) => v !== kunci);
   return (
     <article className="artikel">
       <motion.div className="card info-head" initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }}>
@@ -22,6 +22,14 @@ export default function Artikel({ kunci }) {
           <h2 className="h3">{b.judul}</h2>
           <div className="info-body">
             <Para items={b.paragraf} />
+            {b.soal && b.soal.map((q, i) => (
+              <div key={i} className="contoh-soal">
+                <h3 className="h4">Soal {i + 1}</h3>
+                <p>{q.teks}</p>
+                <ol type="A">{Object.entries(q.opsi).map(([o, t]) => <li key={o}>{t}{q.poin ? <i> ({q.poin[o]} poin)</i> : null}</li>)}</ol>
+                <p><b>Jawaban: {q.kunci}.</b> {q.bahas}</p>
+              </div>
+            ))}
             {b.tabel && (
               <table className="info-tbl">
                 <thead><tr>{b.tabel.kepala.map((c) => <th key={c}>{c}</th>)}</tr></thead>
@@ -41,8 +49,11 @@ export default function Artikel({ kunci }) {
       </section>
       <div className="row">
         <button className="pri" onClick={() => go("tryout")}>Coba try out SKD gratis <Icon n="arrow" /></button>
-        <a href={pathDariView(lain)} onClick={(e) => { e.preventDefault(); go(lain); }}>{HALAMAN[lain].h1}</a>
       </div>
+      <nav className="baca-juga" aria-label="Baca juga">
+        <h2 className="h4">Baca juga</h2>
+        <ul>{lain.map((v) => <li key={v}><a href={pathDariView(v)} onClick={(e) => { e.preventDefault(); go(v); }}>{HALAMAN[v].h1}</a></li>)}</ul>
+      </nav>
     </article>
   );
 }
