@@ -1,4 +1,4 @@
-import { GambarSoal, GambarOpsi, SoalTeks } from "../components/Gambar.jsx";
+import { GambarSoal, GambarOpsi, SoalTeks, VideoPembahasan } from "../components/Gambar.jsx";
 import { useEffect, useRef, useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
 import { useApp } from "../lib/context.js";
@@ -125,7 +125,7 @@ function QuizIsi() {
                   : pilih === q.kunci ? <b className="pass">Benar</b> : <><b className="fail">Salah</b> · kunci: {q.kunci}</>}
                 {q.bagian === "TKP" && <> (poin terbaik: {HURUF.find((h) => q.poin[h] === 5)})</>}
                 <br /><Teks rumus={rm}>{rapikan(paragraf(q.pembahasan))}</Teks>
-                <GambarSoal list={q.gambar_pembahasan} alt="Gambar pembahasan" />
+                <GambarSoal list={q.gambar_pembahasan} alt="Gambar pembahasan" /><VideoPembahasan url={q.video_pembahasan} />
               </motion.div>
             )}
           </AnimatePresence>

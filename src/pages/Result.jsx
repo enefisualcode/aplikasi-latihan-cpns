@@ -1,4 +1,4 @@
-import { GambarSoal, GambarOpsi, SoalTeks } from "../components/Gambar.jsx";
+import { GambarSoal, GambarOpsi, SoalTeks, VideoPembahasan } from "../components/Gambar.jsx";
 import { useState } from "react";
 import { motion } from "motion/react";
 import { CONFIG, BAGIAN } from "../../config.js";
@@ -76,7 +76,7 @@ function ResultIsi() {
                 </div>
               ))}
               {!p && <p className="fail">Tidak dijawab</p>}
-              <div className="pembahasan"><Teks rumus={rm}>{rapikan(paragraf(q.pembahasan))}</Teks><GambarSoal list={q.gambar_pembahasan} alt="Gambar pembahasan" /></div>
+              <div className="pembahasan"><Teks rumus={rm}>{rapikan(paragraf(q.pembahasan))}</Teks><GambarSoal list={q.gambar_pembahasan} alt="Gambar pembahasan" /><VideoPembahasan url={q.video_pembahasan} /></div>
               <button onClick={() => report(q.id)}><Icon n="flag" /> Laporkan</button>
             </motion.div>
           );

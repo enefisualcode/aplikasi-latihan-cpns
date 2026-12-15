@@ -11,6 +11,12 @@ export function GambarSoal({ list, alt = "Gambar soal" }) {
   );
 }
 
+// Tautan video pembahasan (YouTube Shorts), hanya tampil bila soal punya video_pembahasan.
+export function VideoPembahasan({ url }) {
+  if (!url) return null;
+  return <a className="video-pembahasan" href={url} target="_blank" rel="noopener noreferrer">▶ Tonton video pembahasan</a>;
+}
+
 export function GambarOpsi({ src, huruf }) {
   return src ? <img className="gambar-opsi" src={src} alt={`Gambar pilihan ${huruf}`} loading="lazy" /> : null;
 }
