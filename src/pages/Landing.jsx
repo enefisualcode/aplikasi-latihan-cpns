@@ -3,6 +3,7 @@ import { useApp } from "../lib/context.js";
 import Icon from "../components/Icon.jsx";
 import { CONFIG } from "../../config.js";
 import { TOTAL_SOAL } from "../lib/helpers.js";
+import { FAQ } from "../lib/rute.js";
 
 const FITUR = [
   ["clock", "Simulasi penuh seperti tes CPNS", "110 soal dengan timer 100 menit, lengkap dengan daftar nomor soal dan tombol ragu-ragu."],
@@ -75,6 +76,15 @@ export default function Landing() {
             </motion.li>
           ))}
         </motion.ul>
+      </section>
+      <section className="faq" aria-labelledby="faq-j">
+        <h2 id="faq-j">Pertanyaan yang sering diajukan</h2>
+        {FAQ.map(([q, a]) => (
+          <details key={q} className="card info-sec">
+            <summary><h3>{q}</h3></summary>
+            <div className="info-body"><p>{a}</p></div>
+          </details>
+        ))}
       </section>
     </>
   );

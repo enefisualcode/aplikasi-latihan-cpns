@@ -48,6 +48,26 @@ export const RUTE = {
   },
 };
 
+// Teks yang ikut dicetak ke HTML tiap halaman saat build (terbaca mesin pencari tanpa JavaScript).
+RUTE.home.h1 = "Latihan Tes CPNS 2026 Gratis";
+RUTE.home.isi = "Latihan soal CPNS online gratis dengan try out SKD 110 soal (TWK, TIU, TKP), timer CAT 100 menit, pembahasan di setiap soal, dan skor sesuai passing grade SKD.";
+RUTE.tryout.h1 = "Try Out SKD CPNS 2026 Online";
+RUTE.tryout.isi = "Simulasi SKD CPNS 110 soal: 30 soal TWK, 35 soal TIU, dan 45 soal TKP dengan waktu 100 menit seperti tes CAT BKN. Skor dan pembahasan tampil langsung setelah selesai.";
+RUTE.dashboard.h1 = "Latihan Soal TWK, TIU, dan TKP";
+RUTE.dashboard.isi = "Pilih sub tes yang ingin diperkuat, atur jumlah soal dan waktu pengerjaan, lalu pelajari pembahasan tiap soal.";
+RUTE.info.h1 = "Informasi CPNS 2026";
+RUTE.info.isi = "Jadwal seleksi CPNS 2026, daftar instansi pembuka formasi, syarat pendaftaran, kisi-kisi SKD, dan nilai ambang batas (passing grade) SKD.";
+
+// Pertanyaan umum: tampil di beranda dan dipakai sebagai data terstruktur FAQPage.
+export const FAQ = [
+  ["Apakah latihan soal CPNS di sini gratis?", "Ya. Semua try out dan latihan per sub tes bisa dipakai gratis, tanpa fitur terkunci. Akun hanya perlu jika ingin menyimpan riwayat dan progres lintas perangkat."],
+  ["Berapa jumlah soal dan waktu SKD CPNS?", "SKD terdiri dari 110 soal: 30 soal TWK, 35 soal TIU, dan 45 soal TKP, dikerjakan dalam 100 menit. Try out di sini mengikuti struktur yang sama."],
+  ["Berapa passing grade SKD CPNS 2026?", "Untuk kebutuhan umum, nilai ambang batas SKD adalah TWK 65, TIU 80, dan TKP 166. Ketiganya harus terpenuhi. Ambang batas untuk kebutuhan khusus ada di halaman Informasi CPNS."],
+  ["Apa itu TWK, TIU, dan TKP?", "TWK adalah Tes Wawasan Kebangsaan, TIU adalah Tes Intelegensia Umum, dan TKP adalah Tes Karakteristik Pribadi. Ketiganya membentuk Seleksi Kompetensi Dasar (SKD)."],
+  ["Apakah ada pembahasan soal?", "Ada. Setiap soal dilengkapi pembahasan yang bisa dibuka setelah menjawab atau setelah try out selesai."],
+  ["Apakah situs ini resmi dari BKN?", "Bukan. Latihan CPNS adalah platform latihan mandiri dan tidak berafiliasi dengan BKN. Pendaftaran dan pengumuman resmi tetap lewat portal SSCASN."],
+];
+
 const normal = (p) => (p.length > 1 ? p.replace(/\/+$/, "") : p);
 export const viewDariPath = (p) => Object.keys(RUTE).find((v) => RUTE[v].path === normal(p)) || "home";
 export const pathDariView = (v) => RUTE[v]?.path || "/";
