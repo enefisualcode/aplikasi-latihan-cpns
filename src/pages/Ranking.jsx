@@ -26,7 +26,7 @@ export default function Ranking() {
   return (
     <>
       <h1 className="h2">Peringkat</h1>
-      <p className="muted">Diurutkan dari total skor (XP) latihan: soal benar TWK/TIU bernilai 10, TKP poin × 2.</p>
+      <p className="muted">Diurutkan dari nilai tes: skor total terbaik dari simulasi SKD penuh (maks. 550).</p>
       {!aktif ? <div className="card muted">Peringkat memerlukan akun dan belum tersedia di versi ini.</div>
         : loading ? <p className="muted">Memuat…</p>
         : !user ? (
@@ -41,16 +41,16 @@ export default function Ranking() {
             {saya && (
               <div className="card rk-saya">
                 <span className="eyebrow">Peringkat Anda</span>
-                <b>#{saya.peringkat}</b><span className="muted">{saya.xp.toLocaleString("id-ID")} XP</span>
+                <b>#{saya.peringkat}</b><span className="muted">{saya.skor.toLocaleString("id-ID")} poin</span>
               </div>
             )}
-            {!saya && <div className="card muted">Kerjakan soal dulu agar Anda masuk papan peringkat.</div>}
+            {!saya && <div className="card muted">Selesaikan satu simulasi SKD penuh agar Anda masuk papan peringkat.</div>}
             <div className="card rk-list">
               {baris.length ? baris.map((b, i) => (
                 <motion.div key={`${b.peringkat}-${i}`} className={`rk-row${b.saya ? " saya" : ""}`} initial={{ opacity: 0, x: -10 }} animate={{ opacity: 1, x: 0 }} transition={{ delay: Math.min(i, 14) * 0.03, duration: 0.3, ease }}>
                   <span className="rk-no">{MEDALI[b.peringkat] ?? b.peringkat}</span>
                   <span className="rk-nama">{b.nama}{b.saya && " (Anda)"}</span>
-                  <b className="rk-xp">{b.xp.toLocaleString("id-ID")}</b>
+                  <b className="rk-xp">{b.skor.toLocaleString("id-ID")}</b>
                 </motion.div>
               )) : <p className="muted">Belum ada pengguna di papan peringkat.</p>}
             </div>
