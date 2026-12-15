@@ -58,7 +58,7 @@ const seo = () => ({
       writeFileSync(r === home ? "dist/index.html" : `dist${r.path}.html`, html);
     }
     const tgl = new Date().toISOString().slice(0, 10);
-    const prio = { home: "1.0", tryout: "0.9", passing: "0.9", kisi: "0.9", twk: "0.8", tiu: "0.8", tkp: "0.8", tips: "0.8", dashboard: "0.8", info: "0.8" };
+    const prio = { home: "1.0", tryout: "0.9", passing: "0.9", kisi: "0.9", jadwal: "0.9", instansi: "0.8", twk: "0.8", tiu: "0.8", tkp: "0.8", tips: "0.8", dashboard: "0.8", info: "0.8" };
     const urls = Object.entries(RUTE).filter(([, r]) => r.index)
       .map(([k, r]) => `  <url><loc>${SITUS}${r.path}</loc><lastmod>${tgl}</lastmod><priority>${prio[k] || "0.5"}</priority></url>`).join("\n");
     writeFileSync("dist/sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`);

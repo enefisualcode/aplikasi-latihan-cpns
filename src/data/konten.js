@@ -1,5 +1,5 @@
 // Halaman konten SEO per kata kunci. Dipakai komponen Artikel.jsx (tampilan) dan vite.config.js (HTML prerender).
-import { SKD, AMBANG } from "./infoCpns.js";
+import { SKD, AMBANG, JADWAL, INSTANSI, SYARAT } from "./infoCpns.js";
 
 const tabelStruktur = {
   kepala: ["Tes", "Jumlah soal", "Nilai maksimal", "Ambang batas"],
@@ -302,6 +302,36 @@ export const HALAMAN = {
     faq: [
       ["Berapa lama sebaiknya belajar sebelum SKD?", "Semakin panjang semakin baik, tetapi yang terpenting konsisten. Latihan harian ditambah try out mingguan lebih efektif daripada belajar sekaligus di akhir."],
       ["Bagian mana yang paling sulit dinaikkan?", "TIU biasanya paling menantang karena soal berhitung dibatasi waktu. TKP biasanya paling cepat dinaikkan lewat latihan pola jawaban."],
+    ],
+  },  jadwal: {
+    h1: "Jadwal Seleksi CPNS 2026 Lengkap",
+    intro: "Jadwal seleksi CPNS 2026 dari pengumuman hingga pengisian DRH NIP, berdasarkan jadwal seleksi CPNS TA 2026. Selalu cek pengumuman resmi di portal SSCASN karena jadwal dapat berubah.",
+    bagian: [
+      { judul: "Tanggal penting seleksi CPNS 2026",
+        daftar: ["Pendaftaran seleksi: 27 November sampai 21 Desember 2026.", "Pelaksanaan SKD CPNS: 2 sampai 21 Februari 2027.", "Pengumuman hasil SKD CPNS: 1 sampai 7 Maret 2027.", "Pelaksanaan SKB CPNS: 30 Maret sampai 6 April 2027.", "Pengumuman hasil akhir CPNS: 15 sampai 20 April 2027."] },
+      { judul: "Jadwal lengkap tahapan seleksi CPNS 2026",
+        tabel: { kepala: ["No", "Kegiatan", "Jadwal"], baris: JADWAL.map(([k, j], i) => [String(i + 1), k, j]) } },
+      { judul: "Cara memanfaatkan waktu menuju SKD",
+        paragraf: ["Jarak antara pendaftaran dan pelaksanaan SKD cukup panjang, jadi mulailah latihan sekarang. Kerjakan try out penuh 110 soal dengan timer 100 menit secara rutin, lalu pelajari pembahasan untuk soal yang salah."] },
+    ],
+    faq: [
+      ["Kapan pendaftaran CPNS 2026 ditutup?", "Pendaftaran seleksi berlangsung 27 November sampai 21 Desember 2026."],
+      ["Kapan pelaksanaan SKD CPNS 2026?", "SKD CPNS dilaksanakan 2 sampai 21 Februari 2027."],
+    ],
+  },
+  instansi: {
+    h1: "Daftar Instansi Pembuka Formasi CPNS 2026",
+    intro: "Daftar instansi yang membuka formasi CPNS 2026 menurut lampiran surat dinas BKN tanggal 24 November 2026, serta syarat umum pendaftaran.",
+    bagian: [
+      { judul: `Instansi pembuka formasi CPNS 2026 (${INSTANSI.length} instansi)`, daftar: INSTANSI,
+        paragraf2: ["Sumber: lampiran surat dinas BKN tanggal 24 November 2026. Pastikan formasi dan jabatan lewat portal SSCASN."] },
+      { judul: "Persyaratan umum pelamar CPNS 2026", daftar: SYARAT },
+      { judul: "Mulai persiapan SKD",
+        paragraf: ["Apa pun instansi yang Anda tuju, semua pelamar harus melewati SKD. Latih TWK, TIU, dan TKP lewat try out gratis dan cek apakah skor Anda memenuhi ambang batas."] },
+    ],
+    faq: [
+      ["Berapa instansi yang membuka CPNS 2026?", `Ada ${INSTANSI.length} instansi menurut lampiran surat dinas BKN tanggal 24 November 2026.`],
+      ["Di mana mendaftar CPNS 2026?", "Pendaftaran dilakukan lewat portal resmi SSCASN."],
     ],
   },
 };

@@ -64,6 +64,18 @@ export const RUTE = {
     desc: "Tips lulus SKD CPNS 2026: target nilai, strategi 110 soal dalam 100 menit, jadwal belajar, dan cara membaca hasil try out.",
     index: true,
   },
+  jadwal: {
+    path: "/jadwal-seleksi-cpns-2026",
+    title: "Jadwal Seleksi CPNS 2026 Lengkap: Pendaftaran, SKD, SKB",
+    desc: "Jadwal seleksi CPNS 2026 lengkap: pendaftaran sampai 21 Desember 2026, SKD 2 sampai 21 Februari 2027, SKB, dan pengumuman hasil akhir.",
+    index: true,
+  },
+  instansi: {
+    path: "/instansi-cpns-2026",
+    title: "Daftar Instansi Pembuka Formasi CPNS 2026 dan Syaratnya",
+    desc: "Daftar instansi pembuka formasi CPNS 2026 menurut surat dinas BKN, beserta persyaratan umum pelamar.",
+    index: true,
+  },
   ranking: {
     path: "/peringkat",
     title: "Peringkat Pengguna | Latihan CPNS",
@@ -97,6 +109,8 @@ RUTE.twk.h1 = "Contoh Soal TWK CPNS 2026";
 RUTE.tiu.h1 = "Contoh Soal TIU CPNS 2026";
 RUTE.tkp.h1 = "Contoh Soal TKP CPNS 2026";
 RUTE.tips.h1 = "Tips Lulus SKD CPNS 2026";
+RUTE.jadwal.h1 = "Jadwal Seleksi CPNS 2026";
+RUTE.instansi.h1 = "Instansi Pembuka Formasi CPNS 2026";
 RUTE.info.h1 = "Informasi CPNS 2026";
 RUTE.info.isi = "Jadwal seleksi CPNS 2026, daftar instansi pembuka formasi, syarat pendaftaran, kisi-kisi SKD, dan nilai ambang batas (passing grade) SKD.";
 

@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { Suspense, lazy, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { AnimatePresence, MotionConfig, motion } from "motion/react";
 import { loadBank } from "../js/questions.js";
 import { addReport } from "../js/storage.js";
@@ -9,20 +9,20 @@ import Header from "./components/Header.jsx";
 import Footer from "./components/Footer.jsx";
 import Modal from "./components/Modal.jsx";
 import Landing from "./pages/Landing.jsx";
-import Tryout from "./pages/Tryout.jsx";
-import Latihan from "./pages/Latihan.jsx";
-import Quiz from "./pages/Quiz.jsx";
-import Result from "./pages/Result.jsx";
-import History from "./pages/History.jsx";
-import Progress from "./pages/Progress.jsx";
-import Ranking from "./pages/Ranking.jsx";
-import InfoCpns from "./pages/InfoCpns.jsx";
+const Tryout = lazy(() => import("./pages/Tryout.jsx"));
+const Latihan = lazy(() => import("./pages/Latihan.jsx"));
+const Quiz = lazy(() => import("./pages/Quiz.jsx"));
+const Result = lazy(() => import("./pages/Result.jsx"));
+const History = lazy(() => import("./pages/History.jsx"));
+const Progress = lazy(() => import("./pages/Progress.jsx"));
+const Ranking = lazy(() => import("./pages/Ranking.jsx"));
+const InfoCpns = lazy(() => import("./pages/InfoCpns.jsx"));
 import { HALAMAN } from "./data/konten.js";
-import Artikel from "./pages/Artikel.jsx";
+const Artikel = lazy(() => import("./pages/Artikel.jsx"));
 import { RUTE, SITUS, viewDariPath } from "./lib/rute.js";
 
 // Halaman ini tidak butuh bank soal, jadi kontennya tidak menunggu unduhan JSON (lebih cepat tampil & terbaca mesin pencari).
-const TANPA_BANK = new Set(["home", "info", "ranking", "passing", "kisi", "twk", "tiu", "tkp", "tips"]);
+const TANPA_BANK = new Set(["home", "info", "ranking", "passing", "kisi", "twk", "tiu", "tkp", "tips", "jadwal", "instansi"]);
 
 function setMeta(sel, attr, nilai) {
   let el = document.head.querySelector(sel);
@@ -35,7 +35,7 @@ function setMeta(sel, attr, nilai) {
   el.setAttribute(attr, nilai);
 }
 
-const LEBAR = { home: "full", tryout: "wide", dashboard: "wide", quiz: "", history: "", progress: "", ranking: "", info: "wide", passing: "wide", kisi: "wide", twk: "wide", tiu: "wide", tkp: "wide", tips: "wide" };
+const LEBAR = { home: "full", tryout: "wide", dashboard: "wide", quiz: "", history: "", progress: "", ranking: "", info: "wide", passing: "wide", kisi: "wide", twk: "wide", tiu: "wide", tkp: "wide", tips: "wide", jadwal: "wide", instansi: "wide" };
 
 export default function App() {
   const [byId, setById] = useState(null);
@@ -134,7 +134,7 @@ export default function App() {
         <main className={lebar || undefined}>
           <AnimatePresence mode="wait" initial={false}>
             <motion.div key={kunci} initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -8 }} transition={{ duration: 0.24, ease: [0.2, 0.7, 0.2, 1] }}>
-              {halaman}
+              <Suspense fallback={<p className="muted">Memuat…</p>}>{halaman}</Suspense>
             </motion.div>
           </AnimatePresence>
         </main>
