@@ -14,6 +14,16 @@ const FITUR = [
   ["trend", "Progres dan riwayat tercatat", "Hasil setiap tes tersimpan di perangkat Anda, jadi perkembangan skor bisa dipantau."],
   ["unlock", "Gratis, tanpa fitur terkunci", "Semua fitur bisa dipakai tanpa biaya dan tanpa daftar akun."],
 ];
+const PANDUAN = {
+  passing: ["trend", "Nilai ambang batas TWK, TIU, dan TKP"],
+  kisi: ["layers", "Materi yang diujikan di setiap tes"],
+  twk: ["flag", "Contoh soal wawasan kebangsaan"],
+  tiu: ["grid", "Contoh soal verbal, numerik, dan figural"],
+  tkp: ["sliders", "Contoh soal karakteristik pribadi"],
+  tips: ["bookmark", "Strategi belajar dan saat ujian"],
+  jadwal: ["clock", "Tahapan seleksi dari awal hingga akhir"],
+  instansi: ["book", "Kementerian, lembaga, dan pemda"],
+};
 const CHIPS = [
   ["a", "clock", "linear-gradient(135deg,#2f6bff,#1d3fa6)", "Timer CAT", "100 menit real time"],
   ["b", "bookmark", "linear-gradient(135deg,#fbbf24,#f08a00)", "Pembahasan", "di setiap soal"],
@@ -69,7 +79,21 @@ export default function Landing() {
       </section>
       <section className="panduan" aria-labelledby="panduan-j">
         <h2 id="panduan-j">Panduan SKD CPNS 2026</h2>
-        <ul>{Object.keys(HALAMAN).map((v) => <li key={v}><a href={pathDariView(v)} onClick={(e) => { e.preventDefault(); go(v); }}>{HALAMAN[v].h1}</a></li>)}</ul>
+        <p className="panduan-sub">Materi, contoh soal, dan informasi penting untuk persiapan SKD.</p>
+        <ul>
+          {Object.keys(HALAMAN).map((v) => {
+            const [ikon, ket] = PANDUAN[v] || ["book", "Baca panduan"];
+            return (
+              <li key={v}>
+                <a href={pathDariView(v)} onClick={(e) => { e.preventDefault(); go(v); }}>
+                  <span className="fi"><Icon n={ikon} size={20} /></span>
+                  <span className="pt"><strong>{HALAMAN[v].h1}</strong><small>{ket}</small></span>
+                  <Icon n="right" size={18} />
+                </a>
+              </li>
+            );
+          })}
+        </ul>
       </section>
       <section className="fitur">
         <motion.h2 initial={{ opacity: 0, y: 18 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, margin: "-60px" }} transition={{ duration: 0.5, ease }}>Kelebihan Latihan CPNS</motion.h2>

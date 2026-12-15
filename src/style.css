@@ -471,4 +471,19 @@ select.rv-pilih{appearance:none;-webkit-appearance:none}
 .rv-hasil .hs-tabel td:nth-child(2){min-width:110px}
 .artikel-sec{padding:21px 0 0}.artikel-sec>h2{margin:0;padding:0 21px}.artikel-sec .info-body p{margin:8px 0}.artikel .h4{margin:13px 0 4px;color:var(--pri);font-size:16px}.artikel>.card{margin-bottom:14px}
 .contoh-soal{border-top:1px solid var(--line,#e3e8f2);padding:12px 0}.contoh-soal ol{margin:6px 0;padding-left:22px;display:grid;gap:4px;font-size:14px}.contoh-soal i{color:var(--ink2);font-size:12px}
-.baca-juga{margin:18px 0}.baca-juga ul,.panduan ul{margin:8px 0;padding-left:20px;display:grid;gap:6px}.panduan{margin:28px 0}
+.baca-juga{margin:18px 0}.baca-juga ul{margin:8px 0;padding-left:20px;display:grid;gap:6px}
+.panduan{max-width:987px;margin:0 auto;padding:34px 21px 0}
+.panduan h2{font-size:28px;margin:0 0 6px;font-weight:800}
+.panduan-sub{margin:0 0 21px;color:var(--ink2)}
+.panduan ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr;gap:10px}
+.panduan a{display:flex;align-items:center;gap:13px;height:100%;padding:13px;background:var(--card);border:1px solid var(--line2);border-radius:var(--r-k);color:var(--ink);text-decoration:none;transition:border-color .2s,background .2s,transform .2s}
+.panduan a:hover,.panduan a:focus-visible{border-color:var(--pri);background:var(--sunk);transform:translateY(-2px)}
+.panduan .fi{flex:none;display:grid;place-items:center;width:40px;height:40px;border-radius:var(--r-c);background:var(--pri-soft);color:var(--pri)}
+.panduan .pt{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.panduan strong{font-size:15px;line-height:1.3}
+.panduan small{font-size:13px;color:var(--ink2)}
+.panduan a>svg:last-child{flex:none;color:var(--muted);transition:transform .2s,color .2s}
+.panduan a:hover>svg:last-child{color:var(--pri);transform:translateX(3px)}
+@media(min-width:640px){.panduan ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:800px){.panduan h2{font-size:34px}.panduan ul{gap:13px}.panduan a{padding:17px}}
+@media(prefers-reduced-motion:reduce){.panduan a,.panduan a>svg{transition:none}.panduan a:hover{transform:none}}
