@@ -10,7 +10,7 @@ export default function History() {
       <div className="card">
         <h1 className="h2">Riwayat</h1>
         {h.length ? (
-          <table>
+          <table className="hist-tbl">
             <thead><tr><th>Waktu</th><th>Jenis</th><th>Skor</th><th></th></tr></thead>
             <tbody>
               {h.map((e, i) => (

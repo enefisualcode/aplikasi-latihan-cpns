@@ -92,6 +92,11 @@ table{width:100%;border-collapse:collapse;font-size:16px}
 td,th{padding:13px 8px;border-bottom:1px solid var(--line2);text-align:left;vertical-align:top}
 th{font-weight:600;color:var(--muted);font-size:13px}
 tr:last-child td{border-bottom:0}
+
+/* Riwayat: teks lebih kecil agar tidak terlalu banyak baris */
+.hist-tbl{font-size:12.5px;line-height:1.4}
+.hist-tbl td,.hist-tbl th{padding:10px 6px}
+.hist-tbl th{font-size:11px}
 tbody tr:hover td{background:#ffffff0d}
 .pass{color:var(--ok);font-weight:700}.fail{color:var(--bad);font-weight:700}
 .tag{font-size:13px;background:var(--sunk);border-radius:8px;padding:3px 8px;color:var(--ink2);font-weight:600}
