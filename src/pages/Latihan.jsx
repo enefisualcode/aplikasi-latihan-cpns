@@ -23,7 +23,7 @@ export default function Latihan() {
             <img className="cover" src={sampulSrc(p)} alt={`SKD CPNS paket ${p}`} width="1200" height="600" loading="lazy" />
             <h4>Paket {p}</h4>
             <p className="muted">{TOTAL_SOAL} soal · {CONFIG.skd.waktuMenit} menit</p>
-            <button className="pri" onClick={() => mulai(sesiSim(p))}>Mulai simulasi penuh</button>
+            <button className="pri" onClick={() => mulai(sesiSim(p, true))}>Mulai simulasi penuh</button>
             <p className="muted sublbl">Per sub tes</p>
             <div className="row">
               {BAGIAN.map((bg) => <button key={bg} className={`sub b-${bg}`} title={NAMA_BAGIAN[bg]} onClick={() => setAtur({ bagian: bg, paket: p })}>{bg}</button>)}

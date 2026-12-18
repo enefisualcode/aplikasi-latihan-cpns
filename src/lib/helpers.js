@@ -13,15 +13,15 @@ const SAMPUL = { 1: "Buku", 2: "Lampu", 3: "Target", 4: "Perisai", 5: "Piala", 6
 export const sampulSrc = (p) => `/asset/skd-cpns-paket-${p}-${SAMPUL[p] || SAMPUL[1 + ((p - 1) % 5)]}.png`;
 
 const dasar = { answers: {}, doubt: {}, idx: 0, selesai: false };
-export function sesiSim(paket) {
+export function sesiSim(paket, latihan = false) {
   const list = getSimulation(paket);
-  return { ...dasar, mode: "simulasi", label: `Simulasi SKD · Paket ${paket}`, ids: list.map((q) => q.id), mulai: Date.now(), akhir: Date.now() + CONFIG.skd.waktuMenit * 60000 };
+  return { ...dasar, mode: "simulasi", latihan, label: `Simulasi SKD · Paket ${paket}`, ids: list.map((q) => q.id), mulai: Date.now(), akhir: Date.now() + CONFIG.skd.waktuMenit * 60000 };
 }
 export function sesiSubtes(bagian, paket, n, menit) {
   const semua = getQuestions({ bagian, paket });
   if (!semua.length) return null;
   const list = n >= semua.length ? semua : shuffle(semua).slice(0, n).sort((x, y) => x.no - y.no);
-  return { ...dasar, mode: "subtes", bagian, label: `${bagian} · Paket ${paket}`, ids: list.map((q) => q.id), skala: list.length / semua.length, mulai: Date.now(), akhir: menit ? Date.now() + menit * 60000 : null };
+  return { ...dasar, mode: "subtes", latihan: true, bagian, label: `${bagian} · Paket ${paket}`, ids: list.map((q) => q.id), skala: list.length / semua.length, mulai: Date.now(), akhir: menit ? Date.now() + menit * 60000 : null };
 }
 
 /** Selesaikan sesi: simpan riwayat, soal lemah, XP. Dipanggil sekali per sesi. */

@@ -490,3 +490,13 @@ select.rv-pilih{appearance:none;-webkit-appearance:none}
 .faq h2{font-size:28px;margin:0 0 21px;font-weight:800}
 @media(min-width:800px){.faq h2{font-size:34px}}
 @media(prefers-reduced-motion:reduce){.panduan a,.panduan a>svg{transition:none}.panduan a:hover{transform:none}}
+
+/* Jeda waktu (ikon saja) dan tombol Belajar di sesi latihan */
+.jam-kepala{margin-bottom:13px;align-items:center}
+.jam-kepala .eyebrow{margin:0}
+.ikon-btn{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;padding:0;border-radius:99px;background:var(--pri-soft);border-color:transparent;color:var(--pri)}
+.ikon-btn:hover{background:var(--pri);color:var(--on-pri)}
+.jam.jeda div{opacity:.55}
+.jeda-kartu{text-align:center;display:flex;flex-direction:column;align-items:center;gap:13px;padding-block:34px}
+.ikon-besar{width:56px;height:56px;padding:0;display:inline-flex;align-items:center;justify-content:center}
+.qtools button.on{background:var(--pri);color:var(--on-pri)}

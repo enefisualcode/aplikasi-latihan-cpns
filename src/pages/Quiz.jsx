@@ -32,18 +32,22 @@ function QuizIsi() {
   const [daftar, setDaftar] = useState(false);
   const { aktif, user, loading, bukaAuth, tutupAuth } = useAuth();
   const [gratis, setGratis] = useState(bacaGratis);
+  const [belajarId, setBelajarId] = useState(null); // id soal yang pembahasannya sedang dibuka lewat "Belajar"
   const [sisa, setSisa] = useState(S.akhir ? S.akhir - Date.now() : null);
   const sebelum = useRef(S.idx);
   const arah = S.idx >= sebelum.current ? 1 : -1;
   useEffect(() => { sebelum.current = S.idx; }, [S.idx]);
 
+  // jeda (hanya sesi latihan): S.jeda = saat dijeda; saat lanjut, batas waktu digeser sepanjang jeda
+  const jeda = !!S.jeda;
   useEffect(() => {
     if (!S.akhir) return;
+    if (S.jeda) { setSisa(S.akhir - S.jeda); return; }
     const t = () => { const s = S.akhir - Date.now(); setSisa(s); if (s <= 0) finish(true); };
     t();
     const id = setInterval(t, 500);
     return () => clearInterval(id);
-  }, [S.akhir, finish]);
+  }, [S.akhir, S.jeda, finish]);
 
   const sim = isSim(S);
   const list = S.ids.map((id) => byId.get(id));
@@ -69,6 +73,9 @@ function QuizIsi() {
     if (!sim) addXp(xpFor(q, h));
   };
   const pindah = (i) => setS({ ...S, idx: i });
+  const bisaJeda = !!(S.latihan && S.akhir);
+  const ubahJeda = () => setS(S.jeda ? { ...S, akhir: S.akhir + (Date.now() - S.jeda), jeda: null } : { ...S, jeda: Date.now() });
+  const belajar = belajarId === q.id;
   const ragu = () => setS({ ...S, doubt: { ...S.doubt, [q.id]: !S.doubt[q.id] } });
   const akhiri = () => {
     const kosong = list.length - terjawab;
@@ -87,21 +94,34 @@ function QuizIsi() {
       <div className="qtop card"><span className="eyebrow">{sim ? "Try out" : "Latihan"}</span><h1>{S.label}</h1></div>
       <div className="qinfo">
         <div className="card">
-          <span className="eyebrow">{sim ? "Sisa waktu" : "Progres"}</span>
+          <div className="between row jam-kepala">
+            <span className="eyebrow">{sim ? (jeda ? "Waktu dijeda" : "Sisa waktu") : "Progres"}</span>
+            {bisaJeda && (
+              <button className="ikon-btn" title={jeda ? "Lanjutkan waktu" : "Jeda waktu"} aria-label={jeda ? "Lanjutkan waktu" : "Jeda waktu"} onClick={ubahJeda}>
+                <Icon n={jeda ? "lanjut" : "jeda"} />
+              </button>
+            )}
+          </div>
           {sim && S.akhir ? (
-            <div className={`jam${sisa < 5 * 60000 ? " low" : ""}`} id="timer">
+            <div className={`jam${sisa < 5 * 60000 && !jeda ? " low" : ""}${jeda ? " jeda" : ""}`} id="timer">
               {[["Jam", Math.floor(t / 3600)], ["Menit", Math.floor(t / 60) % 60], ["Detik", t % 60]].map(([n, v]) => <div key={n}><Digit v={d2(v)} /><small>{n}</small></div>)}
             </div>
           ) : <p className="soft">{sim ? "Tanpa batas waktu" : `${terjawab}/${list.length} terjawab`}</p>}
         </div>
         <div className="card">
           <span className="eyebrow">Daftar soal</span>
-          <button className="pri pill" onClick={() => setDaftar(true)}><Icon n="grid" /> Pilih soal</button>
+          <button className="pri pill" disabled={jeda} onClick={() => setDaftar(true)}><Icon n="grid" /> Pilih soal</button>
         </div>
       </div>
 
       {tamu && !terkunci && <GuestBanner nomor={nomorGratis} onLogin={() => bukaAuth({})} />}
-      {terkunci ? (
+      {jeda ? (
+        <div className="card qcard jeda-kartu">
+          <span className="eyebrow">Waktu dijeda</span>
+          <p className="soft">Soal disembunyikan selama jeda. Tekan tombol lanjut di kartu waktu untuk melanjutkan.</p>
+          <button className="pri pill ikon-besar" title="Lanjutkan waktu" aria-label="Lanjutkan waktu" onClick={ubahJeda}><Icon n="lanjut" size={22} /></button>
+        </div>
+      ) : terkunci ? (
         <div className="card qcard">
           <span className="eyebrow">Soal nomor {S.idx + 1}</span>
           <p className="soft">Jatah {BATAS_GRATIS} soal gratis sudah habis. Masuk atau daftar untuk melanjutkan.</p>
@@ -129,7 +149,19 @@ function QuizIsi() {
               </motion.div>
             )}
           </AnimatePresence>
+          <AnimatePresence initial={false}>
+            {belajar && !dikunci && (
+              <motion.div key="belajar" initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0 }} transition={{ duration: 0.3, ease }}>
+                <PembahasanSoal key={q.id} q={q} rm={rm} kepala={
+                  q.bagian === "TKP"
+                    ? <><b>Poin terbaik: {HURUF.find((h) => q.poin[h] === 5)}</b> · poin per pilihan: {HURUF.map((h) => `${h}=${q.poin[h]}`).join(", ")}</>
+                    : <b>Kunci jawaban: {q.kunci}</b>
+                } />
+              </motion.div>
+            )}
+          </AnimatePresence>
           <div className="row qtools">
+            {S.latihan && !dikunci && <button className={belajar ? "on" : ""} aria-pressed={belajar} onClick={() => setBelajarId(belajar ? null : q.id)}><Icon n="book" /> Belajar</button>}
             {sim && <button className={`ragu-btn${S.doubt[q.id] ? " on" : ""}`} onClick={ragu}>Ragu-ragu</button>}
             <button title="Laporkan salah ketik" aria-label="Laporkan salah ketik" onClick={() => report(q.id)}><Icon n="flag" /> Laporkan</button>
           </div>
@@ -138,8 +170,8 @@ function QuizIsi() {
       )}
 
       <div className="qnav">
-        <button className="pri pill" disabled={S.idx === 0} onClick={() => pindah(S.idx - 1)}><Icon n="left" /> Sebelumnya</button>
-        <button className="pri pill" disabled={S.idx === list.length - 1} onClick={() => pindah(S.idx + 1)}>Soal selanjutnya <Icon n="right" /></button>
+        <button className="pri pill" disabled={jeda || S.idx === 0} onClick={() => pindah(S.idx - 1)}><Icon n="left" /> Sebelumnya</button>
+        <button className="pri pill" disabled={jeda || S.idx === list.length - 1} onClick={() => pindah(S.idx + 1)}>Soal selanjutnya <Icon n="right" /></button>
       </div>
       <button className="wide-btn end" onClick={akhiri}>{sim ? "Akhiri ujian" : "Selesai latihan"}</button>
       {!sim && <button className="link" onClick={() => go("dashboard")}>Keluar</button>}
