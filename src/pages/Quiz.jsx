@@ -161,9 +161,9 @@ function QuizIsi() {
             )}
           </AnimatePresence>
           <div className="row qtools">
-            {S.latihan && !dikunci && <button className={belajar ? "on" : ""} aria-pressed={belajar} onClick={() => setBelajarId(belajar ? null : q.id)}><Icon n="book" /> Belajar</button>}
+            {S.latihan && !dikunci && <button className="belajar-btn" aria-pressed={belajar} onClick={() => setBelajarId(belajar ? null : q.id)}><Icon n="book" /> Belajar</button>}
             {sim && <button className={`ragu-btn${S.doubt[q.id] ? " on" : ""}`} onClick={ragu}>Ragu-ragu</button>}
-            <button title="Laporkan salah ketik" aria-label="Laporkan salah ketik" onClick={() => report(q.id)}><Icon n="flag" /> Laporkan</button>
+            <button className={sim ? "" : "penuh"} title="Laporkan salah ketik" aria-label="Laporkan salah ketik" onClick={() => report(q.id)}><Icon n="flag" /> Laporkan</button>
           </div>
         </motion.div>
       </AnimatePresence>

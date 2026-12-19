@@ -299,6 +299,7 @@ header .bell .dot{position:absolute;top:9px;right:10px;width:8px;height:8px;bord
 .kepala-pembahasan{margin-bottom:10px}
 .tab-pembahasan{display:flex;gap:6px;padding:5px;margin:0 0 14px;background:var(--sunk);border-radius:var(--r-c)}
 .tab-pembahasan button{flex:1;padding:8px 10px;font-size:14px;border-color:transparent;background:transparent;color:#ffffffb3}
+.tab-pembahasan button{white-space:nowrap}
 .tab-pembahasan button.on{background:var(--pri);color:var(--on-pri);border-color:var(--pri)}
 .video-pembahasan{margin:16px auto 0;width:100%;max-width:360px;aspect-ratio:9/16;border-radius:var(--r-c);overflow:hidden;background:#000}
 .video-pembahasan iframe{width:100%;height:100%;border:0;display:block}
@@ -499,4 +500,14 @@ select.rv-pilih{appearance:none;-webkit-appearance:none}
 .jam.jeda div{opacity:.55}
 .jeda-kartu{text-align:center;display:flex;flex-direction:column;align-items:center;gap:13px;padding-block:34px}
 .ikon-besar{width:56px;height:56px;padding:0;display:inline-flex;align-items:center;justify-content:center}
-.qtools button.on{background:var(--pri);color:var(--on-pri)}
+.tab-pembahasan{gap:5px}
+.tab-pembahasan button{flex:1 1 0;min-width:0;padding:7px 4px;font-size:12px;gap:5px;overflow:hidden}
+.tab-pembahasan button .ic{width:14px;height:14px}
+/* Tombol di bawah soal: Belajar selebar pilihan jawaban; Ragu-ragu dan Laporkan simetris, sama lebar, di tengah */
+.qtools{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.qtools button{width:100%;justify-content:center;text-align:center}
+.qtools button.penuh{grid-column:1/-1}
+.qtools .belajar-btn{grid-column:1/-1;background:var(--pri);color:var(--on-pri);border-color:var(--pri)}
+.qtools .belajar-btn:hover{background:var(--pri-h);border-color:var(--pri-h);color:var(--on-pri)}
+@media (max-width:400px){.tab-pembahasan button .ic{display:none}.tab-pembahasan button{font-size:11.5px}}
+@media (max-width:340px){.tab-pembahasan button{white-space:normal;line-height:1.2}}
