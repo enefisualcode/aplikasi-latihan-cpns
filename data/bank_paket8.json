@@ -436,7 +436,7 @@
   "paket": 8,
   "no": 28,
   "bagian": "TWK",
-  "soal": "(1) Penyelidikan forensik digital terhadap insiden kebocoran data perbankan berfokus pada pembuktian apakah rekaman log server tersebut benar-benar autentik. (2) Pemeriksaan dilakukan secara bertahap dengan memetakan struktur hierarkis hak akses pengguna pada sistem komputasi internal. (3) Tim investigator berupaya mengumpulkan bukti konkret perihal celah keamanan yang dieksploitasi oleh peretas. (4) Proses isolasi berkas berbahaya tersebut memerlukan integrasi piranti pemindai yang mampu membaca anomali kode biner secara mendalam. (5) Temuan teknis di lapangan selanjutnya dirangkum ke dalam bentuk sintesis komprehensif untuk menentukan langkah mitigasi berikutnya.\n\nPenggunaan kata bercetak tebal yang salah pada paragraf di atas adalah ...",
+  "soal": "(1) Penyelidikan forensik digital terhadap insiden kebocoran data perbankan berfokus pada pembuktian apakah rekaman log server tersebut benar-benar **autentik**. (2) Pemeriksaan dilakukan secara bertahap dengan memetakan struktur **hierarkis** hak akses pengguna pada sistem komputasi internal. (3) Tim investigator berupaya mengumpulkan bukti **konkret** perihal celah keamanan yang dieksploitasi oleh peretas. (4) Proses isolasi berkas berbahaya tersebut memerlukan integrasi **piranti** pemindai yang mampu membaca anomali kode biner secara mendalam. (5) Temuan teknis di lapangan selanjutnya dirangkum ke dalam bentuk **sintesis** komprehensif untuk menentukan langkah mitigasi berikutnya.\n\nPenggunaan kata bercetak tebal yang salah pada paragraf di atas adalah ...",
   "opsi": {
    "A": "Autentik (kalimat 1)",
    "B": "Hierarkis (kalimat 2)",

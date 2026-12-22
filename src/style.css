@@ -46,6 +46,7 @@ main.wide{max-width:987px}
 .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 .row.between{justify-content:space-between}
 .soal{white-space:pre-wrap;overflow-wrap:anywhere;margin:0 0 21px}
+.soal strong{font-weight:800}
 
 /* kontrol */
 button,.btn{font-family:inherit;font-size:16px;font-weight:600;line-height:1.4;border:1px solid var(--line);background:var(--sunk);border-radius:var(--r-c);padding:8px 21px;cursor:pointer;color:#fff;display:inline-flex;align-items:center;justify-content:center;gap:8px;transition:background-color .15s var(--ease),border-color .15s var(--ease),color .15s var(--ease),transform .1s var(--ease)}
