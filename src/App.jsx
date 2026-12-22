@@ -13,6 +13,7 @@ import Landing from "./pages/Landing.jsx";
 // Halaman landing SEO dimuat langsung agar konten prerender tidak diganti "Memuat…" saat hidrasi.
 import InfoCpns from "./pages/InfoCpns.jsx";
 import Artikel from "./pages/Artikel.jsx";
+import PassingGrade from "./pages/PassingGrade.jsx";
 import Tryout from "./pages/Tryout.jsx";
 import Latihan from "./pages/Latihan.jsx";
 import { HALAMAN } from "./data/konten.js";
@@ -39,7 +40,7 @@ function setMeta(sel, attr, nilai) {
   el.setAttribute(attr, nilai);
 }
 
-const LEBAR = { home: "full", tryout: "wide", dashboard: "wide", quiz: "", history: "", progress: "", ranking: "", info: "wide", passing: "wide", kisi: "wide", twk: "wide", tiu: "wide", tkp: "wide", tips: "wide", jadwal: "wide", instansi: "wide" };
+const LEBAR = { home: "full", tryout: "wide", dashboard: "wide", quiz: "", history: "", progress: "", ranking: "", info: "wide", passing: "pg-main", kisi: "wide", twk: "wide", tiu: "wide", tkp: "wide", tips: "wide", jadwal: "wide", instansi: "wide" };
 
 export default function App() {
   const [byId, setById] = useState(null);
@@ -126,6 +127,7 @@ export default function App() {
   else if (view === "dashboard") halaman = <Latihan />;
   else if (view === "history") halaman = <History />;
   else if (view === "progress") halaman = <Progress />;
+  else if (view === "passing") halaman = <PassingGrade />;
   else if (HALAMAN[view]) halaman = <Artikel kunci={view} />;
   else if (view === "ranking") halaman = <Ranking />;
   else if (view === "info") halaman = <InfoCpns />;
@@ -145,7 +147,7 @@ export default function App() {
             </motion.div>
           </AnimatePresence>
         </main>
-        <Footer />
+        <Footer ringkas={view === "passing"} />
         <AnimatePresence>
           {dlg?.type === "confirm" && (
             <Modal key="c" onClose={() => setDlg(null)}>

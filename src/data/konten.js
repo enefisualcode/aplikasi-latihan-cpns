@@ -7,29 +7,56 @@ const tabelStruktur = {
   baris: [...SKD.struktur.map(([k, n, s, m, a]) => [`${k} (${n})`, String(s), String(m), a]), ["Total", "110", "550", "—"]],
 };
 
+// Teks halaman passing grade, urut seperti tampilannya.
+export const PASSING = {
+  h1: "Passing Grade SKD CPNS 2026",
+  intro: "Skor minimal tiap tes supaya lolos ke tahap berikutnya.",
+  tes: [
+    { kode: "TWK", nama: "Wawasan Kebangsaan", ket: "13 benar dari 30 soal", skor: "65" },
+    { kode: "TIU", nama: "Intelegensia Umum", ket: "16 benar dari 35 soal", skor: "80" },
+    { kode: "TKP", nama: "Karakteristik Pribadi", ket: "rata-rata 3,7 poin dari 45 soal", skor: "166" },
+  ],
+  wajib: "Ketiganya wajib lolos, skor tinggi di satu tes tidak menutupi yang lain.",
+  khusus: [
+    { ikon: "toga", nama: "Cumlaude & diaspora", total: "311", tiu: "85" },
+    { ikon: "orang", nama: "Disabilitas & Papua", total: "286", tiu: "60" },
+    { ikon: "medali", nama: "Atlet berprestasi", catatan: "Nilai terendah pelamar atlet" },
+  ],
+  tips: {
+    pembuka: "Jangan mepet batas, soal asli bisa terasa lebih sulit. Target aman saat try out:",
+    target: [["TWK", "> 80"], ["TIU", "> 100"], ["TKP", "> 180"]],
+    catatan: [
+      ["TKP", "biasanya paling mudah dinaikkan: tak ada jawaban yang sepenuhnya salah dan polanya bisa dipelajari."],
+      ["TIU", "paling menentukan karena butuh cepat berhitung."],
+    ],
+  },
+  tombol: "Coba try out SKD gratis",
+  tombolKet: "Skormu langsung dibandingkan ambang batas, plus pembahasan tiap soal.",
+  // label pendek di "Baca juga"; urutannya mengikuti daftar ini
+  bacaJuga: [["kisi", "Kisi-kisi SKD"], ["twk", "Contoh soal TWK"], ["tiu", "Contoh soal TIU"], ["tkp", "Contoh soal TKP"],
+    ["tips", "Tips lulus SKD"], ["jadwal", "Jadwal seleksi"], ["instansi", "Daftar instansi pembuka formasi"]],
+};
+
 export const HALAMAN = {
   passing: {
-    h1: "Passing Grade SKD CPNS 2026",
-    intro: "Passing grade SKD CPNS 2026 atau nilai ambang batas adalah skor minimal yang harus dicapai di setiap tes (TWK, TIU, dan TKP) agar peserta lolos ke tahap berikutnya. Berikut angka lengkapnya dan cara menghitung skor Anda.",
+    h1: PASSING.h1,
+    intro: PASSING.intro,
+    faqLipat: true, // FAQ memakai <details>, juga di HTML prerender
+    // Versi teks polos dari PASSING untuk HTML prerender (tampilannya di pages/PassingGrade.jsx).
     bagian: [
-      { judul: "Nilai ambang batas SKD CPNS 2026 untuk kebutuhan umum",
-        paragraf: ["Untuk pelamar kebutuhan umum, ambang batas SKD 2026 adalah TWK 65, TIU 80, dan TKP 166. Ketiganya harus terpenuhi sekaligus. Nilai total yang tinggi tidak menolong jika salah satu tes berada di bawah ambang batasnya."],
-        tabel: tabelStruktur },
-      { judul: "Passing grade untuk kebutuhan khusus",
-        paragraf: ["Beberapa kategori pelamar memakai ambang batas yang berbeda, berupa nilai total SKD dan nilai minimal TIU."],
-        tabel: { kepala: ["Jenis kebutuhan", "Ambang batas"], baris: AMBANG } },
-      { judul: "Cara menghitung skor SKD",
-        daftar: SKD.skor.slice(0, 2),
-        paragraf: ["Karena setiap jawaban benar di TWK dan TIU bernilai 5, ambang batas TWK 65 berarti Anda perlu minimal 13 jawaban benar dari 30 soal, dan ambang batas TIU 80 berarti minimal 16 jawaban benar dari 35 soal. TKP berbeda: tiap soal punya 5 pilihan dengan nilai 1 sampai 5, jadi ambang batas 166 dari 45 soal setara rata-rata sekitar 3,7 poin per soal."] },
-      { judul: "Target skor yang aman",
-        paragraf: ["Skor yang pas di ambang batas berisiko, karena soal asli bisa terasa lebih sulit dari latihan. Targetkan TWK di atas 80, TIU di atas 100, dan TKP di atas 180 pada try out. Dengan selisih seperti itu, Anda punya ruang jika hari ujian tidak sempurna.",
-          "TKP biasanya paling mudah dinaikkan lewat latihan, karena tidak ada jawaban yang sepenuhnya salah dan polanya bisa dipelajari. TIU paling banyak menentukan lolos atau tidaknya karena butuh kecepatan berhitung."] },
-      { judul: "Cek skor Anda lewat try out",
-        paragraf: ["Kerjakan try out SKD di Latihan CPNS dan skor TWK, TIU, serta TKP Anda langsung dibandingkan dengan ambang batas di atas, lengkap dengan pembahasan tiap soal."] },
+      { judul: "Ambang batas kebutuhan umum",
+        daftar: PASSING.tes.map((t) => `${t.kode} (${t.nama}): ${t.skor}, ${t.ket}`), paragraf2: [PASSING.wajib] },
+      { judul: "Kebutuhan khusus",
+        tabel: { kepala: ["Minimal nilai", "Total", "TIU"], baris: PASSING.khusus.map((k) => [k.nama, k.total || k.catatan, k.tiu || "—"]) } },
+      { judul: "Tips biar aman",
+        paragraf: [PASSING.tips.pembuka], daftar: PASSING.tips.target.map(([k, n]) => `${k} ${n}`),
+        paragraf2: PASSING.tips.catatan.map(([k, t]) => `${k} ${t}`) },
+      { judul: PASSING.tombol, paragraf: [PASSING.tombolKet] },
     ],
     faq: [
+      ["Bagaimana cara menghitung skor?", "TWK dan TIU: benar 5, salah atau kosong 0. TKP: tiap jawaban 1 sampai 5, kosong 0."],
       ["Berapa passing grade SKD CPNS 2026?", "Kebutuhan umum: TWK 65, TIU 80, TKP 166. Ketiganya harus terpenuhi."],
-      ["Apakah lolos passing grade berarti pasti lulus CPNS?", "Tidak. Lolos ambang batas hanya membuat Anda berhak ke tahap SKB. Peserta SKB dibatasi maksimal 3 kali jumlah kebutuhan jabatan, yang diurutkan dari nilai terbaik."],
+      ["Lolos passing grade pasti lulus CPNS?", "Tidak. Kamu baru berhak ikut SKB kalau masuk peringkat, maksimal 3 kali jumlah formasi."],
       ["Berapa nilai maksimal SKD?", "550: TWK 150, TIU 175, dan TKP 225."],
     ],
   },
@@ -396,5 +423,5 @@ export function htmlKonten(k) {
   const soal = (a = []) => a.map((q, i) => `<h3>Soal ${i + 1}</h3><p>${esc(q.teks)}</p><ol type="A">${Object.entries(q.opsi).map(([o, t]) => `<li>${esc(t)}</li>`).join("")}</ol><p>Jawaban: ${q.kunci}. ${esc(q.bahas)}</p>`).join("");
   return `<h1>${esc(k.h1)}</h1><p>${esc(k.intro)}</p>` +
     k.bagian.map((b) => `<h2>${esc(b.judul)}</h2>${p(b.paragraf)}${b.tabel ? tabel(b.tabel) : ""}${ul(b.daftar)}${soal(b.soal)}${p(b.paragraf2)}`).join("") +
-    (k.faq ? `<h2>Pertanyaan yang sering diajukan</h2>` : "") + (k.faq || []).map(([q, a]) => `<h3>${esc(q)}</h3><p>${esc(a)}</p>`).join("");
+    (k.faq ? `<h2>Pertanyaan yang sering diajukan</h2>` : "") + (k.faq || []).map(([q, a]) => (k.faqLipat ? `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>` : `<h3>${esc(q)}</h3><p>${esc(a)}</p>`)).join("");
 }

@@ -1,0 +1,66 @@
+/* Halaman passing grade. Semua aturan global di sini dibatasi body:has(main.pg-main) agar halaman lain tidak berubah. */
+body:has(main.pg-main){background:#1b3496 linear-gradient(180deg,#152670,#264dbd)}
+body:has(main.pg-main)::before{background-image:linear-gradient(#ffffff0f 1px,transparent 1px),linear-gradient(90deg,#ffffff0f 1px,transparent 1px);-webkit-mask-image:none;mask-image:none}
+main.pg-main{max-width:480px;padding:20px 16px 32px}
+
+.pg{display:flex;flex-direction:column;gap:14px;line-height:normal;font-weight:500}
+.pg h1,.pg h2,.pg p{margin:0}
+.pg h1{font-size:30px;line-height:1.15;font-weight:800}
+.pg h2{margin-top:8px;font-size:22px;line-height:1.2;font-weight:800}
+.pg h2.pg-kuning{color:#fbbf24}
+.pg b{font-weight:700}
+.pg-twk{color:#7dd3fc}.pg-tiu{color:#fdba74}.pg-tkp{color:#c4b5fd}
+.pg-kartu{background:#ffffff14;border:1px solid #ffffff3d;border-radius:24px}
+
+.pg-judul{padding:18px;display:flex;flex-direction:column;gap:10px}
+.pg-judul p{font-size:15px;line-height:1.5;color:#d5dcf5}
+.pg-tanggal{font-size:12px;color:#c3ccf0}
+
+.pg-ambang{padding:4px 20px}
+.pg-tes{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 0}
+.pg-tes+.pg-tes{border-top:1px solid #ffffff29}
+.pg-kode{font-size:20px;font-weight:800}
+.pg-nama{font-size:13px;font-weight:600}
+.pg-ket{font-size:12px;color:#c3ccf0;margin-top:4px}
+.pg-skor{font-size:48px;line-height:1;font-weight:800}
+.pg-wajib{background:#fbbf24;color:#172554;border-radius:16px;padding:12px 16px;text-align:center;font-size:14px;font-weight:800}
+
+.pg-khusus{border-radius:20px;padding:0 14px}
+.pg-baris{display:grid;grid-template-columns:minmax(0,1fr) 56px 48px;column-gap:8px;align-items:center;padding:10px 0;border-top:1px solid #ffffff24}
+.pg-kepala{border-top:0;padding-bottom:6px;font-size:11px;font-weight:700;color:#c3ccf0}
+.pg-kepala div+div,.pg-angka{text-align:right}
+.pg-angka{font-size:18px;font-weight:800}
+.pg-jenis{display:flex;align-items:center;gap:10px;font-size:13px;line-height:1.3;font-weight:700}
+.pg-ikon{flex:none;width:34px;height:34px;border-radius:11px;display:flex;align-items:center;justify-content:center}
+.pg-ikon-toga{background:#7dd3fc}.pg-ikon-orang{background:#c4b5fd}.pg-ikon-medali{background:#fbbf24}
+.pg-catatan{grid-column:span 2;font-size:11px;line-height:1.4;font-weight:700;text-align:right}
+
+.pg-tips{padding:18px;display:flex;flex-direction:column;gap:10px;font-size:14px;line-height:1.5}
+.pg-target{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;text-align:center}
+.pg-target>div{background:#ffffff1a;border-radius:14px;padding:10px 4px}
+.pg-target>div>div:first-child{font-size:12px;font-weight:700}
+.pg-target>div>div+div{font-size:20px;font-weight:800}
+
+.pg button.pg-tombol{font:inherit;font-size:17px;font-weight:800;line-height:normal;justify-content:center;color:#172554;background:#fbbf24;border:0;border-radius:16px;min-height:58px;padding:1px 6px}
+.pg-tombol-ket{font-size:13px;text-align:center;color:#d5dcf5}
+
+.pg-faq{padding:4px 18px}
+.pg-faq details{border-top:1px solid #ffffff33}
+.pg-faq summary{cursor:pointer;min-height:52px;display:flex;align-items:center;justify-content:space-between;gap:12px;font-weight:700;color:#fbbf24;font-size:15px}
+.pg-faq summary::-webkit-details-marker{display:none}
+.pg-faq summary::after{content:"+";font-size:24px}
+.pg-faq details[open] summary::after{content:"–"}
+.pg-faq p{margin:0 0 12px;font-size:14px;line-height:1.5}
+
+.pg-baca{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.pg-baca a{background:#ffffff14;border:1px solid #ffffff3d;border-radius:16px;padding:14px 12px;min-height:48px;text-decoration:none;font-size:13px;font-weight:700;color:#fff}
+.pg-baca a:last-child{grid-column:span 2}
+
+/* footer khusus halaman ini (tanpa daftar artikel) */
+body:has(main.pg-main) #foot{margin-top:0;border-top:0;background:#0f195073}
+body:has(main.pg-main) .foot-in{max-width:480px;padding:20px;gap:0;font-size:13px;line-height:1.6;color:#d5dcf5;font-weight:500}
+body:has(main.pg-main) #foot nav{column-gap:20px;row-gap:0}
+body:has(main.pg-main) #foot nav a{padding:10px 0;font-weight:700;color:#fbbf24;text-decoration:underline}
+body:has(main.pg-main) #foot nav a:hover{color:#fde68a}
+body:has(main.pg-main) #foot p{max-width:none;margin:13px 0;color:inherit}
+body:has(main.pg-main) #foot small{color:inherit}
