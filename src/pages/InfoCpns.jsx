@@ -1,5 +1,7 @@
 import { motion } from "motion/react";
 import { useApp } from "../lib/context.js";
+import { HALAMAN } from "../data/konten.js";
+import { pathDariView } from "../lib/rute.js";
 import { JADWAL, INSTANSI, RINGKAS, SKD, AMBANG, SYARAT, KHUSUS, SKB, NILAI_LAMA } from "../data/infoCpns.js";
 
 const Daftar = ({ items }) => <ul className="info-list">{items.map((t) => <li key={t}>{t}</li>)}</ul>;
@@ -7,7 +9,7 @@ const Daftar = ({ items }) => <ul className="info-list">{items.map((t) => <li ke
 function Bagian({ judul, buka, children }) {
   return (
     <details className="card info-sec" open={buka}>
-      <summary><h3>{judul}</h3></summary>
+      <summary><h2 className="h3">{judul}</h2></summary>
       <div className="info-body">{children}</div>
     </details>
   );
@@ -19,7 +21,7 @@ export default function InfoCpns() {
     <>
       <motion.div className="card info-head" initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }}>
         <h1 className="h2">Informasi CPNS 2026</h1>
-        <p className="muted">Ringkasan jadwal, instansi, dan kisi-kisi seleksi CPNS TA 2026 berdasarkan Kepmenpan RB No. 674 Tahun 2026 dan surat dinas BKN No. 7758/B-KS.04.01/SD/K/2026. Selalu cek pengumuman resmi di portal SSCASN.</p>
+        <p className="muted">Ringkasan jadwal, instansi, dan kisi-kisi seleksi CPNS TA 2026 berdasarkan Kepmenpan RB No. 674 Tahun 2026 serta surat BKN No. 7758/B-KS.04.01/SD/K/2026 dan No. 9002/B-KS.04.01/SD/K/2026 (pendaftaran diperpanjang sampai 27 Desember 2026). Selalu cek pengumuman resmi di portal SSCASN.</p>
         <div className="info-stats">{RINGKAS.map(([a, b]) => <div key={b}><b>{a}</b><span>{b}</span></div>)}</div>
       </motion.div>
 
@@ -74,6 +76,10 @@ export default function InfoCpns() {
       </Bagian>
 
       <div className="row"><button className="pri" onClick={() => go("tryout")}>Mulai try out SKD</button><button onClick={() => go("home")}>Kembali</button></div>
+      <nav className="baca-juga" aria-label="Baca juga">
+        <h2 className="h4">Panduan lengkap</h2>
+        <ul>{Object.keys(HALAMAN).map((v) => <li key={v}><a href={pathDariView(v)} onClick={(e) => { e.preventDefault(); go(v); }}>{HALAMAN[v].h1}</a></li>)}</ul>
+      </nav>
     </>
   );
 }

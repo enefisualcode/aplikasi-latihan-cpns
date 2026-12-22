@@ -1,9 +1,10 @@
 // Sumber: Kepmenpan RB No. 674 Tahun 2026 (ditetapkan 20 Nov 2026), jadwal seleksi CPNS TA 2026,
-// dan Lampiran Surat Dinas BKN No. 7758/B-KS.04.01/SD/K/2026 (24 Nov 2026).
+// Lampiran Surat Dinas BKN No. 7758/B-KS.04.01/SD/K/2026 (24 Nov 2026), dan Surat Kepala BKN
+// No. 9002/B-KS.04.01/SD/K/2026 (21 Des 2026): pendaftaran diperpanjang sampai 27 Desember, tahap lain tetap.
 
 export const JADWAL = [
   ["Pengumuman seleksi", "25 November s.d. 9 Desember 2026"],
-  ["Pendaftaran seleksi", "27 November s.d. 21 Desember 2026"],
+  ["Pendaftaran seleksi", "27 November s.d. 27 Desember 2026 (diperpanjang)"],
   ["Seleksi administrasi", "27 November 2026 s.d. 4 Januari 2027"],
   ["Pengumuman hasil seleksi administrasi", "5 s.d. 8 Januari 2027"],
   ["Masa sanggah", "9 s.d. 11 Januari 2027"],
@@ -39,6 +40,15 @@ export const INSTANSI = [
   "Kementerian Luar Negeri", "Kementerian Keuangan", "Kementerian Pertanian", "Badan Siber dan Sandi Negara",
   "Kepolisian Negara Republik Indonesia",
 ];
+
+// Kalimat status di beranda mengikuti tanggal (WIB) supaya tidak basi setelah tiap tahap lewat.
+export function statusCpns(kini = new Date()) {
+  const lewat = (tgl) => kini >= new Date(`${tgl}T00:00:00+07:00`);
+  if (!lewat("2026-12-28")) return "Pendaftaran CPNS 2026 diperpanjang s.d. 27 Desember";
+  if (!lewat("2027-02-02")) return "SKD CPNS 2026: 2 s.d. 21 Februari 2027";
+  if (!lewat("2027-02-22")) return "SKD CPNS 2026 sedang berlangsung";
+  return "Latihan SKD CPNS gratis";
+}
 
 // Ringkasan angka SKD
 export const RINGKAS = [

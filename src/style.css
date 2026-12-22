@@ -150,7 +150,7 @@ hr{border:0;border-top:1px solid var(--line2);margin:21px 0}
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(233px,1fr));gap:21px;margin-bottom:21px}
 .pkg{background:var(--card);border:1px solid var(--line);border-radius:var(--r-k);padding:21px;overflow:hidden;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
 .pkg .cover{margin:-21px -21px 21px;width:calc(100% + 42px);max-width:none}
-.pkg h4{margin:0;font-size:21px}
+.pkg h2{margin:0;font-size:21px}
 .pkg .muted{margin:5px 0 13px}
 .pkg>button.pri{width:100%}
 .pkg .sublbl{margin:21px 0 8px}
@@ -199,7 +199,7 @@ main.full{max-width:none;padding:0}
 @media(max-width:900px){.tolist{grid-template-columns:repeat(2,1fr)}}
 .to{background:var(--card);border:1px solid var(--line);border-radius:var(--r-k);overflow:hidden;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
 .to-body{padding:21px}
-.to-body h3{margin:0 0 8px;font-size:21px}
+.to-body h2{margin:0 0 8px;font-size:21px}
 .meta{margin:5px 0;font-size:13px;color:var(--ink2)}
 .lv{display:inline-flex;align-items:center;gap:5px;font-weight:600;color:#fff}
 .lv::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--warn)}
@@ -244,7 +244,7 @@ header .nav-x,header nav a .nav-ic{display:none}
   .cards{margin-bottom:13px}
   .to-body,.pkg{padding:13px}
   .pkg .cover{margin:-13px -13px 13px;width:calc(100% + 26px)}
-  .to-body h3,.pkg h4{font-size:16px}
+  .to-body h2,.pkg h2{font-size:16px}
   .meta{font-size:11px}
   .pkg .muted{font-size:11px;margin:3px 0 8px}
   .wide-btn{padding:8px;font-size:13px;margin-top:8px}
@@ -473,7 +473,7 @@ select.rv-pilih{appearance:none;-webkit-appearance:none}
 .rv-hasil .hs-tabel td:nth-child(2){min-width:110px}
 .artikel-sec{padding:21px 0 0}.artikel-sec>h2{margin:0;padding:0 21px}.artikel-sec .info-body p{margin:8px 0}.artikel .h4{margin:13px 0 4px;color:var(--pri);font-size:16px}.artikel>.card{margin-bottom:14px}
 .contoh-soal{border-top:1px solid var(--line,#e3e8f2);padding:12px 0}.contoh-soal ol{margin:6px 0;padding-left:22px;display:grid;gap:4px;font-size:14px}.contoh-soal i{color:var(--ink2);font-size:12px}
-.baca-juga{margin:18px 0}.baca-juga ul{margin:8px 0;padding-left:20px;display:grid;gap:6px}
+.baca-juga{margin:18px 0}.baca-juga a{color:var(--pri)}.baca-juga h2{margin:0;font-size:18px}.baca-juga ul{margin:8px 0;padding-left:20px;display:grid;gap:6px}
 .panduan{max-width:987px;margin:0 auto;padding:34px 21px 0}
 .panduan h2{font-size:28px;margin:0 0 6px;font-weight:800}
 .panduan-sub{margin:0 0 21px;color:var(--ink2)}
@@ -512,3 +512,10 @@ select.rv-pilih{appearance:none;-webkit-appearance:none}
 .qtools .belajar-btn:hover{background:var(--pri-h);border-color:var(--pri-h);color:var(--on-pri)}
 @media (max-width:400px){.tab-pembahasan button .ic{display:none}.tab-pembahasan button{font-size:11.5px}}
 @media (max-width:340px){.tab-pembahasan button{white-space:normal;line-height:1.2}}
+
+/* SEO: tautan berwujud tombol, kata kunci di h1 beranda, isi pendukung try out/latihan */
+a.cta,a.cta:hover{color:var(--on-pri);text-decoration:none}
+.land h1 .tagline{display:block;letter-spacing:0;line-height:1.4}
+.pelengkap{margin-top:34px}.pelengkap>.card{margin-bottom:14px}
+.info-sec summary h2.h3{margin:0;font-size:16px}
+

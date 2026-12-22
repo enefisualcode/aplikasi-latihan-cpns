@@ -13,10 +13,10 @@ import Landing from "./pages/Landing.jsx";
 // Halaman landing SEO dimuat langsung agar konten prerender tidak diganti "Memuat…" saat hidrasi.
 import InfoCpns from "./pages/InfoCpns.jsx";
 import Artikel from "./pages/Artikel.jsx";
+import Tryout from "./pages/Tryout.jsx";
+import Latihan from "./pages/Latihan.jsx";
 import { HALAMAN } from "./data/konten.js";
 import { RUTE, SITUS, viewDariPath } from "./lib/rute.js";
-const Tryout = lazy(() => import("./pages/Tryout.jsx"));
-const Latihan = lazy(() => import("./pages/Latihan.jsx"));
 const muatQuiz = () => import("./pages/Quiz.jsx");
 const muatResult = () => import("./pages/Result.jsx");
 const Quiz = lazy(muatQuiz);
@@ -25,8 +25,8 @@ const History = lazy(() => import("./pages/History.jsx"));
 const Progress = lazy(() => import("./pages/Progress.jsx"));
 const Ranking = lazy(() => import("./pages/Ranking.jsx"));
 
-// Halaman ini tidak butuh bank soal, jadi kontennya tidak menunggu unduhan JSON (lebih cepat tampil & terbaca mesin pencari).
-const TANPA_BANK = new Set(["home", "info", "ranking", "passing", "kisi", "twk", "tiu", "tkp", "tips", "jadwal", "instansi"]);
+// Halaman ini bisa tampil sebelum bank soal siap (tombol di tryout/latihan nonaktif dulu), jadi kontennya tidak menunggu unduhan JSON (lebih cepat tampil & terbaca mesin pencari).
+const TANPA_BANK = new Set(["home", "tryout", "dashboard", "info", "ranking", "passing", "kisi", "twk", "tiu", "tkp", "tips", "jadwal", "instansi"]);
 
 function setMeta(sel, attr, nilai) {
   let el = document.head.querySelector(sel);
@@ -119,7 +119,7 @@ export default function App() {
     [view, S, byId, go, mulai, resumeSaved, dropSaved, finish, confirm, report]);
 
   let halaman = null, kunci = view, lebar = LEBAR[view];
-  if (galat && !TANPA_BANK.has(view)) halaman = <div className="card fail">{galat}<p className="muted">Jalankan lewat <code>npm run dev</code> lalu buka alamat yang tampil di terminal.</p></div>;
+  if (galat && (!TANPA_BANK.has(view) || view === "tryout" || view === "dashboard")) halaman = <div className="card fail">{galat}<p className="muted">Jalankan lewat <code>npm run dev</code> lalu buka alamat yang tampil di terminal.</p></div>;
   else if (!byId && !TANPA_BANK.has(view)) halaman = <p className="muted">Memuat…</p>;
   else if (view === "home") halaman = <Landing />;
   else if (view === "tryout") halaman = <Tryout />;

@@ -1,5 +1,6 @@
 // Halaman konten SEO per kata kunci. Dipakai komponen Artikel.jsx (tampilan) dan vite.config.js (HTML prerender).
-import { SKD, AMBANG, JADWAL, INSTANSI, SYARAT } from "./infoCpns.js";
+import { SKD, AMBANG, JADWAL, INSTANSI, SYARAT, KHUSUS, SKB, NILAI_LAMA } from "./infoCpns.js";
+import { CONFIG } from "../../config.js";
 
 const tabelStruktur = {
   kepala: ["Tes", "Jumlah soal", "Nilai maksimal", "Ambang batas"],
@@ -305,17 +306,18 @@ export const HALAMAN = {
     ],
   },  jadwal: {
     h1: "Jadwal Seleksi CPNS 2026 Lengkap",
-    intro: "Jadwal seleksi CPNS 2026 dari pengumuman hingga pengisian DRH NIP, berdasarkan jadwal seleksi CPNS TA 2026. Selalu cek pengumuman resmi di portal SSCASN karena jadwal dapat berubah.",
+    intro: "Jadwal seleksi CPNS 2026 dari pengumuman hingga pengisian DRH NIP, berdasarkan jadwal seleksi CPNS TA 2026 dan Surat Kepala BKN No. 9002/B-KS.04.01/SD/K/2026 tentang perpanjangan pendaftaran. Selalu cek pengumuman resmi di portal SSCASN karena jadwal dapat berubah.",
     bagian: [
       { judul: "Tanggal penting seleksi CPNS 2026",
-        daftar: ["Pendaftaran seleksi: 27 November sampai 21 Desember 2026.", "Pelaksanaan SKD CPNS: 2 sampai 21 Februari 2027.", "Pengumuman hasil SKD CPNS: 1 sampai 7 Maret 2027.", "Pelaksanaan SKB CPNS: 30 Maret sampai 6 April 2027.", "Pengumuman hasil akhir CPNS: 15 sampai 20 April 2027."] },
+        daftar: ["Pendaftaran seleksi: 27 November sampai 27 Desember 2026, diperpanjang dari jadwal awal 21 Desember.", "Pelaksanaan SKD CPNS: 2 sampai 21 Februari 2027.", "Pengumuman hasil SKD CPNS: 1 sampai 7 Maret 2027.", "Pelaksanaan SKB CPNS: 30 Maret sampai 6 April 2027.", "Pengumuman hasil akhir CPNS: 15 sampai 20 April 2027."] },
       { judul: "Jadwal lengkap tahapan seleksi CPNS 2026",
         tabel: { kepala: ["No", "Kegiatan", "Jadwal"], baris: JADWAL.map(([k, j], i) => [String(i + 1), k, j]) } },
       { judul: "Cara memanfaatkan waktu menuju SKD",
         paragraf: ["Jarak antara pendaftaran dan pelaksanaan SKD cukup panjang, jadi mulailah latihan sekarang. Kerjakan try out penuh 110 soal dengan timer 100 menit secara rutin, lalu pelajari pembahasan untuk soal yang salah."] },
     ],
     faq: [
-      ["Kapan pendaftaran CPNS 2026 ditutup?", "Pendaftaran seleksi berlangsung 27 November sampai 21 Desember 2026."],
+      ["Kapan pendaftaran CPNS 2026 ditutup?", "Pendaftaran ditutup 27 Desember 2026. BKN memperpanjangnya dari jadwal awal 21 Desember 2026."],
+      ["Apakah jadwal SKD ikut mundur karena pendaftaran diperpanjang?", "Tidak. Hanya batas pendaftaran yang berubah. SKD tetap dijadwalkan 2 sampai 21 Februari 2027."],
       ["Kapan pelaksanaan SKD CPNS 2026?", "SKD CPNS dilaksanakan 2 sampai 21 Februari 2027."],
     ],
   },
@@ -336,6 +338,52 @@ export const HALAMAN = {
   },
 };
 
+// Isi pendukung halaman aplikasi. Bagian "tryout" dan "dashboard" tampil di bawah daftar paket;
+// "info" hanya untuk prerender karena InfoCpns.jsx menampilkan data yang sama dengan tata letaknya sendiri.
+export const PELENGKAP = {
+  tryout: {
+    bagian: [
+      { judul: "Daftar paket try out SKD CPNS 2026",
+        paragraf: [`Tersedia ${CONFIG.paketSkd.length} paket try out. Setiap paket berisi 110 soal lengkap TWK, TIU, dan TKP, jadi Anda bisa mengulang simulasi dengan soal yang berbeda.`],
+        tabel: { kepala: ["Paket", "Jumlah soal", "Waktu", "Tingkat kesulitan"], baris: [...CONFIG.paketSkd].reverse().map((p) => [`Try Out SKD ${p}`, "110", `${CONFIG.skd.waktuMenit} menit`, CONFIG.tingkat[p] || "Sedang"]) } },
+      { judul: "Susunan soal dan penilaian", tabel: tabelStruktur, daftar: SKD.skor.slice(0, 2) },
+      { judul: "Cara mengerjakan try out",
+        daftar: ["Pilih paket, lalu tekan Mulai try out. Timer 100 menit langsung berjalan.", "Pindah soal lewat daftar nomor, dan tandai ragu-ragu untuk soal yang ingin dicek lagi.", "Setelah selesai, lihat skor TWK, TIU, dan TKP beserta statusnya terhadap ambang batas.", "Baca pembahasan soal yang salah sebelum mencoba paket berikutnya."] },
+    ],
+    faq: [
+      ["Apakah harus daftar akun untuk ikut try out?", "Tidak. Try out bisa langsung dikerjakan. Akun hanya diperlukan untuk menyimpan riwayat dan progres lintas perangkat."],
+      ["Apakah try out bisa dilanjutkan jika keluar di tengah jalan?", "Bisa. Jawaban tersimpan di perangkat dan sesi dapat dilanjutkan lewat ikon notifikasi, tetapi waktu tetap berjalan seperti ujian sebenarnya."],
+    ],
+  },
+  dashboard: {
+    bagian: [
+      { judul: "Yang dilatih di setiap sub tes",
+        tabel: { kepala: ["Sub tes", "Soal per paket", "Ambang batas", "Materi"], baris: SKD.struktur.map(([k, n, s, , a], i) => [`${k} (${n})`, String(s), a, SKD.materi[i][1].join("; ")]) } },
+      { judul: "Cara memakai latihan per sub tes",
+        daftar: ["Pilih paket, lalu tekan TWK, TIU, atau TKP.", "Atur jumlah soal dan lama pengerjaan, atau pilih tanpa batas waktu saat baru mempelajari materi.", "Kerjakan, lalu pelajari pembahasan soal yang salah.", "Setelah skor stabil di atas ambang batas, lanjutkan ke try out penuh 110 soal."] },
+      { judul: "Sub tes mana yang didahulukan?",
+        paragraf: ["Mulai dari sub tes yang skornya paling jauh dari ambang batas, karena TWK, TIU, dan TKP harus lolos ketiganya. Kalau belum tahu bagian terlemah, kerjakan satu try out penuh lebih dulu."] },
+    ],
+    faq: [
+      ["Apakah jumlah soal latihan bisa diatur?", "Bisa. Jumlahnya mulai dari 1 soal sampai seluruh soal sub tes di paket itu, dengan waktu yang juga bisa diatur."],
+      ["Apa bedanya latihan dan try out?", "Latihan berfokus pada satu sub tes dengan jumlah soal dan waktu bebas. Try out mengikuti format SKD: 110 soal dalam 100 menit."],
+    ],
+  },
+  info: {
+    bagian: [
+      { judul: "Jadwal seleksi CPNS 2026", tabel: { kepala: ["No", "Kegiatan", "Jadwal"], baris: JADWAL.map(([k, j], i) => [String(i + 1), k, j]) } },
+      { judul: `Daftar instansi pembuka formasi (${INSTANSI.length})`, daftar: INSTANSI },
+      { judul: "Kisi-kisi SKD: struktur dan penilaian", tabel: tabelStruktur, daftar: SKD.skor },
+      { judul: "Kisi-kisi SKD: materi per tes", daftar: SKD.materi.map(([k, m]) => `${k}: ${m.join("; ")}`) },
+      { judul: "Nilai ambang batas SKD 2026", tabel: { kepala: ["Jenis kebutuhan", "Ambang batas"], baris: AMBANG } },
+      { judul: "Persyaratan pelamar", daftar: SYARAT },
+      { judul: "Kebutuhan khusus", daftar: KHUSUS.map(([a, b]) => `${a}: ${b}`) },
+      { judul: "Seleksi Kompetensi Bidang (SKB)", daftar: SKB },
+      { judul: "Penggunaan nilai SKD tahun 2024", daftar: NILAI_LAMA },
+    ],
+  },
+};
+
 export const URUTAN_HALAMAN = Object.keys(HALAMAN);
 
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;");
@@ -348,5 +396,5 @@ export function htmlKonten(k) {
   const soal = (a = []) => a.map((q, i) => `<h3>Soal ${i + 1}</h3><p>${esc(q.teks)}</p><ol type="A">${Object.entries(q.opsi).map(([o, t]) => `<li>${esc(t)}</li>`).join("")}</ol><p>Jawaban: ${q.kunci}. ${esc(q.bahas)}</p>`).join("");
   return `<h1>${esc(k.h1)}</h1><p>${esc(k.intro)}</p>` +
     k.bagian.map((b) => `<h2>${esc(b.judul)}</h2>${p(b.paragraf)}${b.tabel ? tabel(b.tabel) : ""}${ul(b.daftar)}${soal(b.soal)}${p(b.paragraf2)}`).join("") +
-    `<h2>Pertanyaan yang sering diajukan</h2>` + k.faq.map(([q, a]) => `<h3>${esc(q)}</h3><p>${esc(a)}</p>`).join("");
+    (k.faq ? `<h2>Pertanyaan yang sering diajukan</h2>` : "") + (k.faq || []).map(([q, a]) => `<h3>${esc(q)}</h3><p>${esc(a)}</p>`).join("");
 }

@@ -5,11 +5,12 @@ import { CONFIG } from "../../config.js";
 import { TOTAL_SOAL } from "../lib/helpers.js";
 import { FAQ, pathDariView } from "../lib/rute.js";
 import { HALAMAN } from "../data/konten.js";
+import { statusCpns } from "../data/infoCpns.js";
 
 const FITUR = [
   ["clock", "Simulasi penuh seperti tes CPNS", "110 soal dengan timer 100 menit, lengkap dengan daftar nomor soal dan tombol ragu-ragu."],
   ["layers", "Latihan per sub tes", "Fokus ke TWK, TIU, atau TKP saja sesuai bagian yang ingin diperkuat."],
-  ["sliders", "Waktu dan jumlah soal bisa diatur", "Tidak harus 110 menit penuh. Pilih sendiri jumlah soal dan durasinya, atau kerjakan tanpa batas waktu."],
+  ["sliders", "Waktu dan jumlah soal bisa diatur", "Tidak harus 100 menit penuh. Pilih sendiri jumlah soal dan durasinya, atau kerjakan tanpa batas waktu."],
   ["check", "Penilaian sesuai skema SKD", "Skor TWK, TIU, dan TKP dihitung dengan skema SKD dan dibandingkan dengan batas lulus."],
   ["trend", "Progres dan riwayat tercatat", "Hasil setiap tes tersimpan di perangkat Anda, jadi perkembangan skor bisa dipantau."],
   ["unlock", "Gratis, tanpa fitur terkunci", "Semua fitur bisa dipakai tanpa biaya dan tanpa daftar akun."],
@@ -22,7 +23,7 @@ const PANDUAN = {
   tkp: ["sliders", "Contoh soal karakteristik pribadi"],
   tips: ["bookmark", "Strategi belajar dan saat ujian"],
   jadwal: ["clock", "Tahapan seleksi dari awal hingga akhir"],
-  instansi: ["book", "Kementerian, lembaga, dan pemda"],
+  instansi: ["book", "Kementerian dan lembaga pembuka formasi"],
 };
 const CHIPS = [
   ["a", "clock", "linear-gradient(135deg,#2f6bff,#1d3fa6)", "Timer CAT", "100 menit real time"],
@@ -39,12 +40,11 @@ export default function Landing() {
     <>
       <section className="land">
         <motion.div className="land-copy" variants={tumbuh} initial="hidden" animate="show">
-          <motion.span className="badge" variants={naik}><i className="live" />CPNS 2026 telah resmi dibuka</motion.span>
-          <motion.h1 variants={naik}>Siap SKD? Jangan tunggu <mark>“nanti aja”.</mark></motion.h1>
-          <motion.p className="tagline" variants={naik}>Platform latihan tes CPNS gratis full fitur</motion.p>
-          <motion.p variants={naik}>Pendaftaran CPNS sudah di depan mata. Latih TWK, TIU, dan TKP dengan soal berwaktu ala CAT, lengkap dengan pembahasan.</motion.p>
+          <motion.span className="badge" variants={naik}><i className="live" />{statusCpns()}</motion.span>
+          <motion.h1 variants={naik}><span className="tagline">Latihan Tes CPNS 2026 Gratis</span> Siap SKD? Jangan tunggu <mark>“nanti aja”.</mark></motion.h1>
+          <motion.p variants={naik}>SKD CPNS 2026 dijadwalkan 2 sampai 21 Februari 2027. Latih TWK, TIU, dan TKP dengan soal berwaktu ala CAT, lengkap dengan pembahasan.</motion.p>
           <motion.div className="cta-row" variants={naik}>
-            <button className="cta" onClick={() => go("tryout")}>Coba try out gratis <Icon n="arrow" /></button>
+            <a className="cta" href={pathDariView("tryout")} onClick={(e) => { e.preventDefault(); go("tryout"); }}>Coba try out gratis <Icon n="arrow" /></a>
             <button className="ghost" onClick={() => go("dashboard")}>Lihat paket</button>
           </motion.div>
           <motion.div className="stats3" variants={naik}>
@@ -75,7 +75,7 @@ export default function Landing() {
           <h2>Informasi CPNS 2026</h2>
           <p>Jadwal seleksi, daftar instansi, dan kisi-kisi SKD terbaru dalam satu halaman.</p>
         </div>
-        <button className="cta" onClick={() => go("info")}>Lihat informasi <Icon n="arrow" /></button>
+        <a className="cta" href={pathDariView("info")} onClick={(e) => { e.preventDefault(); go("info"); }}>Lihat informasi CPNS <Icon n="arrow" /></a>
       </section>
       <section className="panduan" aria-labelledby="panduan-j">
         <h2 id="panduan-j">Panduan SKD CPNS 2026</h2>

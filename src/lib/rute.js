@@ -67,7 +67,7 @@ export const RUTE = {
   jadwal: {
     path: "/jadwal-seleksi-cpns-2026",
     title: "Jadwal Seleksi CPNS 2026 Lengkap: Pendaftaran, SKD, SKB",
-    desc: "Jadwal seleksi CPNS 2026 lengkap: pendaftaran sampai 21 Desember 2026, SKD 2 sampai 21 Februari 2027, SKB, dan pengumuman hasil akhir.",
+    desc: "Jadwal seleksi CPNS 2026 lengkap: pendaftaran diperpanjang sampai 27 Desember 2026, SKD 2 sampai 21 Februari 2027, SKB, dan pengumuman hasil akhir.",
     index: true,
   },
   instansi: {
@@ -113,6 +113,13 @@ RUTE.jadwal.h1 = "Jadwal Seleksi CPNS 2026";
 RUTE.instansi.h1 = "Instansi Pembuka Formasi CPNS 2026";
 RUTE.info.h1 = "Informasi CPNS 2026";
 RUTE.info.isi = "Jadwal seleksi CPNS 2026, daftar instansi pembuka formasi, syarat pendaftaran, kisi-kisi SKD, dan nilai ambang batas (passing grade) SKD.";
+
+// Tanggal perubahan isi terakhir, dipakai untuk lastmod di sitemap dan tanggal "Diperbarui".
+// Ubah hanya bila isi halamannya benar-benar berubah: Google mengabaikan lastmod yang tidak akurat.
+export const UBAH = {
+  home: "2026-12-22", tryout: "2026-12-22", dashboard: "2026-12-22", info: "2026-12-22", jadwal: "2026-12-22",
+  passing: "2026-12-15", kisi: "2026-12-15", twk: "2026-12-15", tiu: "2026-12-15", tkp: "2026-12-15", tips: "2026-12-15", instansi: "2026-12-15",
+};
 
 // Pertanyaan umum: tampil di beranda dan dipakai sebagai data terstruktur FAQPage.
 export const FAQ = [
