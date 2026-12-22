@@ -14,9 +14,15 @@ export default function Footer({ ringkas }) {
       <div className="foot-in">
         {!ringkas && <div className="brand"><Brand size={28} /></div>}
         {ringkas && pintasan}
-        <p>Latihan mandiri Seleksi Kompetensi Dasar (TWK, TIU, TKP). Tidak berafiliasi dengan BKN, dan hasil latihan tidak menjamin kelulusan.</p>
+        <p>{ringkas ? "Latihan mandiri Seleksi Kompetensi Dasar (TWK, TIU, TKP). Tidak berafiliasi dengan BKN, dan hasil latihan tidak menjamin kelulusan." : "Latihan mandiri SKD CPNS. Tidak berafiliasi dengan BKN."}</p>
         {!ringkas && pintasan}
-        {!ringkas && <nav aria-label="Panduan SKD">{Object.keys(HALAMAN).map((v) => <Fragment key={v}>{l(v, RUTE[v].h1)}</Fragment>)}</nav>}
+        {/* dilipat agar ringkas; tautannya tetap ada di DOM sehingga tetap terbaca mesin pencari */}
+        {!ringkas && (
+          <details className="foot-panduan">
+            <summary>Panduan SKD CPNS 2026</summary>
+            <nav aria-label="Panduan SKD">{Object.keys(HALAMAN).map((v) => <Fragment key={v}>{l(v, RUTE[v].h1)}</Fragment>)}</nav>
+          </details>
+        )}
         <small>© {new Date().getFullYear()} Latihan CPNS</small>
       </div>
     </footer>

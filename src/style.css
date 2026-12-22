@@ -264,10 +264,17 @@ header .nav-x,header nav a .nav-ic{display:none}
 #foot .brand-t b{font-size:15px}
 #foot .brand-t small{font-size:9px}
 #foot p{margin:0;max-width:34rem;font-size:13px;color:var(--ink2)}
-#foot nav{display:flex;gap:21px;flex-wrap:wrap}
+#foot nav{display:flex;gap:8px 14px;flex-wrap:wrap}
 #foot nav a{font-size:13px;font-weight:600;color:var(--ink2);text-decoration:none}
 #foot nav a:hover{color:var(--pri)}
 #foot small{font-size:13px;color:var(--muted)}
+.foot-panduan{border-block:1px solid var(--line2)}
+.foot-panduan summary{display:flex;justify-content:space-between;align-items:center;min-height:48px;cursor:pointer;list-style:none;font-size:13px;font-weight:700}
+.foot-panduan summary::-webkit-details-marker{display:none}
+.foot-panduan summary::after{content:"+";font-size:20px;color:var(--pri)}
+.foot-panduan[open] summary::after{content:"−"}
+#foot .foot-panduan nav{flex-direction:column;gap:0;padding-bottom:8px}
+#foot .foot-panduan nav a{padding:7px 0;font-weight:500}
 
 /* notifikasi */
 header .bell{position:relative;display:inline-flex;width:44px;height:44px;padding:0}
