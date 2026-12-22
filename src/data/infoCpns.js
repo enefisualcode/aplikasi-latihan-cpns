@@ -2,33 +2,34 @@
 // Lampiran Surat Dinas BKN No. 7758/B-KS.04.01/SD/K/2026 (24 Nov 2026), dan Surat Kepala BKN
 // No. 9002/B-KS.04.01/SD/K/2026 (21 Des 2026): pendaftaran diperpanjang sampai 27 Desember, tahap lain tetap.
 
+// [kegiatan, teks jadwal, mulai, akhir]. Bila jadwal berubah, ubah teks DAN tanggalnya (status memakai tanggal).
 export const JADWAL = [
-  ["Pengumuman seleksi", "25 November s.d. 9 Desember 2026"],
-  ["Pendaftaran seleksi", "27 November s.d. 27 Desember 2026 (diperpanjang)"],
-  ["Seleksi administrasi", "27 November 2026 s.d. 4 Januari 2027"],
-  ["Pengumuman hasil seleksi administrasi", "5 s.d. 8 Januari 2027"],
-  ["Masa sanggah", "9 s.d. 11 Januari 2027"],
-  ["Jawab sanggah", "9 s.d. 13 Januari 2027"],
-  ["Pengumuman pasca masa sanggah", "14 s.d. 16 Januari 2027"],
-  ["Pemetaan lokasi SKD CPNS", "17 s.d. 22 Januari 2027"],
-  ["Penjadwalan SKD CPNS", "23 s.d. 26 Januari 2027"],
-  ["Pengumuman daftar peserta, waktu, dan tempat SKD CPNS", "27 Januari s.d. 1 Februari 2027"],
-  ["Pelaksanaan SKD CPNS", "2 s.d. 21 Februari 2027"],
-  ["Pengolahan nilai SKD CPNS", "17 s.d. 28 Februari 2027"],
-  ["Pengumuman hasil SKD CPNS", "1 s.d. 7 Maret 2027"],
-  ["Pemetaan titik lokasi SKB CPNS dengan CAT", "16 s.d. 17 Maret 2027"],
-  ["Pemilihan titik lokasi SKB dengan CAT oleh peserta", "18 s.d. 20 Maret 2027"],
-  ["Penjadwalan SKB CPNS dengan CAT", "21 s.d. 23 Maret 2027"],
-  ["Pengumuman daftar peserta, waktu, dan tempat SKB dengan CAT", "24 s.d. 29 Maret 2027"],
-  ["Pelaksanaan SKB CPNS", "30 Maret s.d. 6 April 2027"],
-  ["Pelaksanaan SKB CPNS non CAT", "3 s.d. 12 April 2027"],
-  ["Integrasi nilai SKD dan SKB CPNS", "13 s.d. 17 April 2027"],
-  ["Pengumuman hasil CPNS", "15 s.d. 20 April 2027"],
-  ["Masa sanggah", "21 s.d. 23 April 2027"],
-  ["Jawab sanggah", "21 s.d. 24 April 2027"],
-  ["Pengolahan seleksi hasil sanggah", "25 s.d. 28 April 2027"],
-  ["Pengumuman pasca masa sanggah", "29 April s.d. 2 Mei 2027"],
-  ["Pengisian DRH NIP CPNS", "3 s.d. 17 Mei 2027"],
+  ["Pengumuman seleksi", "25 November s.d. 9 Desember 2026", "2026-11-25", "2026-12-09"],
+  ["Pendaftaran seleksi", "27 November s.d. 27 Desember 2026 (diperpanjang)", "2026-11-27", "2026-12-27"],
+  ["Seleksi administrasi", "27 November 2026 s.d. 4 Januari 2027", "2026-11-27", "2027-01-04"],
+  ["Pengumuman hasil seleksi administrasi", "5 s.d. 8 Januari 2027", "2027-01-05", "2027-01-08"],
+  ["Masa sanggah", "9 s.d. 11 Januari 2027", "2027-01-09", "2027-01-11"],
+  ["Jawab sanggah", "9 s.d. 13 Januari 2027", "2027-01-09", "2027-01-13"],
+  ["Pengumuman pasca masa sanggah", "14 s.d. 16 Januari 2027", "2027-01-14", "2027-01-16"],
+  ["Pemetaan lokasi SKD CPNS", "17 s.d. 22 Januari 2027", "2027-01-17", "2027-01-22"],
+  ["Penjadwalan SKD CPNS", "23 s.d. 26 Januari 2027", "2027-01-23", "2027-01-26"],
+  ["Pengumuman daftar peserta, waktu, dan tempat SKD CPNS", "27 Januari s.d. 1 Februari 2027", "2027-01-27", "2027-02-01"],
+  ["Pelaksanaan SKD CPNS", "2 s.d. 21 Februari 2027", "2027-02-02", "2027-02-21"],
+  ["Pengolahan nilai SKD CPNS", "17 s.d. 28 Februari 2027", "2027-02-17", "2027-02-28"],
+  ["Pengumuman hasil SKD CPNS", "1 s.d. 7 Maret 2027", "2027-03-01", "2027-03-07"],
+  ["Pemetaan titik lokasi SKB CPNS dengan CAT", "16 s.d. 17 Maret 2027", "2027-03-16", "2027-03-17"],
+  ["Pemilihan titik lokasi SKB dengan CAT oleh peserta", "18 s.d. 20 Maret 2027", "2027-03-18", "2027-03-20"],
+  ["Penjadwalan SKB CPNS dengan CAT", "21 s.d. 23 Maret 2027", "2027-03-21", "2027-03-23"],
+  ["Pengumuman daftar peserta, waktu, dan tempat SKB dengan CAT", "24 s.d. 29 Maret 2027", "2027-03-24", "2027-03-29"],
+  ["Pelaksanaan SKB CPNS", "30 Maret s.d. 6 April 2027", "2027-03-30", "2027-04-06"],
+  ["Pelaksanaan SKB CPNS non CAT", "3 s.d. 12 April 2027", "2027-04-03", "2027-04-12"],
+  ["Integrasi nilai SKD dan SKB CPNS", "13 s.d. 17 April 2027", "2027-04-13", "2027-04-17"],
+  ["Pengumuman hasil CPNS", "15 s.d. 20 April 2027", "2027-04-15", "2027-04-20"],
+  ["Masa sanggah", "21 s.d. 23 April 2027", "2027-04-21", "2027-04-23"],
+  ["Jawab sanggah", "21 s.d. 24 April 2027", "2027-04-21", "2027-04-24"],
+  ["Pengolahan seleksi hasil sanggah", "25 s.d. 28 April 2027", "2027-04-25", "2027-04-28"],
+  ["Pengumuman pasca masa sanggah", "29 April s.d. 2 Mei 2027", "2027-04-29", "2027-05-02"],
+  ["Pengisian DRH NIP CPNS", "3 s.d. 17 Mei 2027", "2027-05-03", "2027-05-17"],
 ];
 
 export const INSTANSI = [
@@ -48,6 +49,14 @@ export function statusCpns(kini = new Date()) {
   if (!lewat("2027-02-02")) return "SKD CPNS 2026: 2 s.d. 21 Februari 2027";
   if (!lewat("2027-02-22")) return "SKD CPNS 2026 sedang berlangsung";
   return "Latihan SKD CPNS gratis";
+}
+
+// Status satu tahap menurut tanggal hari ini di WIB; tahap baru selesai setelah tanggal akhirnya lewat.
+export function statusTahap(mulai, akhir, kini = new Date()) {
+  const hari = new Date(kini.getTime() + 7 * 3600000).toISOString().slice(0, 10);
+  if (hari > akhir) return { status: "selesai" };
+  if (hari < mulai) return { status: "nanti" };
+  return { status: "jalan", sisa: Math.round((Date.parse(akhir) - Date.parse(hari)) / 86400000) };
 }
 
 // Ringkasan angka SKD

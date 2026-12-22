@@ -2,7 +2,7 @@ import { motion } from "motion/react";
 import { useApp } from "../lib/context.js";
 import { HALAMAN } from "../data/konten.js";
 import { pathDariView } from "../lib/rute.js";
-import { JADWAL, INSTANSI, RINGKAS, SKD, AMBANG, SYARAT, KHUSUS, SKB, NILAI_LAMA } from "../data/infoCpns.js";
+import { JADWAL, INSTANSI, RINGKAS, SKD, AMBANG, SYARAT, KHUSUS, SKB, NILAI_LAMA, statusTahap } from "../data/infoCpns.js";
 
 const Daftar = ({ items }) => <ul className="info-list">{items.map((t) => <li key={t}>{t}</li>)}</ul>;
 
@@ -12,6 +12,21 @@ function Bagian({ judul, buka, children }) {
       <summary><h2 className="h3">{judul}</h2></summary>
       <div className="info-body">{children}</div>
     </details>
+  );
+}
+
+function BarisJadwal({ no, kegiatan, jadwal, mulai, akhir }) {
+  const { status, sisa } = statusTahap(mulai, akhir);
+  return (
+    <tr className={`tahap-${status}`}>
+      <td>{no}</td>
+      <td>
+        {kegiatan}
+        {status === "selesai" && <span className="tahap-label">✓ Selesai</span>}
+        {status === "jalan" && <><span className="tahap-label">● Berlangsung</span><span className="tahap-sisa">{sisa ? `sisa ${sisa} hari` : "hari terakhir"}</span></>}
+      </td>
+      <td>{jadwal}</td>
+    </tr>
   );
 }
 
@@ -28,8 +43,9 @@ export default function InfoCpns() {
       <Bagian judul="Jadwal seleksi CPNS 2026" buka>
         <table className="info-tbl">
           <thead><tr><th>No</th><th>Kegiatan</th><th>Jadwal</th></tr></thead>
-          <tbody>{JADWAL.map(([k, j], i) => <tr key={i}><td>{i + 1}</td><td>{k}</td><td>{j}</td></tr>)}</tbody>
+          <tbody>{JADWAL.map(([k, j, mulai, akhir], i) => <BarisJadwal key={i} no={i + 1} kegiatan={k} jadwal={j} mulai={mulai} akhir={akhir} />)}</tbody>
         </table>
+        <p className="muted small">Status dihitung otomatis dari jadwal resmi (WIB) dan dapat berubah.</p>
       </Bagian>
 
       <Bagian judul={`Daftar instansi pembuka formasi (${INSTANSI.length})`}>
