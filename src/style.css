@@ -352,6 +352,20 @@ header .bell .dot{position:absolute;top:9px;right:10px;width:8px;height:8px;bord
 .info-dl{margin:0;display:grid;gap:13px}.info-dl dt{font-weight:700}.info-dl dd{margin:2px 0 0;font-size:14px;color:var(--ink2)}
 .small{font-size:12px}
 .info-cta{max-width:987px;width:calc(100% - 42px);margin:0 auto;padding:21px;display:flex;flex-direction:column;gap:13px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:var(--r-k)}
+.pelamar{width:calc(100% - 42px);max-width:987px;margin:0 auto 13px;padding:21px;background:var(--card);border:1px solid var(--line);border-radius:var(--r-k)}
+.pelamar h2{margin:0 0 4px;font-size:22px}.pelamar p{margin:0;font-size:13px;color:var(--ink2)}
+.pelamar-total{display:grid;gap:10px;margin:13px 0}
+.pelamar-total div{display:flex;flex-direction:column;padding:13px;background:var(--sunk);border-radius:var(--r-c)}
+.pelamar-total span{font-size:13px;font-weight:700}.pelamar-total small{font-size:12px;color:var(--ink2)}
+.pelamar-total b{font-size:36px;line-height:1.2;font-weight:800;color:var(--pri);font-variant-numeric:tabular-nums}
+.pelamar summary{display:flex;justify-content:space-between;align-items:center;min-height:44px;cursor:pointer;list-style:none;font-size:14px;font-weight:700;border-top:1px solid var(--line2)}
+.pelamar summary::-webkit-details-marker{display:none}
+.pelamar summary::after{content:"+";font-size:22px;color:var(--pri)}
+.pelamar details[open] summary::after{content:"−"}
+.pelamar table{width:100%;border-collapse:collapse;font-size:12px}
+.pelamar th,.pelamar td{padding:7px 4px;border-bottom:1px solid var(--line2);text-align:right;vertical-align:top}
+.pelamar th:first-child,.pelamar td:first-child{text-align:left}
+@media(min-width:640px){.pelamar-total{grid-template-columns:1fr 1fr}.pelamar table{font-size:14px}}
 .info-cta h2{margin:0 0 4px;font-size:22px}.info-cta p{margin:0;color:var(--ink2)}
 @media(min-width:800px){.info-stats{grid-template-columns:repeat(4,1fr)}.info-cta{flex-direction:row;align-items:center;justify-content:space-between}}
 

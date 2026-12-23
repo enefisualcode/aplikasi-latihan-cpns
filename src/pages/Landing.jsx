@@ -1,6 +1,7 @@
 import { MotionConfig, motion } from "motion/react";
 import { useApp } from "../lib/context.js";
 import Icon from "../components/Icon.jsx";
+import Pelamar from "../components/Pelamar.jsx";
 import { CONFIG } from "../../config.js";
 import { TOTAL_SOAL } from "../lib/helpers.js";
 import { FAQ, pathDariView } from "../lib/rute.js";
@@ -73,6 +74,7 @@ export default function Landing() {
           </div>
         </motion.div>
       </section>
+      <Pelamar />
       <section className="info-cta">
         <div>
           <h2>Informasi CPNS 2026</h2>

@@ -20,3 +20,10 @@ test("tanggal setiap tahap cocok dengan teks jadwalnya", () => {
     assert.ok(teks.startsWith(`${Number(mulai.slice(8))} `), kegiatan);
   }
 });
+
+test("jumlah per instansi sama dengan total pelamar dan submit", async () => {
+  const { PELAMAR } = await import("../src/data/pelamar.js");
+  const jumlah = (i) => PELAMAR.instansi.reduce((a, r) => a + r[i], 0);
+  assert.equal(jumlah(1), PELAMAR.totalPelamar);
+  assert.equal(jumlah(2), PELAMAR.totalSubmit);
+});
