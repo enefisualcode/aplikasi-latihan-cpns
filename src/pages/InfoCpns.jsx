@@ -1,6 +1,7 @@
 import { motion } from "motion/react";
 import { useApp } from "../lib/context.js";
-import { HALAMAN } from "../data/konten.js";
+import { PANDUAN } from "../data/panduan.jsx";
+import IkonPanduan from "../components/IkonPanduan.jsx";
 import { pathDariView } from "../lib/rute.js";
 import { JADWAL, INSTANSI, RINGKAS, SKD, AMBANG, SYARAT, KHUSUS, SKB, NILAI_LAMA, statusTahap } from "../data/infoCpns.js";
 
@@ -91,11 +92,20 @@ export default function InfoCpns() {
         <Daftar items={NILAI_LAMA} />
       </Bagian>
 
-      <div className="row"><button className="pri" onClick={() => go("tryout")}>Mulai try out SKD</button><button onClick={() => go("home")}>Kembali</button></div>
-      <nav className="baca-juga" aria-label="Baca juga">
-        <h2 className="h4">Panduan lengkap</h2>
-        <ul>{Object.keys(HALAMAN).map((v) => <li key={v}><a href={pathDariView(v)} onClick={(e) => { e.preventDefault(); go(v); }}>{HALAMAN[v].h1}</a></li>)}</ul>
+      <button className="pri info-mulai" onClick={() => go("tryout")}>Mulai try out SKD →</button>
+      <nav className="info-panduan" aria-label="Baca juga">
+        <h2>Panduan lengkap</h2>
+        <ul>
+          {PANDUAN.map(([v, , ikon, label]) => (
+            <li key={v}>
+              <a href={pathDariView(v)} onClick={(e) => { e.preventDefault(); go(v); }}>
+                <span><IkonPanduan size={18}>{ikon}</IkonPanduan></span>{label}
+              </a>
+            </li>
+          ))}
+        </ul>
       </nav>
+      <a className="info-kembali" href={pathDariView("home")} onClick={(e) => { e.preventDefault(); go("home"); }}>‹ Kembali ke beranda</a>
     </>
   );
 }
