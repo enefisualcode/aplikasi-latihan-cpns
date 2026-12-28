@@ -30,6 +30,7 @@ export default function Pelamar() {
       </div>
       <details>
         <summary>Rincian per instansi ({PELAMAR.instansi.length})</summary>
+        {PELAMAR.rincianPer !== PELAMAR.per && <p>Rincian ini data {PELAMAR.rincianPer}, belum mengikuti total terbaru.</p>}
         <table>
           <thead><tr><th>Instansi</th><th>Pelamar</th><th>Submit</th></tr></thead>
           <tbody>{PELAMAR.instansi.map(([n, p, s]) => <tr key={n}><td>{n}</td><td>{angka(p)}</td><td>{angka(s)}</td></tr>)}</tbody>

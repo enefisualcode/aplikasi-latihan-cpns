@@ -1,9 +1,10 @@
 // Jumlah pelamar CPNS dari unggahan BKN (@bkngoidofficial).
-// Cara memperbarui: ganti tanggal, total, dan angka per instansi, lalu jalankan `npm test`.
+// Cara memperbarui: ganti tanggal dan total (juga angka per instansi + rincianPer bila ada), lalu jalankan `npm test`.
 export const PELAMAR = {
-  per: "27 Desember 2026, 08.30 WIB",
-  totalPelamar: 3756237,
-  totalSubmit: 3365170,
+  per: "28 Desember 2026, 07.30 WIB",
+  rincianPer: "27 Desember 2026, 08.30 WIB", // waktu data tabel per instansi
+  totalPelamar: 3900143,
+  totalSubmit: 3635414,
   // [instansi, pelamar, submit]
   instansi: [
     ["Kementerian Kehutanan", 611568, 541925],

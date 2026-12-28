@@ -24,6 +24,8 @@ test("tanggal setiap tahap cocok dengan teks jadwalnya", () => {
 test("jumlah per instansi sama dengan total pelamar dan submit", async () => {
   const { PELAMAR } = await import("../src/data/pelamar.js");
   const jumlah = (i) => PELAMAR.instansi.reduce((a, r) => a + r[i], 0);
-  assert.equal(jumlah(1), PELAMAR.totalPelamar);
-  assert.equal(jumlah(2), PELAMAR.totalSubmit);
+  // Rincian bisa lebih lama daripada total (unggahan BKN tidak selalu memuatnya): saat itu jumlahnya tidak boleh melebihi total.
+  const cek = PELAMAR.rincianPer === PELAMAR.per ? assert.equal : (a, b) => assert.ok(a <= b, `${a} > ${b}`);
+  cek(jumlah(1), PELAMAR.totalPelamar);
+  cek(jumlah(2), PELAMAR.totalSubmit);
 });
