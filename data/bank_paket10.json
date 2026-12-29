@@ -913,7 +913,8 @@
   "pembahasan": "Yang ditanyakan: Apakah Tangki B dapat terisi penuh dalam waktu kurang dari 20 menit ($t<20$)?\n\nPernyataan (1): Tangki B diisi menggunakan 6 pompa.\nNamun, belum diketahui apakah kapasitas Tangki B sama dengan Tangki A, sehingga waktu pengisian Tangki B belum dapat ditentukan.\nPernyataan (1) saja tidak cukup.\n\nPernyataan (2): Kapasitas Tangki A dan Tangki B sama.\nNamun, jumlah pompa untuk Tangki B belum diketahui, sehingga waktu pengisian Tangki B belum dapat ditentukan.\nPernyataan (2) saja tidak cukup.\n\nPernyataan (1) dan (2) bersama-sama:\nKarena debit setiap pompa sama dan kapasitas kedua tangki sama, digunakan perbandingan berbalik nilai:\n\n4 × 30 = 6 × $t$\n120 = 6$t$\n\n$t$ = 20 menit\nWaktu pengisian Tangki B tepat 20 menit, sehingga tidak kurang dari 20 menit. Artinya, Tangki B tidak dapat terisi penuh dalam waktu kurang dari 20 menit.\nPertanyaan dapat dijawab dengan pasti (jawabannya “tidak”), sehingga kedua pernyataan harus digunakan bersama-sama.\nJawaban: C",
   "gambar": [
    "/soal-img/62335ec32c8148d1a9a71297926277d6.png"
-  ]
+  ],
+  "video_pembahasan": "https://youtube.com/watch?v=MuxVlpJpKvo"
  },
  {
   "id": "S10-053",
@@ -935,7 +936,8 @@
   ],
   "gambar_pembahasan": [
    "/soal-img/5d78b510750c47808e2f8f8d968e038d.png"
-  ]
+  ],
+  "video_pembahasan": "https://youtube.com/watch?v=kDEVp7ujVn0"
  },
  {
   "id": "S10-054",
@@ -954,7 +956,8 @@
   "pembahasan": "Informasi yang diberikan:\n(1) Bayu duduk berhadapan dengan Eka.\n(2) Citra duduk tepat di antara Eka dan Fajar.\nRina duduk tepat di sebelah kiri Bayu.\nSusunannya menjadi sebagai berikut:\n\nKemudian sesuaikan dengan tiap pernyataan:\nA. Dimas duduk berhadapan dengan Bayu. (Salah, Bayu berhadapan dengan Eka)\nB. Fajar duduk bersebelahan dengan Eka. (Salah, Fajar duduk di antara Citra dan Bayu)\nC. Dimas duduk tepat di antara Rina dan Eka. (Benar)\nD. Rina duduk bersebelahan dengan Citra. (Salah, Rina berhadapan dengan Citra)\nE. Citra duduk berhadapan dengan Fajar. (Salah, Citra berhadapan dengan Rina)\nJawaban: C",
   "gambar_pembahasan": [
    "/soal-img/49cedfac96d7469e987c11e266aed8df.png"
-  ]
+  ],
+  "video_pembahasan": "https://youtube.com/watch?v=qQC4GVDN54s"
  },
  {
   "id": "S10-055",
@@ -973,7 +976,8 @@
   "pembahasan": "Al Faiz Panah\n\nArdi mencapai garis finis lebih dahulu daripada Bima dan Cahyo. Karena Bima lebih dahulu daripada Doni dan Cahyo lebih dahulu daripada Eko, Ardi juga pasti lebih dahulu daripada Doni dan Eko.\nDengan demikian, tidak ada pelari yang mencapai garis finis sebelum Ardi, sehingga Ardi pasti paling awal (meskipun urutan pelari lainnya tidak dapat dipastikan seluruhnya).\nJadi, pelari yang mencapai garis finis paling awal adalah Ardi.\nJawaban: E",
   "gambar_pembahasan": [
    "/soal-img/72408d7e83ce4d1496c5f03024391152.png"
-  ]
+  ],
+  "video_pembahasan": "https://youtube.com/watch?v=dZIBx8v1fUA"
  },
  {
   "id": "S10-056",
@@ -992,7 +996,8 @@
   "pembahasan": "Semen yang dibutuhkan minimal 300 kg, sedangkan kelebihan maksimal 20 kg. Maka, total semen harus berada pada rentang:\n300 kg $\\le$ total semen $\\le$ 320 kg\n\nA. 5 kemasan Q dan 3 kemasan R\nTotal semen:\n5(25) + 3(40) = 125 + 120\n= 245 kg\nKarena 245 < 300, jumlah semen tidak mencukupi. Tidak memenuhi ketentuan.\n\nB. 2 kemasan P, 4 kemasan R, dan 2 kemasan S\nTotal semen:\n2(20) + 4(40) + 2(50) = 40 + 160 + 100\n= 300 kg (memenuhi ketentuan)\nTotal harga:\n2(52.000) + 4(100.000) + 2(122.000) = 104.000 + 400.000 + 244.000\n= Rp748.000\n\nC. 3 kemasan R dan 3 kemasan T\nTotal semen:\n3(40) + 3(60) = 120 + 180\n= 300 kg (memenuhi ketentuan)\nTotal harga:\n3(100.000) + 3(150.000) = 300.000 + 450.000\n= Rp750.000\n\nD. 3 kemasan S dan 3 kemasan T\nTotal semen:\n3(50) + 3(60) = 150 + 180\n= 330 kg\nKelebihan semen: 330 − 300 = 30 kg. Karena 30 kg > 20 kg, tidak memenuhi ketentuan.\n\nE. 1 kemasan P, 2 kemasan R, dan 4 kemasan S\nTotal semen:\n1(20) + 2(40) + 4(50) = 20 + 80 + 200\n= 300 kg (memenuhi ketentuan)\nTotal harga:\n\n1(52.000) + 2(100.000) + 4(122.000) = 52.000 + 200.000 + 488.000\n= Rp740.000\n\nDari pilihan yang memenuhi ketentuan, total harganya adalah:\n$B$ = Rp748.000\n$C$ = Rp750.000\n$E$ = Rp740.000\nSehingga, harga terendah adalah Rp740.000 yang diperoleh dari 1 kemasan P, 2 kemasan R, dan 4 kemasan S.\nJawaban: E",
   "gambar": [
    "/soal-img/b6af9adff56448fca949132d5e684bd6.png"
-  ]
+  ],
+  "video_pembahasan": "https://youtube.com/watch?v=ohlx6EAYHz0"
  },
  {
   "id": "S10-057",
@@ -1022,7 +1027,8 @@
   "gambar_pembahasan": [
    "/soal-img/77935fb78464444aae2b3283d821c555.png",
    "/soal-img/c660b9bc7c794cfea794ddbb27e9488e.png"
-  ]
+  ],
+  "video_pembahasan": "https://youtube.com/watch?v=cS8puYlw6qc"
  },
  {
   "id": "S10-058",
@@ -1052,7 +1058,8 @@
   "gambar_pembahasan": [
    "/soal-img/274bf075ac3941948bdf8236ba08ea58.png",
    "/soal-img/fad6237589ca4d948acec980cb50e6f0.png"
-  ]
+  ],
+  "video_pembahasan": "https://youtube.com/watch?v=fEUh1rCCYTw"
  },
  {
   "id": "S10-059",
@@ -1082,7 +1089,8 @@
   "gambar_pembahasan": [
    "/soal-img/7ff6ff440f8b48ea83d536a011ed90b9.png",
    "/soal-img/b1d09a9e4b3f41de8093a70f0fba6b40.png"
-  ]
+  ],
+  "video_pembahasan": "https://youtube.com/watch?v=d7JaARFYGaY"
  },
  {
   "id": "S10-060",
@@ -1108,7 +1116,8 @@
   },
   "gambar_pembahasan": [
    "/soal-img/857f43cf6cdf4c09a7df3782ff9ccf9a.png"
-  ]
+  ],
+  "video_pembahasan": "https://youtube.com/watch?v=3XbV16L_9yo"
  },
  {
   "id": "S10-061",
@@ -1134,7 +1143,8 @@
   },
   "gambar_pembahasan": [
    "/soal-img/e8ae863f679d4b58b64948738a2f8ae1.png"
-  ]
+  ],
+  "video_pembahasan": "https://youtube.com/watch?v=5TQSJG_xoaE"
  },
  {
   "id": "S10-062",
@@ -1164,7 +1174,8 @@
   "gambar_pembahasan": [
    "/soal-img/adb490696e0f41cda715c5f25f5d7dd6.png",
    "/soal-img/5b8b4d791a0b41eabc161269b19c822b.png"
-  ]
+  ],
+  "video_pembahasan": "https://youtube.com/watch?v=R7Cc-4sPprc"
  },
  {
   "id": "S10-063",
@@ -1194,7 +1205,8 @@
   "gambar_pembahasan": [
    "/soal-img/0530e9d59b0a4ea595ea74b90b082353.png",
    "/soal-img/95b5782348034e48b345939f1fa63908.png"
-  ]
+  ],
+  "video_pembahasan": "https://youtube.com/watch?v=1xrp-PlH2C8"
  },
  {
   "id": "S10-064",
@@ -1224,7 +1236,8 @@
   "gambar_pembahasan": [
    "/soal-img/3b6b100403ff46f89aa553c784cee6df.png",
    "/soal-img/60f461e22543457ebf88e3bf2f0d2afd.png"
-  ]
+  ],
+  "video_pembahasan": "https://youtube.com/watch?v=2a_ZrV4RArY"
  },
  {
   "id": "S10-065",
@@ -1254,7 +1267,8 @@
   "gambar_pembahasan": [
    "/soal-img/d8330aea749e46c4b19ca1ec0a13da01.png",
    "/soal-img/74bb597bd58a479e976f2868a552b048.png"
-  ]
+  ],
+  "video_pembahasan": "https://youtube.com/watch?v=1phaVjwIdoU"
  },
  {
   "id": "S10-066",
@@ -1280,7 +1294,8 @@
   },
   "gambar_pembahasan": [
    "/soal-img/51118a9a7bc84672a189557d58bd7d19.jpg"
-  ]
+  ],
+  "video_pembahasan": "https://youtube.com/watch?v=NFH0WtcX0-E"
  },
  {
   "id": "S10-067",
@@ -1306,7 +1321,8 @@
   },
   "gambar_pembahasan": [
    "/soal-img/2e298949cc344733bfe22914a1166d2e.jpg"
-  ]
+  ],
+  "video_pembahasan": "https://youtube.com/watch?v=_bLch1pBCTs"
  },
  {
   "id": "S10-068",
@@ -1332,7 +1348,8 @@
   },
   "gambar_pembahasan": [
    "/soal-img/a94339c5a8864908a8bacce7e279a312.jpg"
-  ]
+  ],
+  "video_pembahasan": "https://youtube.com/watch?v=9M7JykdEbiI"
  },
  {
   "id": "S10-069",
@@ -1358,7 +1375,8 @@
   },
   "gambar_pembahasan": [
    "/soal-img/bc4a5da5a61d4a908d0866b6e4882aa9.jpg"
-  ]
+  ],
+  "video_pembahasan": "https://youtube.com/watch?v=8KgKMcKYPdo"
  },
  {
   "id": "S10-070",
@@ -1384,7 +1402,8 @@
   },
   "gambar_pembahasan": [
    "/soal-img/64facb17706b482a8aed0abe0bc1e38b.jpg"
-  ]
+  ],
+  "video_pembahasan": "https://youtube.com/watch?v=MOkpBfqOFMs"
  },
  {
   "id": "S10-071",
@@ -1410,7 +1429,8 @@
   },
   "gambar_pembahasan": [
    "/soal-img/37bc5515aacc47e581ad1b3a59356343.jpg"
-  ]
+  ],
+  "video_pembahasan": "https://youtube.com/watch?v=8A8EURsqMtM"
  },
  {
   "id": "S10-072",
@@ -1436,7 +1456,8 @@
   },
   "gambar_pembahasan": [
    "/soal-img/c11d949627e248e9ae8a218e3f97ab44.jpg"
-  ]
+  ],
+  "video_pembahasan": "https://youtube.com/watch?v=1ZPfNDK5l2w"
  },
  {
   "id": "S10-073",
@@ -1462,7 +1483,8 @@
   },
   "gambar_pembahasan": [
    "/soal-img/c07fa090fde9484d8056d190ca3e5701.jpg"
-  ]
+  ],
+  "video_pembahasan": "https://youtube.com/watch?v=ezgqt4y-4N0"
  },
  {
   "id": "S10-074",
@@ -1488,7 +1510,8 @@
   },
   "gambar_pembahasan": [
    "/soal-img/4326dff81130459380df25a74005bbf9.jpg"
-  ]
+  ],
+  "video_pembahasan": "https://youtube.com/watch?v=CNHOWS2GnQM"
  },
  {
   "id": "S10-075",
@@ -1514,7 +1537,8 @@
   },
   "gambar_pembahasan": [
    "/soal-img/b6cd1ff69eea4595afcb892679859160.jpg"
-  ]
+  ],
+  "video_pembahasan": "https://youtube.com/watch?v=bvzRz5_owPw"
  },
  {
   "id": "S10-076",
@@ -1540,7 +1564,8 @@
   },
   "gambar_pembahasan": [
    "/soal-img/cd649a1d121242d7b1cd28972834cfa0.jpg"
-  ]
+  ],
+  "video_pembahasan": "https://youtube.com/watch?v=4DUK6ItBSgE"
  },
  {
   "id": "S10-077",
@@ -1566,7 +1591,8 @@
   },
   "gambar_pembahasan": [
    "/soal-img/1e3bc369ec4f43d9b8525cf6f1eb6e87.jpg"
-  ]
+  ],
+  "video_pembahasan": "https://youtube.com/watch?v=_IReWjjfxhQ"
  },
  {
   "id": "S10-078",
@@ -1592,7 +1618,8 @@
   },
   "gambar_pembahasan": [
    "/soal-img/ff6edb2aeb1f4e3b8e91432a004100c9.jpg"
-  ]
+  ],
+  "video_pembahasan": "https://youtube.com/watch?v=dSOoeb6swcs"
  },
  {
   "id": "S10-079",
@@ -1618,7 +1645,8 @@
   },
   "gambar_pembahasan": [
    "/soal-img/a0b8979575fb4bb19488174887035790.jpg"
-  ]
+  ],
+  "video_pembahasan": "https://youtube.com/watch?v=v6hoEjpsWlU"
  },
  {
   "id": "S10-080",
@@ -1644,7 +1672,8 @@
   },
   "gambar_pembahasan": [
    "/soal-img/cb6931c2e52f42bda43abbacc63d2e51.jpg"
-  ]
+  ],
+  "video_pembahasan": "https://youtube.com/watch?v=ZsEMav2DQBI"
  },
  {
   "id": "S10-081",
@@ -1670,7 +1699,8 @@
   },
   "gambar_pembahasan": [
    "/soal-img/c1de024db62f40f7ba47bc3303f55478.jpg"
-  ]
+  ],
+  "video_pembahasan": "https://youtube.com/watch?v=c1QSvH2ocqA"
  },
  {
   "id": "S10-082",
@@ -1696,7 +1726,8 @@
   },
   "gambar_pembahasan": [
    "/soal-img/990fe8b195ff419b8a0f8e62a8afe80c.jpg"
-  ]
+  ],
+  "video_pembahasan": "https://youtube.com/watch?v=uOlQTHgPp_8"
  },
  {
   "id": "S10-083",
@@ -1722,7 +1753,8 @@
   },
   "gambar_pembahasan": [
    "/soal-img/f3184e9170374388b318538f376e3c3d.jpg"
-  ]
+  ],
+  "video_pembahasan": "https://youtube.com/watch?v=3ZTsvYN6ybQ"
  },
  {
   "id": "S10-084",
@@ -1748,7 +1780,8 @@
   },
   "gambar_pembahasan": [
    "/soal-img/9650f032ba9944bbaa7e1c52108e62b7.jpg"
-  ]
+  ],
+  "video_pembahasan": "https://youtube.com/watch?v=f-a7F68lVP8"
  },
  {
   "id": "S10-085",
@@ -1774,7 +1807,8 @@
   },
   "gambar_pembahasan": [
    "/soal-img/e37592c26aeb411da1b2f3ac6ab7b145.jpg"
-  ]
+  ],
+  "video_pembahasan": "https://youtube.com/watch?v=T0i3GzQgeDw"
  },
  {
   "id": "S10-086",
@@ -1800,7 +1834,8 @@
   },
   "gambar_pembahasan": [
    "/soal-img/0bf847e9918c4129ba2544c6c34a0b02.jpg"
-  ]
+  ],
+  "video_pembahasan": "https://youtube.com/watch?v=_wZvgwba2LQ"
  },
  {
   "id": "S10-087",
@@ -1826,7 +1861,8 @@
   },
   "gambar_pembahasan": [
    "/soal-img/dc601e696c334338af5d3bee6a3890b4.jpg"
-  ]
+  ],
+  "video_pembahasan": "https://youtube.com/watch?v=0MTn6ofAOWA"
  },
  {
   "id": "S10-088",
@@ -1852,7 +1888,8 @@
   },
   "gambar_pembahasan": [
    "/soal-img/2e17c9d29f46457083cfa83710e1cec6.jpg"
-  ]
+  ],
+  "video_pembahasan": "https://youtube.com/watch?v=WcxXoWLQQFM"
  },
  {
   "id": "S10-089",
@@ -1878,7 +1915,8 @@
   },
   "gambar_pembahasan": [
    "/soal-img/72c8b1f2b1334fc1856cf8aadae30039.jpg"
-  ]
+  ],
+  "video_pembahasan": "https://youtube.com/watch?v=4ymYawzGhAI"
  },
  {
   "id": "S10-090",
@@ -1904,7 +1942,8 @@
   },
   "gambar_pembahasan": [
    "/soal-img/6f05575302d441efb0da064994a4a094.jpg"
-  ]
+  ],
+  "video_pembahasan": "https://youtube.com/watch?v=No3RPfMmhi4"
  },
  {
   "id": "S10-091",
@@ -1930,7 +1969,8 @@
   },
   "gambar_pembahasan": [
    "/soal-img/2b98136c7017499b9ca33014ffa19cc2.jpg"
-  ]
+  ],
+  "video_pembahasan": "https://youtube.com/watch?v=eLh7i2B52eA"
  },
  {
   "id": "S10-092",
@@ -1956,7 +1996,8 @@
   },
   "gambar_pembahasan": [
    "/soal-img/f250d00cf5834594a7a4d5b8540826ff.jpg"
-  ]
+  ],
+  "video_pembahasan": "https://youtube.com/watch?v=ExjRiQxD5b0"
  },
  {
   "id": "S10-093",
@@ -1982,7 +2023,8 @@
   },
   "gambar_pembahasan": [
    "/soal-img/e466c3775f7e41f6852d4beeb581cf2f.jpg"
-  ]
+  ],
+  "video_pembahasan": "https://youtube.com/watch?v=UDyez1Fbg8Y"
  },
  {
   "id": "S10-094",
@@ -2008,7 +2050,8 @@
   },
   "gambar_pembahasan": [
    "/soal-img/7a73cb08ab834db482714780c9245c20.jpg"
-  ]
+  ],
+  "video_pembahasan": "https://youtube.com/watch?v=pIrJ-OQaYTc"
  },
  {
   "id": "S10-095",
@@ -2034,7 +2077,8 @@
   },
   "gambar_pembahasan": [
    "/soal-img/93889e7be02b4391acd94709deb86364.jpg"
-  ]
+  ],
+  "video_pembahasan": "https://youtube.com/watch?v=HbKuyD6LzCk"
  },
  {
   "id": "S10-096",
@@ -2060,7 +2104,8 @@
   },
   "gambar_pembahasan": [
    "/soal-img/825ba85495f64f128efb794749515dfe.jpg"
-  ]
+  ],
+  "video_pembahasan": "https://youtube.com/watch?v=bQkTCSueKDg"
  },
  {
   "id": "S10-097",
@@ -2086,7 +2131,8 @@
   },
   "gambar_pembahasan": [
    "/soal-img/ef85a6f3baf545d4a926877dbeacff69.jpg"
-  ]
+  ],
+  "video_pembahasan": "https://youtube.com/watch?v=Um9vBF-uhnI"
  },
  {
   "id": "S10-098",
@@ -2112,7 +2158,8 @@
   },
   "gambar_pembahasan": [
    "/soal-img/1592b96f04a0403892b0900bada5c215.jpg"
-  ]
+  ],
+  "video_pembahasan": "https://youtube.com/watch?v=kai_ittG_kc"
  },
  {
   "id": "S10-099",
@@ -2138,7 +2185,8 @@
   },
   "gambar_pembahasan": [
    "/soal-img/3381783dba3341419eed57ce1a04834d.jpg"
-  ]
+  ],
+  "video_pembahasan": "https://youtube.com/watch?v=wc_LM0abVjQ"
  },
  {
   "id": "S10-100",
@@ -2164,7 +2212,8 @@
   },
   "gambar_pembahasan": [
    "/soal-img/619856dcd11c42d78a8d80d61a14e9ee.jpg"
-  ]
+  ],
+  "video_pembahasan": "https://youtube.com/watch?v=Grm2WnykzsM"
  },
  {
   "id": "S10-101",
@@ -2190,7 +2239,8 @@
   },
   "gambar_pembahasan": [
    "/soal-img/b2d8149075c740e490c269262d9ae72b.jpg"
-  ]
+  ],
+  "video_pembahasan": "https://youtube.com/watch?v=7GDyLara04Y"
  },
  {
   "id": "S10-102",
@@ -2216,7 +2266,8 @@
   },
   "gambar_pembahasan": [
    "/soal-img/6cd81caec80d43bb9dde62b458497da0.jpg"
-  ]
+  ],
+  "video_pembahasan": "https://youtube.com/watch?v=2inEFK6za48"
  },
  {
   "id": "S10-103",
@@ -2242,7 +2293,8 @@
   },
   "gambar_pembahasan": [
    "/soal-img/0f5972a33335477eb30c16ef395dc7e0.jpg"
-  ]
+  ],
+  "video_pembahasan": "https://youtube.com/watch?v=R45bEt3YP1E"
  },
  {
   "id": "S10-104",
@@ -2268,7 +2320,8 @@
   },
   "gambar_pembahasan": [
    "/soal-img/c09e895f77474c8d9075dba4361dae09.jpg"
-  ]
+  ],
+  "video_pembahasan": "https://youtube.com/watch?v=EXNUiOj43Vs"
  },
  {
   "id": "S10-105",
@@ -2294,7 +2347,8 @@
   },
   "gambar_pembahasan": [
    "/soal-img/25154786daa7419588a5a2e54c195585.jpg"
-  ]
+  ],
+  "video_pembahasan": "https://youtube.com/watch?v=4ijcjISyIik"
  },
  {
   "id": "S10-106",
@@ -2320,7 +2374,8 @@
   },
   "gambar_pembahasan": [
    "/soal-img/d8097ca88dc14c9e95cef79b0e5c179a.jpg"
-  ]
+  ],
+  "video_pembahasan": "https://youtube.com/watch?v=vyC5bPgTGfk"
  },
  {
   "id": "S10-107",
