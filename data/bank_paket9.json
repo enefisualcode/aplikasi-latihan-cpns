@@ -752,7 +752,7 @@
    "E": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
   },
   "kunci": "C",
-  "pembahasan": "Jumlah buku yang dihasilkan:\n\nJumlah Produksi = Kecepatan × Waktu\n\n(1) Kedua mesin menghasilkan jumlah buku yang sama.\nKarena waktu kerja kedua mesin belum diketahui, jumlah buku yang dihasilkan belum dapat ditentukan.\nJadi, pernyataan (1) SAJA tidak cukup.\n\n(2) Mesin A beroperasi selama 5 jam.\nJumlah buku yang dihasilkan mesin A:\n$P_{A}$ = 40 × 5\n= 200 buku\nKarena belum diketahui hubungan jumlah produksi mesin A dan B, waktu kerja mesin B tidak dapat ditentukan.\nJadi, pernyataan (2) SAJA tidak cukup.\n\nGabungan pernyataan (1) dan (2):\nKedua mesin menghasilkan jumlah buku yang sama, yaitu 200 buku.\nWaktu kerja mesin B:\n$t_{B}$ = $\\frac{200}{50}$\n??????? = 4 jam\nJadi, kedua pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan.\nJawaban: C",
+  "pembahasan": "Jumlah buku yang dihasilkan:\n\nJumlah Produksi = Kecepatan × Waktu\n\n(1) Kedua mesin menghasilkan jumlah buku yang sama.\nKarena waktu kerja kedua mesin belum diketahui, jumlah buku yang dihasilkan belum dapat ditentukan.\nJadi, pernyataan (1) SAJA tidak cukup.\n\n(2) Mesin A beroperasi selama 5 jam.\nJumlah buku yang dihasilkan mesin A:\n$P_{A}$ = 40 × 5\n= 200 buku\nKarena belum diketahui hubungan jumlah produksi mesin A dan B, waktu kerja mesin B tidak dapat ditentukan.\nJadi, pernyataan (2) SAJA tidak cukup.\n\nGabungan pernyataan (1) dan (2):\nKedua mesin menghasilkan jumlah buku yang sama, yaitu 200 buku.\nWaktu kerja mesin B:\n$t_{B}$ = $\\frac{200}{50}$\n= 4 jam\nJadi, kedua pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan.\nJawaban: C",
   "gambar": [
    "/soal-img/7b70690fe7354400ac8578f80da107ac.png"
   ]
@@ -899,7 +899,7 @@
    "E": "Fikri"
   },
   "kunci": "E",
-  "pembahasan": "Informasi yang diberikan\n(1) Raka duduk tepat di sebelah kanan Sinta.\n(2) Fikri bersebelahan dengan Tania, tetapi tidak dengan Sinta.\n(3) Yoga tidak bersebelahan dengan Fikri.\n(4) Tania duduk berhadapan dengan Raka.\n\nDengan demikian, yang duduk tepat di sebelah kanan Naila adalah Fikri.\nJawaban: E",
+  "pembahasan": "Informasi yang diberikan\n(1) Raka duduk tepat di sebelah kanan Sinta.\n(2) Fikri bersebelahan dengan Tania, tetapi tidak dengan Sinta.\n(3) Yoga tidak bersebelahan dengan Fikri.\n(4) Tania duduk berhadapan dengan Raka.\n\nBayangkan enam kursi pada posisi jam 1, 3, 5, 7, 9, dan 11. Karena semua duduk menghadap meja, orang di sebelah kanan berada satu kursi berlawanan arah jarum jam (dilihat dari atas).\n• Tempatkan Raka di kursi jam 3. Dari (4), Tania berada di seberangnya, yaitu jam 9.\n• Dari (1), Raka ada di sebelah kanan Sinta, sehingga Sinta di jam 5.\n• Dari (2), Fikri di samping Tania, yaitu jam 7 atau 11. Kursi jam 7 bersebelahan dengan Sinta, jadi Fikri di jam 11.\n• Tersisa jam 1 dan 7 untuk Naila dan Yoga. Dari (3), Yoga tidak di samping Fikri, sehingga Yoga di jam 7 dan Naila di jam 1.\n• Sebelah kanan Naila (jam 1) adalah kursi jam 11, yaitu Fikri.\n\nDengan demikian, yang duduk tepat di sebelah kanan Naila adalah Fikri.\nJawaban: E",
   "gambar_pembahasan": [
    "/soal-img/019fc4a51c5e412d8fc40830a922eddb.png"
   ]
@@ -999,7 +999,7 @@
   "paket": 9,
   "no": 59,
   "bagian": "TIU",
-  "soal": "A",
+  "soal": "Perhatikan gambar berikut!",
   "opsi": {
    "A": "(lihat gambar)",
    "B": "(lihat gambar)",
@@ -1111,7 +1111,7 @@
   "paket": 9,
   "no": 63,
   "bagian": "TIU",
-  "soal": "A",
+  "soal": "Perhatikan gambar berikut!",
   "opsi": {
    "A": "(lihat gambar)",
    "B": "(lihat gambar)",
@@ -1120,7 +1120,7 @@
    "E": "(lihat gambar)"
   },
   "kunci": "D",
-  "pembahasan": "• Pada baris kedua, gambar dari kolom pertama sampai kolom ketiga memiliki jumlah sisi 14 – 16 – 18.\n• Pada baris ketiga, gambar dari kolom pertama sampai kolom ketiga memiliki jumlah sisi 20 – 22 – 24.\n• Pola yang sama untuk baris pertama, di mana gambar pada kolom pertama terdapat 8 sisi, kolom kedua terdapat 10 sisi, sehingga gambar yang tepat untuk melengkapi adalah gambar yang memiliki 12 sisi.\n\nJawaban: D",
+  "pembahasan": "Hitung jumlah bidang (daerah tertutup) yang dibentuk garis-garis pada setiap gambar.\n• Baris kedua, dari kolom pertama sampai ketiga: 14 – 16 – 18 bidang.\n• Baris ketiga: 20 – 22 – 24 bidang.\n• Jadi, di setiap baris jumlah bidang bertambah 2. Pada baris pertama, kolom pertama memiliki 8 bidang dan kolom kedua 10 bidang, sehingga gambar yang melengkapi harus memiliki 12 bidang.\n\nJawaban: D",
   "gambar": [
    "/soal-img/b183e550c86d4e1ca90039e1c60a0551.png"
   ],
@@ -1149,7 +1149,7 @@
    "E": "(lihat gambar)"
   },
   "kunci": "E",
-  "pembahasan": "Setiap baris pada gambar memiliki pola sebagai berikut:\n\n• Setiap kotak dibagi menjadi 4 bagian, yaitu bagian yang sudah dilingkari merah – kuning – hijau – biru (setiap kotak, urutan warna lingkarannya selalu seperti pada gambar).\n• Bagian yang dilingkari merah: dari kolom pertama ke kolom kedua tidak mengalami apapun (tetap), dari kolom kedua ke kolom ketiga mengalami rotasi 90° berlawanan arah jarum jam.\n• Bagian yang dilingkari kuning: dari kolom pertama ke kolom kedua mengalami rotasi 90° searah jarum jam, dari kolom kedua ke kolom ketiga tidak mengalami apapun (tetap).\n• Bagian yang dilingkari hijau: dari kolom pertama ke kolom kedua mengalami rotasi 90° berlawanan arah jarum jam, dari kolom kedua ke kolom ketiga tidak mengalami apapun (tetap).\n• Bagian yang dilingkari biru: dari kolom pertama ke kolom kedua tidak mengalami apapun (tetap), dari kolom kedua ke kolom ketiga mengalami rotasi 90° searah jarum jam.\n\nSehingga, gambar yang tepat untuk melengkapi adalah:\n\nJawaban: E",
+  "pembahasan": "Bagi setiap kotak menjadi 4 bagian: kiri atas (lingkaran merah), kanan atas (kuning), kiri bawah (hijau), dan kanan bawah (biru).\n\nPada baris pertama dan ketiga, kotak di kolom tengah merupakan gabungan dari kotak di kolom pertama dan kolom ketiga:\n• Bagian kiri atas dan kanan bawah sama dengan kotak di kolom pertama.\n• Bagian kanan atas dan kiri bawah sama dengan kotak di kolom ketiga.\n\nTerapkan pola yang sama pada baris kedua: ambil bagian kiri atas dan kanan bawah dari kotak kiri, lalu bagian kanan atas dan kiri bawah dari kotak kanan. Gambar yang terbentuk sama dengan opsi E.\n\nJawaban: E",
   "gambar": [
    "/soal-img/3597da56216a4e36880549c24d1e8723.png"
   ],
