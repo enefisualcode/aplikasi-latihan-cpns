@@ -78,8 +78,8 @@ export const RUTE = {
   },
   ranking: {
     path: "/peringkat",
-    title: "Peringkat Pengguna | Latihan CPNS",
-    desc: "Papan peringkat total skor latihan SKD CPNS dari seluruh pengguna.",
+    title: "Peringkat Nasional | Latihan CPNS",
+    desc: "Peringkat nasional latihan SKD CPNS berdasarkan nilai try out dan XP latihan.",
     index: false,
   },
   progress: {
