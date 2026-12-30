@@ -9,8 +9,8 @@ const MEDALI = { 1: "🥇", 2: "🥈", 3: "🥉" };
 const KATEGORI = {
   tryout: {
     tab: "Nilai Try Out", rpc: "leaderboard", kolom: "skor", satuan: "poin",
-    ket: "Diurutkan dari skor total terbaik pada simulasi SKD penuh (maks. 550).",
-    ajakan: "Selesaikan satu simulasi SKD penuh agar Anda masuk papan peringkat.",
+    ket: "Diurutkan dari skor total terbaik pada try out (maks. 550).", maks: 550,
+    ajakan: "Selesaikan satu try out agar Anda masuk papan peringkat.",
   },
   xp: {
     tab: "XP Latihan", rpc: "leaderboard_xp", kolom: "xp", satuan: "XP",
@@ -18,6 +18,26 @@ const KATEGORI = {
     ajakan: "Mulai latihan untuk mengumpulkan XP dan masuk papan peringkat.",
   },
 };
+
+// Kartu posisi pengguna + jarak ke peringkat terdekat di atasnya.
+function PeringkatSaya({ saya, baris, k }) {
+  const nilai = saya[k.kolom];
+  const atas = baris.filter((b) => b.peringkat < saya.peringkat).at(-1);
+  const target = atas && Math.min(atas[k.kolom] + 1, k.maks ?? Infinity); // nilai maksimum hanya bisa disamai
+  return (
+    <div className="card rk-saya">
+      <div className="rk-saya-atas">
+        <span className="rk-saya-no">{saya.peringkat}</span>
+        <span className="rk-saya-ket"><b>Peringkat Anda</b><small>Posisi nasional</small></span>
+        <b className="rk-saya-nilai">{nilai.toLocaleString("id-ID")} {k.satuan}</b>
+      </div>
+      <div className="rk-saya-bar" aria-hidden="true"><i style={{ width: `${atas ? Math.round((nilai / target) * 100) : 100}%` }} /></div>
+      <p>{atas
+        ? `${(target - nilai).toLocaleString("id-ID")} ${k.satuan} lagi untuk ${target > atas[k.kolom] ? "menyalip" : "menyamai"} peringkat ${atas.peringkat}`
+        : "Anda di peringkat teratas. Pertahankan!"}</p>
+    </div>
+  );
+}
 
 export default function Ranking() {
   const { go } = useApp();
@@ -55,12 +75,7 @@ export default function Ranking() {
           <div className="card"><p className="fail">Peringkat belum bisa dimuat.</p><button onClick={muat}>Coba lagi</button></div>
         ) : !baris ? <p className="muted">Memuat…</p> : (
           <>
-            {saya && (
-              <div className="card rk-saya">
-                <span className="eyebrow">Peringkat Anda</span>
-                <b>#{saya.peringkat}</b><span className="muted">{saya[k.kolom].toLocaleString("id-ID")} {k.satuan}</span>
-              </div>
-            )}
+            {saya && <PeringkatSaya saya={saya} baris={baris} k={k} />}
             {!saya && <div className="card muted">{k.ajakan}</div>}
             <div className="card rk-list">
               {baris.length ? baris.map((b, i) => (

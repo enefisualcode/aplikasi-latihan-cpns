@@ -474,8 +474,15 @@ select.rv-pilih{appearance:none;-webkit-appearance:none}
 
 /* Halaman peringkat */
 .rk-login{display:flex;flex-direction:column;gap:13px;align-items:flex-start}.rk-login p{margin:0}
-.rk-saya{display:flex;align-items:baseline;gap:13px;flex-wrap:wrap}
-.rk-saya b{font-size:28px;color:var(--pri)}
+.rk-saya{padding:16px 18px;font-variant-numeric:tabular-nums}
+.rk-saya-atas{display:flex;align-items:center;gap:13px}
+.rk-saya-no{display:grid;place-items:center;flex:none;min-width:44px;height:44px;padding:0 6px;border-radius:14px;background:var(--pri);color:var(--on-pri);font-weight:800;font-size:18px}
+.rk-saya-ket{flex:1;min-width:0;line-height:1.35}
+.rk-saya-ket b{display:block;font-size:15px}.rk-saya-ket small{color:var(--muted);font-size:12px}
+.rk-saya-nilai{font-size:18px;color:var(--pri);white-space:nowrap}
+.rk-saya-bar{height:7px;border-radius:9px;background:#ffffff24;margin:14px 0 8px;overflow:hidden}
+.rk-saya-bar i{display:block;height:100%;border-radius:9px;background:var(--pri)}
+.rk-saya p{margin:0;font-size:12px;color:var(--muted)}
 .rk-list{padding:8px 13px}
 .rk-row{display:flex;align-items:center;gap:13px;padding:11px 8px;border-bottom:1px solid var(--line2)}
 .rk-row:last-child{border-bottom:0}
