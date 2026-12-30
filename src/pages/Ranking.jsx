@@ -59,11 +59,11 @@ export default function Ranking() {
   const saya = baris?.find((b) => b.saya);
   return (
     <>
-      <h1 className="h2">Peringkat Nasional</h1>
-      <div className="tab-pembahasan" role="tablist" aria-label="Kategori peringkat">
+      <h1 className="h2 rk-judul">Peringkat Nasional</h1>
+      <div className="tab-pembahasan rk-tab" role="tablist" aria-label="Kategori peringkat">
         {Object.entries(KATEGORI).map(([id, x]) => <button key={id} role="tab" aria-selected={jenis === id} className={jenis === id ? "on" : ""} onClick={() => setJenis(id)}>{x.tab}</button>)}
       </div>
-      <p className="muted">{k.ket}</p>
+      <p className="muted rk-ket">{k.ket}</p>
       {!aktif ? <div className="card muted">Peringkat memerlukan akun dan belum tersedia di versi ini.</div>
         : loading ? <p className="muted">Memuat…</p>
         : !user ? (

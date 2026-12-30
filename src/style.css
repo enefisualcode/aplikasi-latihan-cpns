@@ -474,20 +474,23 @@ select.rv-pilih{appearance:none;-webkit-appearance:none}
 
 /* Halaman peringkat */
 .rk-login{display:flex;flex-direction:column;gap:13px;align-items:flex-start}.rk-login p{margin:0}
-.rk-saya{padding:16px 18px;font-variant-numeric:tabular-nums}
-.rk-saya-atas{display:flex;align-items:center;gap:13px}
-.rk-saya-no{display:grid;place-items:center;flex:none;min-width:44px;height:44px;padding:0 6px;border-radius:14px;background:var(--pri);color:var(--on-pri);font-weight:800;font-size:18px}
+.rk-judul.h2{font-size:26px;margin-bottom:16px}
+.tab-pembahasan.rk-tab button{font-size:12px;padding:7px 4px}
+.rk-ket{font-size:12px}
+.rk-saya{padding:13px 16px;font-variant-numeric:tabular-nums}
+.rk-saya-atas{display:flex;align-items:center;gap:11px}
+.rk-saya-no{display:grid;place-items:center;flex:none;min-width:36px;height:36px;padding:0 6px;border-radius:11px;background:var(--pri);color:var(--on-pri);font-weight:800;font-size:15px}
 .rk-saya-ket{flex:1;min-width:0;line-height:1.35}
-.rk-saya-ket b{display:block;font-size:15px}.rk-saya-ket small{color:var(--muted);font-size:12px}
-.rk-saya-nilai{font-size:18px;color:var(--pri);white-space:nowrap}
-.rk-saya-bar{height:7px;border-radius:9px;background:#ffffff24;margin:14px 0 8px;overflow:hidden}
+.rk-saya-ket b{display:block;font-size:13px}.rk-saya-ket small{color:var(--muted);font-size:11px}
+.rk-saya-nilai{font-size:15px;color:var(--pri);white-space:nowrap}
+.rk-saya-bar{height:5px;border-radius:9px;background:#ffffff24;margin:11px 0 7px;overflow:hidden}
 .rk-saya-bar i{display:block;height:100%;border-radius:9px;background:var(--pri)}
-.rk-saya p{margin:0;font-size:12px;color:var(--muted)}
-.rk-list{padding:8px 13px}
-.rk-row{display:flex;align-items:center;gap:13px;padding:11px 8px;border-bottom:1px solid var(--line2)}
+.rk-saya p{margin:0;font-size:11px;color:var(--muted)}
+.rk-list{padding:6px 11px;font-size:13px}
+.rk-row{display:flex;align-items:center;gap:11px;padding:9px 6px;border-bottom:1px solid var(--line2)}
 .rk-row:last-child{border-bottom:0}
 .rk-row.saya{background:var(--pri-soft);border-radius:var(--r-c);border-bottom-color:transparent}
-.rk-no{min-width:34px;text-align:center;font-weight:700;font-variant-numeric:tabular-nums}
+.rk-no{min-width:28px;text-align:center;font-weight:700;font-variant-numeric:tabular-nums}
 .rk-nama{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .rk-xp{font-variant-numeric:tabular-nums;color:var(--pri)}
 
