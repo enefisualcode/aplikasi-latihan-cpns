@@ -401,8 +401,8 @@ header .akun-btn{max-width:150px;padding:8px 13px;font-size:14px;white-space:now
 
 /* Review hasil: kartu soal + sidebar tipe & daftar soal (warna tema tetap; hijau/merah = benar/salah) */
 .review{margin-top:0}
-.rv-grid{display:grid;gap:21px;align-items:start}
-@media(min-width:800px){.rv-grid{grid-template-columns:1fr 250px}}
+.rv-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:21px;align-items:start}
+@media(min-width:800px){.rv-grid{grid-template-columns:minmax(0,1fr) 250px}}
 .rv-soal,.rv-side .card{margin-bottom:0}
 .rv-side{display:grid;gap:21px}
 .rv-side h4{margin:0 0 13px;font-size:15px;color:var(--pri)}
@@ -454,11 +454,14 @@ select.rv-pilih{appearance:none;-webkit-appearance:none}
 .rv-head h3{white-space:nowrap;min-width:0}
 .rv-tools{flex:none;gap:6px}
 @media(max-width:560px){
-  .rv-head h3{font-size:14px}.rv-head h3 small{font-size:12px}
-  .rv-tools{gap:5px}
-  .rv-tools button{width:32px;height:32px;border-radius:8px}
-  .rv-tools button.rv-tampil{width:auto;padding:0 9px;font-size:12px;gap:4px}
+  .rv-soal{padding-left:13px;padding-right:13px}
+  .rv-head{flex-wrap:wrap}
+  .rv-head h3{font-size:14px}.rv-head h3 small{display:block;font-size:11px}
+  .rv-tools{gap:4px;margin-left:auto}
+  .rv-tools button{width:30px;height:32px;border-radius:8px}
+  .rv-tools button.rv-tampil{width:auto;padding:0 8px;font-size:12px;gap:4px}
 }
+@media(max-width:370px){.rv-head{gap:5px}.rv-tools{gap:3px}.rv-tools button{width:28px}.rv-tools button.rv-tampil{padding:0 7px}}
 
 /* Ringkasan hasil di bawah review: teks diperkecil */
 .rv-hasil{margin-top:21px}
