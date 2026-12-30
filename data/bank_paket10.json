@@ -2401,7 +2401,8 @@
   },
   "gambar_pembahasan": [
    "/soal-img/8edf0a091d8c48e6bb8862ad3db3b7c4.jpg"
-  ]
+  ],
+  "video_pembahasan": "https://youtube.com/watch?v=c2i69sBHwRw"
  },
  {
   "id": "S10-108",
@@ -2427,7 +2428,8 @@
   },
   "gambar_pembahasan": [
    "/soal-img/69dc9edbd5a34d74bd8270383a68b83c.jpg"
-  ]
+  ],
+  "video_pembahasan": "https://youtube.com/watch?v=g_f076Q7uFU"
  },
  {
   "id": "S10-109",
@@ -2453,7 +2455,8 @@
   },
   "gambar_pembahasan": [
    "/soal-img/23bae9da866b4e4793d9011c133a3406.jpg"
-  ]
+  ],
+  "video_pembahasan": "https://youtube.com/watch?v=3Z5I6NV6qR8"
  },
  {
   "id": "S10-110",
@@ -2479,6 +2482,7 @@
   },
   "gambar_pembahasan": [
    "/soal-img/7ac143738cca4fa9ae0e95cf5b0d4189.jpg"
-  ]
+  ],
+  "video_pembahasan": "https://youtube.com/watch?v=2fXA9sNqDGs"
  }
 ]
