@@ -1,0 +1,2107 @@
+[
+ {
+  "id": "S14-001",
+  "paket": 14,
+  "no": 1,
+  "bagian": "TWK",
+  "soal": "Budi Utomo menjadi salah satu pelopor kebangkitan nasional melalui organisasi yang mendorong kemajuan pendidikan dan masyarakat. Saat ini, sekelompok alumni ingin membantu meningkatkan kualitas pendidikan di sejumlah daerah yang kekurangan tenaga pendidik. Mereka memiliki sumber daya terbatas sehingga perlu memilih program yang berkelanjutan. Strategi yang paling mencerminkan semangat perjuangan Budi Utomo adalah ....",
+  "opsi": {
+   "A": "Memberikan beasiswa kepada pelajar berprestasi agar mereka dapat melanjutkan pendidikan ke jenjang lebih tinggi.",
+   "B": "Membentuk jaringan pendidikan lintas daerah yang melatih pendamping lokal dan mengembangkan kegiatan belajar berkelanjutan.",
+   "C": "Mengadakan pelatihan intensif bagi pelajar di daerah tertinggal dengan menghadirkan tenaga pengajar profesional.",
+   "D": "Menggalang bantuan untuk melengkapi fasilitas sekolah agar kegiatan pembelajaran dapat berlangsung lebih optimal.",
+   "E": "Menjalin kerja sama dengan lembaga pendidikan untuk meningkatkan kesempatan pelajar memperoleh pendidikan berkualitas."
+  },
+  "kunci": "B",
+  "pembahasan": "Opsi B paling tepat karena mencerminkan semangat Budi Utomo dalam memperjuangkan kemajuan masyarakat melalui pendidikan dan gerakan yang terorganisasi. Pembentukan jaringan lintas daerah disertai pengembangan pendamping lokal memungkinkan manfaat pendidikan berlangsung secara berkelanjutan. Opsi C dan E merupakan pengecoh yang cukup kuat karena sama-sama mendorong peningkatan kualitas pendidikan. Namun, C lebih menekankan pelatihan, sedangkan E sebatas perluasan kerja sama. Opsi B paling lengkap menggambarkan penguatan kemampuan masyarakat melalui organisasi dan pendidikan."
+ },
+ {
+  "id": "S14-002",
+  "paket": 14,
+  "no": 2,
+  "bagian": "TWK",
+  "soal": "Sumpah Pemuda 1928 menegaskan bahasa Indonesia sebagai bahasa persatuan. Dalam sebuah forum pemuda nasional, sebagian peserta mengusulkan agar seluruh kegiatan menggunakan bahasa Indonesia dan penggunaan bahasa daerah dihentikan demi memperkuat persatuan. Penilaian yang paling tepat terhadap usulan tersebut adalah ....",
+  "opsi": {
+   "A": "Tepat, karena penggunaan satu bahasa dalam seluruh kegiatan dapat mengurangi perbedaan identitas antarpeserta.",
+   "B": "Kurang tepat, karena bahasa daerah tetap perlu diutamakan sebagai identitas budaya masing-masing kelompok.",
+   "C": "Tepat, selama penggunaan bahasa Indonesia disepakati bersama sebagai bentuk komitmen terhadap persatuan nasional.",
+   "D": "Kurang tepat, karena setiap kelompok seharusnya bebas menggunakan bahasanya sendiri tanpa perlu menetapkan bahasa bersama.",
+   "E": "Kurang tepat, karena bahasa Indonesia perlu menjadi sarana komunikasi bersama tanpa menghilangkan ruang bagi bahasa daerah."
+  },
+  "kunci": "E",
+  "pembahasan": "Opsi E paling tepat karena semangat Sumpah Pemuda adalah menyatukan keberagaman melalui bahasa persatuan, bukan menghapus identitas budaya daerah. Bahasa Indonesia berfungsi sebagai penghubung antarkelompok, sementara bahasa daerah tetap dapat dilestarikan sebagai kekayaan bangsa."
+ },
+ {
+  "id": "S14-003",
+  "paket": 14,
+  "no": 3,
+  "bagian": "TWK",
+  "soal": "Ki Hadjar Dewantara melalui Perguruan Taman Siswa memperjuangkan pendidikan nasional yang berakar pada kebudayaan bangsa. Kini, sebuah sekolah ingin memperbarui kurikulumnya dengan mengadopsi berbagai metode pembelajaran dari luar negeri, tetapi sebagian guru khawatir identitas kebangsaan akan terabaikan. Pendekatan yang paling sesuai dengan gagasan Ki Hadjar Dewantara adalah ....",
+  "opsi": {
+   "A": "Mengutamakan metode pendidikan nasional yang telah berkembang agar nilai kebangsaan tetap menjadi landasan utama pembelajaran.",
+   "B": "Mengadaptasi metode pendidikan internasional secara menyeluruh agar kualitas pembelajaran mampu bersaing secara global.",
+   "C": "Mengintegrasikan metode pembelajaran modern dengan nilai budaya dan pengalaman masyarakat Indonesia sebagai dasar pengembangan pendidikan.",
+   "D": "Menggunakan metode internasional untuk mata pelajaran umum dan mempertahankan pendekatan nasional pada pelajaran kebudayaan.",
+   "E": "Memberikan kebebasan kepada setiap guru untuk memilih metode pembelajaran selama tidak bertentangan dengan nilai kebangsaan."
+  },
+  "kunci": "C",
+  "pembahasan": "Opsi C paling tepat karena mencerminkan gagasan Ki Hadjar Dewantara tentang pendidikan yang berakar pada kebudayaan bangsa, tetapi tetap terbuka terhadap perkembangan zaman. Nasionalisme dalam pendidikan tidak berarti menolak pengaruh luar, melainkan mengadaptasi kemajuan tanpa kehilangan identitas nasional. Opsi A terlalu menekankan pendekatan yang telah ada, sementara B lebih mengutamakan standar internasional. Opsi D merupakan pengecoh karena berusaha mengakomodasi keduanya, tetapi justru memisahkan nilai kebangsaan dari sebagian proses pendidikan. Opsi C lebih tepat karena mengintegrasikan keduanya dalam pembelajaran."
+ },
+ {
+  "id": "S14-004",
+  "paket": 14,
+  "no": 4,
+  "bagian": "TWK",
+  "soal": "K.H. Ahmad Dahlan melalui Muhammadiyah merintis pengembangan pendidikan dan pelayanan sosial sebagai upaya meningkatkan kesejahteraan masyarakat. Ketika bencana melanda beberapa daerah, sebuah organisasi sosial memiliki persediaan bantuan terbatas. Sebagian pengurus mengusulkan agar bantuan didahulukan bagi anggota organisasi, sementara korban lainnya menunggu bantuan pemerintah. Jika meneladani semangat pengabdian K.H. Ahmad Dahlan, keputusan paling tepat adalah ....",
+  "opsi": {
+   "A": "Menyalurkan bantuan berdasarkan tingkat kebutuhan korban tanpa membedakan keanggotaan organisasi.",
+   "B": "Membagikan bantuan secara merata kepada seluruh korban agar setiap kelompok mendapatkan perlakuan yang sama.",
+   "C": "Memprioritaskan anggota yang terdampak paling parah, kemudian memperluas bantuan kepada masyarakat lainnya.",
+   "D": "Mengutamakan wilayah yang paling mudah dijangkau agar bantuan dapat segera disalurkan secara efektif.",
+   "E": "Menyerahkan penentuan penerima bantuan kepada pemerintah agar penyalurannya tidak dipengaruhi kepentingan organisasi."
+  },
+  "kunci": "A",
+  "pembahasan": "Opsi A paling tepat karena mencerminkan semangat pengabdian sosial yang mengutamakan kemaslahatan masyarakat luas tanpa membatasi kepedulian berdasarkan keanggotaan kelompok. Dalam konteks nasionalisme, kepentingan kemanusiaan dan solidaritas sesama warga bangsa harus melampaui kepentingan organisasi. Opsi B merupakan pengecoh kuat karena terlihat adil, tetapi pembagian yang sama belum tentu sesuai dengan tingkat kebutuhan korban. Opsi C masih mengutamakan kelompok sendiri, sedangkan D dan E lebih menekankan efektivitas serta mekanisme penyaluran daripada prinsip solidaritas lintas kelompok."
+ },
+ {
+  "id": "S14-005",
+  "paket": 14,
+  "no": 5,
+  "bagian": "TWK",
+  "soal": "Mohammad Hatta memperjuangkan koperasi sebagai bentuk perekonomian yang berlandaskan asas kekeluargaan dan usaha bersama. Di sebuah kawasan industri, para pekerja ingin mendirikan usaha kolektif. Namun, seorang investor menawarkan modal besar dengan syarat keputusan usaha hanya ditentukan oleh pemilik modal terbesar. Sikap yang paling mencerminkan pemikiran ekonomi kebangsaan Mohammad Hatta adalah ....",
+  "opsi": {
+   "A": "Menerima investasi dengan syarat sebagian keuntungan dialokasikan untuk meningkatkan kesejahteraan seluruh anggota.",
+   "B": "Membatasi kepemilikan modal agar tidak ada investor yang menguasai sebagian besar keuntungan usaha.",
+   "C": "Mengutamakan modal dari para anggota agar usaha tidak bergantung pada pendanaan pihak luar.",
+   "D": "Mempertahankan pengelolaan demokratis oleh anggota serta pembagian manfaat berdasarkan partisipasi yang adil.",
+   "E": "Menetapkan perjanjian kerja sama yang menjamin perlindungan kepentingan pekerja meskipun pengelolaan diserahkan kepada investor."
+  },
+  "kunci": "D",
+  "pembahasan": "Opsi D paling tepat karena mencerminkan prinsip ekonomi kerakyatan yang diperjuangkan Mohammad Hatta melalui koperasi, yaitu kepemilikan bersama, pengelolaan demokratis, dan kesejahteraan anggota. Opsi B dan C merupakan pengecoh yang kuat karena sama-sama berusaha menghindari dominasi pemilik modal. Namun, membatasi modal atau menghindari pendanaan luar belum cukup mencerminkan prinsip koperasi jika anggota tidak memiliki kedudukan dalam pengambilan keputusan. Opsi A dan E melindungi kepentingan pekerja, tetapi masih memungkinkan penguasaan keputusan oleh pemilik modal."
+ },
+ {
+  "id": "S14-006",
+  "paket": 14,
+  "no": 6,
+  "bagian": "TWK",
+  "soal": "I Gusti Ngurah Rai dikenal melalui perjuangannya mempertahankan kemerdekaan dan kedaulatan Indonesia dalam Puputan Margarana. Kini, sejumlah nelayan di wilayah perbatasan melihat kapal asing yang diduga menangkap ikan secara ilegal di perairan Indonesia. Sebagian warga mengusulkan untuk menghadang kapal tersebut secara langsung sebagai bentuk pembelaan terhadap negara. Penilaian yang paling tepat terhadap usulan warga tersebut adalah ....",
+  "opsi": {
+   "A": "Tepat, karena masyarakat memiliki kewajiban membela wilayah negara ketika menemukan ancaman terhadap kedaulatan.",
+   "B": "Kurang tepat, karena pembelaan terhadap kedaulatan perlu dilakukan melalui pelaporan dan koordinasi dengan aparat yang berwenang.",
+   "C": "Tepat, selama tindakan warga dilakukan secara bersama-sama dan tidak menggunakan kekerasan terhadap awak kapal.",
+   "D": "Kurang tepat, karena persoalan pelanggaran wilayah negara sepenuhnya menjadi tanggung jawab aparat keamanan.",
+   "E": "Tepat, karena tindakan langsung masyarakat dapat memperkuat pengawasan negara terhadap aktivitas asing di perbatasan."
+  },
+  "kunci": "B",
+  "pembahasan": "Opsi B paling tepat karena nasionalisme dalam mempertahankan kedaulatan harus diwujudkan melalui tindakan yang bertanggung jawab dan sesuai kewenangan. Semangat perjuangan I Gusti Ngurah Rai dapat diterapkan dengan menunjukkan kepedulian terhadap keamanan wilayah negara, tetapi tidak berarti masyarakat boleh mengambil tindakan penegakan hukum sendiri. Opsi A dan C merupakan pengecoh karena sama-sama menekankan semangat bela negara. Namun, menghadang kapal asing secara langsung berpotensi membahayakan warga dan menimbulkan persoalan hukum. Opsi D juga kurang tepat karena masyarakat tetap memiliki peran dalam menjaga kedaulatan, antara lain melalui pengawasan dan pelaporan kepada aparat."
+ },
+ {
+  "id": "S14-007",
+  "paket": 14,
+  "no": 7,
+  "bagian": "TWK",
+  "soal": "Sebuah sekolah di wilayah rawan kebakaran lahan rutin mengadakan kegiatan penanaman nilai kebangsaan. Namun, evaluasi menunjukkan bahwa sebagian besar siswa belum memahami jalur evakuasi dan tindakan penyelamatan dasar ketika terjadi keadaan darurat.\nProgram yang paling tepat untuk memperkuat kemampuan awal bela negara siswa adalah ....",
+  "opsi": {
+   "A": "Menambah kegiatan diskusi perjuangan pahlawan agar siswa memiliki kesadaran berkorban demi keselamatan bangsa.",
+   "B": "Meningkatkan frekuensi kegiatan kebangsaan untuk menumbuhkan kedisiplinan dan kecintaan terhadap tanah air.",
+   "C": "Mengadakan lomba pengetahuan tentang ancaman nasional agar siswa memahami pentingnya kesiapsiagaan.",
+   "D": "Membentuk kelompok relawan sekolah untuk menggalang bantuan ketika terjadi bencana di lingkungan sekitar.",
+   "E": "Melaksanakan pelatihan pemetaan risiko, evakuasi, dan pertolongan pertama secara berkala bersama petugas terkait."
+  },
+  "kunci": "E",
+  "pembahasan": "Opsi E paling tepat karena menunjukkan penguatan kemampuan awal bela negara, yaitu kesiapan dan keterampilan dasar yang membantu warga menghadapi ancaman terhadap keselamatan. Nilai ini termasuk dalam Pasal 7 ayat (3) UU Nomor 23 Tahun 2019. Opsi A dan B lebih menekankan pembentukan sikap kebangsaan, sedangkan C berfokus pada pengetahuan. Opsi D merupakan pengecoh terkuat karena mengandung unsur kepedulian dan partisipasi dalam penanggulangan bencana. Namun, permasalahan utama sekolah adalah kurangnya kemampuan praktis siswa dalam menghadapi keadaan darurat. Karena itu, pelatihan langsung lebih tepat daripada sekadar pembentukan kelompok bantuan."
+ },
+ {
+  "id": "S14-008",
+  "paket": 14,
+  "no": 8,
+  "bagian": "TWK",
+  "soal": "Sebuah video yang diduga telah dimanipulasi beredar luas di media sosial. Video tersebut seolah-olah memperlihatkan seorang tokoh masyarakat menyerukan pengucilan terhadap kelompok etnis tertentu. Konten itu belum terverifikasi, tetapi mulai menimbulkan prasangka dan permusuhan antarkelompok. Tindakan yang paling mencerminkan bela negara dalam menghadapi ancaman tersebut adalah ....",
+  "opsi": {
+   "A": "Memeriksa keaslian informasi melalui sumber tepercaya, tidak menyebarkan konten yang belum terverifikasi, dan mengajak masyarakat menolak provokasi.",
+   "B": "Meminta pembuat konten memberikan klarifikasi secara terbuka agar masyarakat dapat menilai kebenaran informasi tersebut.",
+   "C": "Menyebarkan informasi tersebut dengan catatan belum terverifikasi agar masyarakat lebih waspada terhadap potensi konflik.",
+   "D": "Menghindari pembahasan konten yang beredar dan mengajak masyarakat kembali berfokus pada kegiatan positif.",
+   "E": "Menggalang dukungan kepada kelompok yang menjadi sasaran tuduhan untuk menunjukkan solidaritas dan mencegah diskriminasi."
+  },
+  "kunci": "A",
+  "pembahasan": "Opsi A paling tepat karena bela negara di era digital mencakup kemampuan menghadapi ancaman informasi yang dapat merusak persatuan dan ketahanan sosial. Pemeriksaan fakta, pencegahan penyebaran informasi tidak benar, serta penolakan terhadap provokasi merupakan langkah yang saling melengkapi. Opsi B dan E merupakan pengecoh yang cukup kuat karena sama-sama menunjukkan tanggung jawab sosial. Namun, keduanya belum secara langsung mencegah penyebaran informasi yang belum terverifikasi. Opsi C justru berisiko memperluas jangkauan konten provokatif, sedangkan D terlalu pasif dalam menghadapi ancaman yang telah berkembang."
+ },
+ {
+  "id": "S14-009",
+  "paket": 14,
+  "no": 9,
+  "bagian": "TWK",
+  "soal": "Seorang dokter hewan menemukan indikasi penyakit menular pada ternak di beberapa desa. Sejumlah peternak memintanya merahasiakan temuan tersebut karena khawatir harga jual ternak akan turun. Padahal, penyakit itu berpotensi menyebar dan mengancam ketahanan pangan daerah. Berdasarkan prinsip pengabdian sesuai profesi dalam UU Nomor 23 Tahun 2019, tindakan yang paling tepat adalah ....",
+  "opsi": {
+   "A": "Memprioritaskan pengobatan ternak yang sakit dan meminta peternak membatasi aktivitas perdagangan secara sukarela.",
+   "B": "Memberikan penyuluhan kepada seluruh peternak mengenai risiko penyakit agar mereka meningkatkan kewaspadaan.",
+   "C": "Melaporkan temuan kepada instansi berwenang, membantu penanganan sesuai prosedur, dan memberikan edukasi pencegahan kepada peternak.",
+   "D": "Mengajak organisasi profesi menyusun rekomendasi teknis sebelum menyampaikan perkembangan penyakit kepada pemerintah.",
+   "E": "Membantu peternak memperoleh pengobatan dan dukungan ekonomi sambil menunggu keputusan resmi mengenai penanganan penyakit."
+  },
+  "kunci": "C",
+  "pembahasan": "Opsi C paling tepat karena mencerminkan bela negara melalui pengabdian profesi untuk menghadapi ancaman nonmiliter. Pasal 15 ayat (4) UU Nomor 23 Tahun 2019 mengatur bahwa pengabdian profesi dalam menghadapi ancaman nonmiliter dikoordinasikan oleh kementerian atau lembaga pemerintah yang sesuai dengan bidang profesinya. Dalam kasus ini, dokter hewan perlu berkontribusi melalui pelaporan, penanganan, dan pencegahan penyakit secara terkoordinasi. Opsi A dan B menunjukkan kepedulian profesional, tetapi belum mencakup koordinasi penanganan. Opsi D dan E juga merupakan langkah positif, tetapi berpotensi menunda tindakan yang diperlukan untuk mencegah penyebaran penyakit dan melindungi kepentingan masyarakat luas."
+ },
+ {
+  "id": "S14-010",
+  "paket": 14,
+  "no": 10,
+  "bagian": "TWK",
+  "soal": "Dalam sebuah diskusi kampus, seorang mahasiswa berpendapat bahwa kewajiban bela negara dalam Pasal 27 ayat (3) UUD 1945 hanya dapat dilaksanakan melalui kegiatan kemiliteran. Mahasiswa lain berpendapat bahwa warga sipil juga dapat berkontribusi melalui profesinya masing-masing. Argumentasi yang paling kuat untuk meluruskan pemahaman mahasiswa pertama adalah ....",
+  "opsi": {
+   "A": "Pengabdian profesi menjadi bentuk bela negara apabila memberikan manfaat langsung bagi kehidupan masyarakat.",
+   "B": "Hak dan kewajiban bela negara berlaku bagi seluruh warga negara, sedangkan pelaksanaannya dapat dilakukan melalui berbagai bentuk pengabdian sesuai ketentuan hukum.",
+   "C": "Kegiatan bela negara dapat dilakukan melalui pengabdian nonmiliter sehingga keterlibatan masyarakat dalam bidang pertahanan tidak lagi diperlukan.",
+   "D": "Bentuk bela negara seharusnya ditentukan berdasarkan bidang pekerjaan dan kemampuan individu, bukan berdasarkan kebutuhan pertahanan nasional.",
+   "E": "Kontribusi warga sipil dalam menghadapi ancaman nonmiliter memiliki kedudukan lebih penting dibandingkan kegiatan pertahanan yang dilaksanakan aparat negara."
+  },
+  "kunci": "B",
+  "pembahasan": "Opsi B paling tepat karena Pasal 27 ayat (3) UUD 1945 menegaskan bahwa bela negara merupakan hak sekaligus kewajiban setiap warga negara, tanpa membatasi pelaksanaannya pada kegiatan militer. Opsi A merupakan pengecoh terkuat karena pengabdian profesi memang dapat menjadi bentuk bela negara, tetapi manfaat langsung kepada masyarakat bukan satu-satunya ukuran. Opsi C keliru karena pengabdian nonmiliter tidak menghapus peran masyarakat dalam pertahanan negara. Sementara itu, D mengabaikan kebutuhan nasional dan E menciptakan perbandingan kedudukan yang tidak tepat antara kontribusi warga sipil dan aparat negara."
+ },
+ {
+  "id": "S14-011",
+  "paket": 14,
+  "no": 11,
+  "bagian": "TWK",
+  "soal": "Dalam penyusunan program ketahanan wilayah, sebuah panitia mengusulkan agar kelompok masyarakat menjadi kekuatan utama dalam menghadapi gangguan keamanan, sedangkan TNI dan Polri hanya bertindak sebagai pendukung. Usulan tersebut dianggap sesuai dengan semangat pertahanan rakyat semesta. Kekeliruan mendasar dalam usulan panitia tersebut terletak pada ....",
+  "opsi": {
+   "A": "Pembentukan kelompok masyarakat yang dapat menimbulkan tumpang tindih dengan kegiatan pengamanan oleh aparat negara.",
+   "B": "Pengutamaan partisipasi masyarakat tanpa mempertimbangkan perbedaan kemampuan warga dalam menghadapi ancaman keamanan.",
+   "C": "Penempatan TNI dan Polri dalam fungsi pendukung meskipun keduanya memiliki tugas yang berbeda dalam sistem pertahanan dan keamanan.",
+   "D": "Penafsiran bahwa keterlibatan rakyat dapat menggantikan kedudukan TNI dan Polri sebagai kekuatan utama dalam sistem pertahanan dan keamanan negara.",
+   "E": "Pengalihan sebagian tanggung jawab keamanan kepada masyarakat tanpa memastikan adanya mekanisme koordinasi dengan aparat berwenang."
+  },
+  "kunci": "D",
+  "pembahasan": "Opsi D paling tepat karena Pasal 30 ayat (2) UUD 1945 secara tegas menempatkan TNI dan Polri sebagai kekuatan utama, sedangkan rakyat sebagai kekuatan pendukung dalam sistem pertahanan dan keamanan rakyat semesta. Opsi C merupakan pengecoh terkuat karena benar bahwa TNI dan Polri memiliki tugas berbeda, tetapi kekeliruan utama dalam kasus tersebut bukan perbedaan fungsi keduanya, melainkan pembalikan kedudukan antara kekuatan utama dan pendukung. Opsi A, B, dan E menyoroti persoalan teknis pelibatan masyarakat yang dapat menjadi pertimbangan, tetapi tidak menjelaskan pertentangan mendasar antara usulan panitia dan ketentuan konstitusi."
+ },
+ {
+  "id": "S14-012",
+  "paket": 14,
+  "no": 12,
+  "bagian": "TWK",
+  "soal": "Sebuah kantor kecamatan menyediakan satu ruang serbaguna yang juga digunakan pegawai untuk beribadah. Karena keterbatasan ruang, pimpinan berencana memprioritaskan kebutuhan kelompok agama terbanyak, sedangkan pegawai lainnya diminta mencari tempat di luar kantor. Kebijakan yang paling mencerminkan pengamalan sila pertama Pancasila adalah ....",
+  "opsi": {
+   "A": "Membagi waktu penggunaan ruang secara sama rata tanpa mempertimbangkan perbedaan kebutuhan ibadah pegawai.",
+   "B": "Meminta seluruh pegawai melaksanakan ibadah di luar jam kerja agar penggunaan fasilitas kantor tidak menimbulkan perselisihan.",
+   "C": "Mengatur penggunaan fasilitas secara adil berdasarkan kebutuhan dengan tetap menghormati kesempatan setiap pegawai menjalankan ibadah.",
+   "D": "Menyerahkan pengaturan ruang kepada perwakilan kelompok agama agar pimpinan tidak dianggap memihak salah satu kelompok.",
+   "E": "Mengutamakan penyediaan ruang terpisah bagi setiap kelompok agama sebelum fasilitas digunakan untuk kegiatan lainnya."
+  },
+  "kunci": "C",
+  "pembahasan": "Opsi C paling tepat karena sila pertama Pancasila menekankan penghormatan terhadap kehidupan beragama tanpa memberikan keistimewaan yang tidak adil kepada kelompok tertentu. Pengaturan fasilitas perlu mempertimbangkan kebutuhan nyata sehingga setiap pegawai tetap memiliki kesempatan menjalankan ibadah."
+ },
+ {
+  "id": "S14-013",
+  "paket": 14,
+  "no": 13,
+  "bagian": "TWK",
+  "soal": "Sebuah komunitas menggalang donasi untuk korban bencana dengan mengunggah foto dan riwayat kesehatan korban tanpa persetujuan. Pengurus beralasan bahwa informasi tersebut diperlukan agar masyarakat lebih terdorong memberikan bantuan. Sikap yang paling mencerminkan nilai kemanusiaan dalam Pancasila adalah ....",
+  "opsi": {
+   "A": "Melanjutkan penggalangan dana dengan menyamarkan nama korban agar bantuan tetap terkumpul tanpa mengungkap identitas lengkap.",
+   "B": "Menggunakan dokumentasi kondisi korban hanya untuk calon donatur yang bersedia menjaga kerahasiaan informasi.",
+   "C": "Memprioritaskan pengumpulan bantuan karena keselamatan korban lebih mendesak daripada persoalan publikasi informasi pribadi.",
+   "D": "Mengurangi penggunaan foto korban dan menggantinya dengan laporan perkembangan bantuan yang disampaikan secara berkala.",
+   "E": "Melindungi informasi pribadi korban, meminta persetujuan sebelum publikasi, dan tetap mengupayakan bantuan tanpa mengabaikan martabat mereka."
+  },
+  "kunci": "E",
+  "pembahasan": "Opsi E paling tepat karena sila kedua Pancasila menekankan penghormatan terhadap harkat dan martabat manusia, termasuk ketika seseorang berada dalam kondisi rentan. Niat membantu tidak membenarkan pengungkapan informasi pribadi tanpa persetujuan. Opsi A dan D merupakan pengecoh kuat karena berusaha mengurangi dampak publikasi, tetapi belum secara menyeluruh menjamin penghormatan terhadap hak korban. Opsi B masih membuka informasi sensitif kepada pihak tertentu, sedangkan C menganggap kepentingan penggalangan bantuan dapat mengesampingkan martabat korban. Pengamalan nilai kemanusiaan harus mencakup bantuan sekaligus perlindungan terhadap orang yang dibantu."
+ },
+ {
+  "id": "S14-014",
+  "paket": 14,
+  "no": 14,
+  "bagian": "TWK",
+  "soal": "Pemerintah daerah akan menambah armada transportasi umum. Sebagian pejabat mengusulkan agar seluruh armada ditempatkan di pusat kota karena jumlah penumpangnya lebih banyak. Namun, warga di kawasan pinggiran memiliki akses transportasi sangat terbatas sehingga kesulitan menjangkau sekolah dan fasilitas kesehatan. Prinsip yang paling tepat digunakan dalam menentukan kebijakan tersebut adalah ....",
+  "opsi": {
+   "A": "Mengalokasikan armada dengan mempertimbangkan kebutuhan, hambatan akses, dan pemerataan kesempatan memperoleh pelayanan.",
+   "B": "Memprioritaskan wilayah dengan jumlah penumpang terbesar agar penggunaan anggaran menghasilkan manfaat secara maksimal.",
+   "C": "Membagikan tambahan armada secara sama rata ke seluruh wilayah agar tidak terjadi perbedaan perlakuan.",
+   "D": "Mengembangkan transportasi di pusat kota terlebih dahulu agar pendapatan operasional dapat mendukung perluasan layanan berikutnya.",
+   "E": "Memberikan subsidi perjalanan bagi warga pinggiran tanpa mengubah distribusi armada yang telah direncanakan."
+  },
+  "kunci": "A",
+  "pembahasan": "Opsi A paling tepat karena sila kelima Pancasila menekankan keadilan sosial, termasuk pemerataan kesempatan memperoleh pelayanan publik. Keadilan tidak selalu berarti pembagian sumber daya dalam jumlah yang sama, melainkan mempertimbangkan kebutuhan dan hambatan yang dihadapi masyarakat. Opsi B dan D menekankan efisiensi serta keberlanjutan pendanaan, tetapi berisiko mempertahankan kesenjangan akses. Opsi C tampak adil karena membagi armada secara merata, tetapi mengabaikan perbedaan kebutuhan wilayah. Sementara itu, E hanya mengurangi biaya tanpa menyelesaikan keterbatasan ketersediaan transportasi."
+ },
+ {
+  "id": "S14-015",
+  "paket": 14,
+  "no": 15,
+  "bagian": "TWK",
+  "soal": "Sebuah sekolah dasar negeri mewajibkan pembayaran biaya tambahan sebagai syarat mengikuti pembelajaran karena kekurangan dana operasional. Akibatnya, beberapa siswa dari keluarga kurang mampu terancam tidak dapat mengikuti kegiatan belajar. Berdasarkan Pasal 31 ayat (2) UUD 1945, kebijakan yang paling tepat adalah ....",
+  "opsi": {
+   "A": "Memberikan keringanan biaya kepada siswa kurang mampu setelah dilakukan verifikasi kondisi ekonomi keluarga.",
+   "B": "Mempertahankan iuran dengan pengawasan ketat agar dana yang dikumpulkan hanya digunakan untuk kebutuhan pendidikan.",
+   "C": "Meminta orang tua menyepakati besaran iuran melalui musyawarah agar pembiayaan sekolah menjadi tanggung jawab bersama.",
+   "D": "Menghapus kewajiban pembayaran sebagai syarat mengikuti pendidikan dasar dan mengupayakan pembiayaan melalui mekanisme pemerintah yang berlaku.",
+   "E": "Memberikan kesempatan pembayaran secara bertahap agar seluruh siswa tetap dapat mengikuti pembelajaran."
+  },
+  "kunci": "D",
+  "pembahasan": "Opsi D paling tepat karena Pasal 31 ayat (2) UUD 1945 menegaskan bahwa setiap warga negara wajib mengikuti pendidikan dasar dan pemerintah wajib membiayainya. Sekolah tidak seharusnya menjadikan pembayaran tambahan sebagai penghalang bagi siswa untuk memperoleh layanan pendidikan dasar. Opsi A merupakan pengecoh terkuat karena berusaha melindungi siswa kurang mampu, tetapi masih mempertahankan kewajiban pembayaran sebagai syarat. Opsi B dan C menekankan pengelolaan serta kesepakatan pembiayaan, sedangkan E hanya memberikan kelonggaran pembayaran. Keempatnya belum menyelesaikan persoalan mendasar mengenai pemenuhan hak pendidikan dasar."
+ },
+ {
+  "id": "S14-016",
+  "paket": 14,
+  "no": 16,
+  "bagian": "TWK",
+  "soal": "Sekelompok mahasiswa berencana menyampaikan aspirasi secara damai di depan rumah sakit. Namun, lokasi yang dipilih merupakan jalur utama ambulans sehingga berpotensi mengganggu pelayanan darurat. Pihak kampus mengusulkan agar aksi tersebut dilarang sepenuhnya. Penyelesaian yang paling mencerminkan penerapan hak konstitusional adalah ....",
+  "opsi": {
+   "A": "Mengizinkan aksi berlangsung sesuai rencana karena kebebasan menyampaikan pendapat merupakan hak yang dijamin konstitusi.",
+   "B": "Mengarahkan mahasiswa menyampaikan aspirasi melalui petisi tertulis agar ketertiban umum tetap terjaga.",
+   "C": "Membatasi jumlah peserta aksi agar kegiatan tetap berlangsung tanpa menimbulkan gangguan yang berarti.",
+   "D": "Menunda seluruh kegiatan demonstrasi sampai mahasiswa dan pihak rumah sakit mencapai kesepakatan bersama.",
+   "E": "Memfasilitasi penyampaian aspirasi di lokasi yang aman dengan tetap menjamin akses pelayanan darurat dan menghormati ketentuan hukum."
+  },
+  "kunci": "E",
+  "pembahasan": "Opsi E paling tepat karena Pasal 28E ayat (3) UUD 1945 menjamin kebebasan berkumpul dan mengeluarkan pendapat, sedangkan Pasal 28J mengatur kewajiban menghormati hak orang lain serta pembatasan hak sesuai ketentuan konstitusi."
+ },
+ {
+  "id": "S14-017",
+  "paket": 14,
+  "no": 17,
+  "bagian": "TWK",
+  "soal": "Sebuah perusahaan mengajukan izin pemanfaatan sumber mata air untuk industri minuman kemasan. Proyek tersebut diperkirakan meningkatkan pendapatan daerah, tetapi masyarakat khawatir kebutuhan air untuk rumah tangga dan pertanian akan terganggu. Prinsip pengelolaan yang paling sesuai dengan Pasal 33 ayat (3) UUD 1945 adalah ....",
+  "opsi": {
+   "A": "Mengutamakan proyek yang menghasilkan penerimaan daerah terbesar selama perusahaan bersedia memberikan kompensasi kepada warga.",
+   "B": "Menolak seluruh kegiatan industri yang menggunakan sumber daya air agar kepentingan masyarakat tidak terganggu.",
+   "C": "Memastikan kebutuhan masyarakat dan keberlanjutan sumber air terlindungi melalui pengaturan serta pengawasan negara sebelum kegiatan usaha dijalankan.",
+   "D": "Menetapkan pembagian keuntungan antara perusahaan dan pemerintah daerah agar hasil pemanfaatan sumber daya memberikan manfaat ekonomi.",
+   "E": "Meminta perusahaan membangun sumber air alternatif bagi masyarakat sebelum memperoleh hak pemanfaatan sumber mata air."
+  },
+  "kunci": "C",
+  "pembahasan": "Opsi C paling tepat karena Pasal 33 ayat (3) UUD 1945 menegaskan bahwa bumi, air, dan kekayaan alam yang terkandung di dalamnya dikuasai oleh negara dan digunakan untuk sebesar-besar kemakmuran rakyat. Oleh karena itu, pemanfaatan sumber daya air harus mempertimbangkan kebutuhan masyarakat dan keberlanjutannya, bukan hanya keuntungan ekonomi."
+ },
+ {
+  "id": "S14-018",
+  "paket": 14,
+  "no": 18,
+  "bagian": "TWK",
+  "soal": "Program rujukan pasien antarpulau terhambat karena setiap pemerintah daerah menggunakan sistem administrasi yang berbeda. Sebagian kepala daerah berpendapat bahwa otonomi memberikan kebebasan untuk mempertahankan sistem masing-masing tanpa harus mengikuti mekanisme bersama. Argumentasi yang paling tepat untuk menyelesaikan persoalan tersebut adalah ....",
+  "opsi": {
+   "A": "Pemerintah pusat perlu mengambil alih seluruh administrasi layanan kesehatan agar perbedaan kebijakan daerah dapat dihilangkan.",
+   "B": "Setiap daerah sebaiknya mempertahankan sistemnya karena otonomi bertujuan memberikan kebebasan mengatur pelayanan sesuai kebutuhan masyarakat.",
+   "C": "Kerja sama cukup dilakukan oleh daerah yang memiliki hubungan rujukan langsung tanpa perlu melibatkan sistem pelayanan nasional.",
+   "D": "Pemerintah daerah perlu menyepakati prosedur rujukan bersama, sedangkan pengaturan lainnya tetap sepenuhnya diserahkan kepada masing-masing daerah.",
+   "E": "Sistem rujukan perlu diselaraskan dalam kerangka pelayanan nasional dengan tetap memberikan ruang penyesuaian terhadap kondisi setiap daerah."
+  },
+  "kunci": "E",
+  "pembahasan": "Opsi E paling tepat karena prinsip NKRI mengakui pelaksanaan otonomi daerah dalam satu kesatuan sistem pemerintahan nasional. Otonomi tidak berarti setiap daerah dapat mengabaikan kebutuhan koordinasi yang menyangkut pelayanan masyarakat lintas wilayah. Opsi D merupakan pengecoh karena telah mengakomodasi kerja sama antardaerah, tetapi belum menegaskan keterpaduan dengan sistem pelayanan nasional. Opsi A terlalu memusatkan kewenangan, sedangkan B dan C berpotensi mempertahankan fragmentasi pelayanan. Prinsip ini sejalan dengan Pasal 18 dan Pasal 18A UUD 1945 yang mengatur pemerintahan daerah serta hubungan kewenangan dan pelayanan umum dalam kerangka negara kesatuan."
+ },
+ {
+  "id": "S14-019",
+  "paket": 14,
+  "no": 19,
+  "bagian": "TWK",
+  "soal": "Masyarakat di sebuah pulau perbatasan lebih mudah memperoleh kebutuhan pokok dari negara tetangga karena jalur distribusi domestik masih terbatas. Pemerintah daerah kemudian mengusulkan kerja sama perdagangan lintas batas tanpa melibatkan pemerintah pusat agar kebutuhan warga segera terpenuhi. Pertimbangan yang paling mencerminkan prinsip NKRI dalam menghadapi kondisi tersebut adalah ....",
+  "opsi": {
+   "A": "Memenuhi kebutuhan warga melalui kerja sama lintas batas sesuai ketentuan nasional sekaligus memperkuat keterhubungan distribusi antarpulau Indonesia.",
+   "B": "Menghentikan ketergantungan terhadap barang dari luar negeri dengan mewajibkan seluruh kebutuhan dipasok melalui distributor nasional.",
+   "C": "Memberikan kewenangan sepenuhnya kepada pemerintah daerah karena mereka lebih memahami kondisi ekonomi masyarakat perbatasan.",
+   "D": "Memprioritaskan pembangunan jalur distribusi domestik sebelum mempertimbangkan segala bentuk kerja sama perdagangan dengan negara tetangga.",
+   "E": "Mengizinkan pemerintah daerah menetapkan kesepakatan perdagangan secara mandiri selama manfaat ekonominya dapat dirasakan masyarakat."
+  },
+  "kunci": "A",
+  "pembahasan": "Opsi A paling tepat karena NKRI menekankan keterpaduan wilayah, penyelenggaraan pemerintahan, dan kepentingan nasional, termasuk dalam pengelolaan kawasan perbatasan. Kebutuhan masyarakat harus dipenuhi tanpa mengabaikan kewenangan nasional dalam hubungan perdagangan lintas negara."
+ },
+ {
+  "id": "S14-020",
+  "paket": 14,
+  "no": 20,
+  "bagian": "TWK",
+  "soal": "Pengurus sebuah rumah susun berencana menyeragamkan seluruh kegiatan sosial penghuninya demi menjaga ketertiban. Sebagian penghuni keberatan karena aturan tersebut dapat menghilangkan kebiasaan budaya yang selama ini mereka jalankan.\nPerhatikan pernyataan berikut!\n(1) Aturan bersama dapat diterapkan untuk menjaga ketertiban tanpa menghapus identitas budaya penghuni.\n(2) Setiap kelompok budaya berhak menentukan sendiri penggunaan fasilitas bersama tanpa dibatasi kepentingan penghuni lain.\n(3) Kegiatan budaya dapat diakomodasi melalui kesepakatan dengan tetap menghormati hak seluruh penghuni.\n(4) Keharmonisan lebih mudah diwujudkan apabila seluruh penghuni mengikuti kebiasaan budaya kelompok mayoritas. ; Pernyataan yang paling sesuai dengan penerapan Bhinneka Tunggal Ika ditunjukkan oleh nomor ....",
+  "opsi": {
+   "A": "(1) dan (2)",
+   "B": "(1) dan (3)",
+   "C": "(2) dan (3)",
+   "D": "(2) dan (4)",
+   "E": "(3) dan (4)"
+  },
+  "kunci": "B",
+  "pembahasan": "Opsi B paling tepat karena pernyataan (1) dan (3) mencerminkan penerapan Bhinneka Tunggal Ika melalui penghormatan terhadap keberagaman dalam satu kehidupan bersama. Aturan yang berlaku bagi seluruh penghuni tetap diperlukan untuk menjaga ketertiban, tetapi tidak seharusnya menghapus identitas budaya yang berbeda. Pernyataan (2) keliru karena kebebasan menjalankan tradisi tetap harus menghormati hak penghuni lain, termasuk dalam penggunaan fasilitas bersama. Pernyataan (4) juga tidak tepat karena keharmonisan tidak menuntut seluruh kelompok mengikuti budaya mayoritas. Persatuan dibangun melalui kesepakatan, penghormatan, dan kesempatan yang setara, bukan penyeragaman identitas."
+ },
+ {
+  "id": "S14-021",
+  "paket": 14,
+  "no": 21,
+  "bagian": "TWK",
+  "soal": "Bacalah paragraf berikut!\nSejumlah sekolah telah menyediakan perangkat digital untuk mendukung proses pembelajaran. Namun, pemanfaatannya belum selalu memberikan hasil yang optimal. Sebagian guru masih kesulitan mengintegrasikan teknologi ke dalam metode pengajaran, sementara beberapa sekolah menghadapi keterbatasan akses internet. Pelatihan guru dan penyediaan dukungan teknis menjadi langkah penting untuk mengatasi kendala tersebut. Dengan demikian, keberhasilan penerapan teknologi dalam pembelajaran tidak hanya bergantung pada ketersediaan perangkat, tetapi juga pada kesiapan pengguna dan dukungan yang memadai.\nIde pokok paragraf tersebut adalah ....",
+  "opsi": {
+   "A": "Ketersediaan perangkat digital menjadi faktor utama peningkatan kualitas pembelajaran di sekolah.",
+   "B": "Pelatihan guru merupakan langkah terpenting dalam mengatasi keterbatasan teknologi pembelajaran.",
+   "C": "Keterbatasan akses internet menjadi hambatan utama penerapan teknologi di lingkungan sekolah.",
+   "D": "Keberhasilan penerapan teknologi pembelajaran memerlukan kesiapan pengguna dan dukungan yang memadai, bukan sekadar penyediaan perangkat.",
+   "E": "Pemanfaatan perangkat digital dalam pembelajaran belum memberikan hasil optimal karena keterbatasan kemampuan guru."
+  },
+  "kunci": "D",
+  "pembahasan": "Paragraf menggunakan pola pengembangan induktif, yaitu gagasan utama terletak pada akhir paragraf. Kalimat terakhir menegaskan bahwa keberhasilan penerapan teknologi tidak cukup hanya dengan menyediakan perangkat, tetapi juga membutuhkan kesiapan pengguna serta dukungan yang memadai. Pilihan A, B, C, dan E hanya menjelaskan sebagian aspek yang dibahas, sedangkan D mencakup keseluruhan gagasan paragraf."
+ },
+ {
+  "id": "S14-022",
+  "paket": 14,
+  "no": 22,
+  "bagian": "TWK",
+  "soal": "Manakah kalimat berikut yang paling efektif?",
+  "opsi": {
+   "A": "Dalam kegiatan sosialisasi tersebut menjelaskan prosedur pengajuan bantuan kepada masyarakat.",
+   "B": "Dinas kesehatan mengimbau warga untuk memeriksa kualitas air sebelum digunakan.",
+   "C": "Para peserta-peserta diharapkan agar supaya mengikuti seluruh rangkaian kegiatan sampai selesai.",
+   "D": "Tujuan pendataan ini adalah untuk mengidentifikasi penerima bantuan dan agar penyalurannya tepat sasaran.",
+   "E": "Bagi warga yang belum terdaftar diwajibkan untuk segera mengisi formulir pendaftaran ulang."
+  },
+  "kunci": "B",
+  "pembahasan": "Kalimat B merupakan kalimat efektif karena memiliki struktur yang jelas, pilihan kata tepat, dan tidak mengandung pemborosan."
+ },
+ {
+  "id": "S14-023",
+  "paket": 14,
+  "no": 23,
+  "bagian": "TWK",
+  "soal": "Perhatikan paragraf berikut!\nPelaksanaan program penghijauan perlu didasarkan pada kondisi lingkungan setempat. Jenis pohon harus (...) dengan karakteristik tanah, sedangkan pertumbuhannya perlu (...) secara berkala agar keberhasilan program dapat dinilai secara objektif.\nPasangan kata yang paling tepat untuk melengkapi bagian rumpang tersebut adalah ....",
+  "opsi": {
+   "A": "disamakan — diamati",
+   "B": "dipilih — dicatat",
+   "C": "disesuaikan — dipantau",
+   "D": "ditentukan — diumumkan",
+   "E": "dikaitkan — dibandingkan"
+  },
+  "kunci": "C",
+  "pembahasan": "Pasangan kata disesuaikan — dipantau paling tepat karena sesuai dengan hubungan makna dalam paragraf. Disesuaikan menunjukkan bahwa jenis pohon harus cocok dengan karakteristik tanah. Dipantau menunjukkan kegiatan mengawasi perkembangan tanaman secara berkala. Pilihan lain kurang tepat karena tidak sepenuhnya menggambarkan proses pemilihan tanaman berdasarkan kondisi lingkungan dan pengawasan pertumbuhannya."
+ },
+ {
+  "id": "S14-024",
+  "paket": 14,
+  "no": 24,
+  "bagian": "TWK",
+  "soal": "Perhatikan kalimat berikut!\nDalam laporan evaluasi, panitia mencantumkan prosentase peserta yang mengikuti seluruh rangkaian kegiatan sebagai salah satu indikator keberhasilan program.\nPerbaikan kata tidak baku dalam kalimat tersebut yang paling tepat adalah ....",
+  "opsi": {
+   "A": "Proporsi",
+   "B": "Persentase",
+   "C": "Presentase",
+   "D": "Prosentase",
+   "E": "Presentasi"
+  },
+  "kunci": "B",
+  "pembahasan": "Kata prosentase merupakan bentuk tidak baku. Menurut KBBI, bentuk bakunya adalah persentase. Persentase berarti bagian dari keseluruhan yang dinyatakan dalam persen. Perhatikan perbedaannya: Persentase: bentuk baku untuk menyatakan nilai dalam persen. Proporsi: perbandingan suatu bagian terhadap keseluruhan, tidak harus dinyatakan dalam persen. Presentase: bentuk tidak baku. Prosentase: bentuk tidak baku. Presentasi: kegiatan menyampaikan atau menyajikan sesuatu kepada orang lain."
+ },
+ {
+  "id": "S14-025",
+  "paket": 14,
+  "no": 25,
+  "bagian": "TWK",
+  "soal": "Bacalah kutipan berikut!\nKebakaran yang melanda sebuah pasar tradisional menghanguskan beberapa kios pedagang. Mengetahui kondisi tersebut, para pedagang yang kiosnya tidak terdampak segera mengadakan pertemuan. Mereka sepakat membantu memperbaiki kios yang rusak dengan membagi tugas sesuai kemampuan masing-masing. Sebagian menyediakan bahan bangunan, sebagian membantu pekerjaan perbaikan, sementara pedagang lainnya menjaga lapak milik korban agar kegiatan jual beli tetap berlangsung. Seluruh bantuan diberikan secara sukarela tanpa mengharapkan imbalan.\nNilai sosial yang paling dominan dalam kutipan tersebut adalah ....",
+  "opsi": {
+   "A": "Kepedulian sosial yang ditunjukkan melalui perhatian terhadap kesulitan sesama pedagang.",
+   "B": "Solidaritas sosial yang diwujudkan melalui rasa senasib di antara para pedagang.",
+   "C": "Gotong royong yang diwujudkan melalui pembagian tugas dan kerja sama untuk kepentingan bersama.",
+   "D": "Tanggung jawab sosial yang tercermin dari kesadaran pedagang menjaga keberlangsungan kegiatan pasar.",
+   "E": "Kerelaan berkorban yang ditunjukkan melalui pemberian bantuan tanpa mengharapkan imbalan."
+  },
+  "kunci": "C",
+  "pembahasan": "Nilai sosial yang paling dominan adalah gotong royong. Hal tersebut terlihat dari tindakan para pedagang yang bekerja sama dan membagi tugas untuk membantu memperbaiki kios yang rusak. Pilihan A, B, D, dan E memiliki keterkaitan dengan cerita. Namun, fokus utama kutipan bukan sekadar kepedulian, solidaritas, atau pengorbanan, melainkan tindakan kolektif melalui pembagian peran untuk mencapai tujuan bersama."
+ },
+ {
+  "id": "S14-026",
+  "paket": 14,
+  "no": 26,
+  "bagian": "TWK",
+  "soal": "Dewi Sartika merupakan salah satu tokoh yang memperjuangkan pendidikan perempuan di Indonesia. Pada masa ketika kesempatan belajar bagi perempuan masih terbatas, ia mendirikan sekolah untuk memberikan pengetahuan dan keterampilan yang berguna dalam kehidupan. Perjuangannya tidak hanya ditujukan kepada perempuan dari lingkungan tertentu, tetapi juga untuk membuka kesempatan pendidikan bagi masyarakat yang selama ini menghadapi keterbatasan. Makna nilai integritas yang paling tepat berdasarkan perjuangan Dewi Sartika adalah ....",
+  "opsi": {
+   "A": "Kesediaan memperjuangkan kepentingan kelompok yang kurang memperoleh kesempatan dengan memberikan dukungan sesuai kebutuhan mereka.",
+   "B": "Keberanian menentang pandangan masyarakat yang menghambat perubahan meskipun menghadapi penolakan dari lingkungan sekitar.",
+   "C": "Kepedulian terhadap keterbatasan orang lain yang diwujudkan melalui upaya pemberdayaan agar mereka memiliki kesempatan memperbaiki kehidupannya.",
+   "D": "Tanggung jawab moral untuk memastikan setiap anggota masyarakat memperoleh perlakuan yang sama tanpa membedakan latar belakang.",
+   "E": "Kerja keras dalam mewujudkan perubahan sosial melalui kegiatan yang dilakukan secara berkelanjutan meskipun menghadapi keterbatasan."
+  },
+  "kunci": "C",
+  "pembahasan": "Opsi C paling tepat karena menekankan nilai peduli, yang diwujudkan bukan hanya melalui perhatian terhadap kesulitan orang lain, tetapi juga melalui pemberdayaan. Opsi A kurang, B menekankan keberanian, D lebih mengarah pada keadilan, sedangkan E menonjolkan kerja keras. Namun, C lebih lengkap dalam menggambarkan perjuangan Dewi Sartika yang membuka kesempatan pendidikan agar perempuan mampu meningkatkan kualitas hidupnya."
+ },
+ {
+  "id": "S14-027",
+  "paket": 14,
+  "no": 27,
+  "bagian": "TWK",
+  "soal": "Pak Hamdan, seorang ketua RW, mendapat 30 paket sembako untuk 45 keluarga yang mengajukan bantuan. Sebagian pengurus ingin memprioritaskan warga yang aktif dalam kegiatan lingkungan, sementara yang lain mengusulkan pembagian berdasarkan urutan pendaftaran. Namun, hasil pendataan menunjukkan bahwa beberapa warga yang kurang aktif justru memiliki kondisi ekonomi paling sulit. Keputusan Pak Hamdan yang paling mencerminkan integritas adalah ....",
+  "opsi": {
+   "A": "Membagikan bantuan berdasarkan urutan pendaftaran agar prosesnya transparan dan mudah dipertanggungjawabkan.",
+   "B": "Memprioritaskan keluarga dengan kondisi ekonomi paling sulit berdasarkan hasil verifikasi yang objektif.",
+   "C": "Mendahulukan warga yang aktif dalam kegiatan lingkungan selama memenuhi persyaratan penerima bantuan.",
+   "D": "Menyerahkan keputusan kepada pengurus melalui musyawarah agar pembagian menjadi tanggung jawab bersama.",
+   "E": "Mengutamakan keluarga yang belum pernah menerima bantuan agar manfaatnya dapat dirasakan secara bergiliran."
+  },
+  "kunci": "B",
+  "pembahasan": "Opsi B paling tepat karena menunjukkan nilai adil, yaitu mengambil keputusan berdasarkan kebutuhan dan kriteria yang relevan, bukan kedekatan maupun keaktifan seseorang dalam organisasi. A dan E menunjukkan prosedur pembagian yang teratur, tetapi belum tentu menjamin bantuan diterima oleh pihak yang paling membutuhkan. C berpotensi menguntungkan kelompok tertentu karena menjadikan keaktifan organisasi sebagai dasar prioritas. D mengutamakan musyawarah, tetapi keputusan mayoritas belum tentu menghasilkan pembagian yang adil."
+ },
+ {
+  "id": "S14-028",
+  "paket": 14,
+  "no": 28,
+  "bagian": "TWK",
+  "soal": "Rizal mengalami kesulitan saat instansinya menerapkan sistem pelayanan digital. Ia beberapa kali melakukan kesalahan, tetapi terus mempelajari panduan, mengikuti pelatihan, dan memperbaiki pekerjaannya hingga mampu menguasai sistem tersebut. Rekannya berpendapat bahwa keberhasilan Rizal semata-mata disebabkan oleh pelatihan yang diberikan instansi.\nPenilaian yang paling tepat terhadap pendapat tersebut adalah ....",
+  "opsi": {
+   "A": "Tepat, karena pelatihan menjadi faktor utama yang membantu pegawai menguasai sistem kerja baru.",
+   "B": "Kurang tepat, karena keberhasilan Rizal lebih mencerminkan kedisiplinan mengikuti program pengembangan kompetensi.",
+   "C": "Tepat, karena kemampuan pegawai menggunakan teknologi terutama ditentukan oleh fasilitas pembelajaran yang tersedia.",
+   "D": "Kurang tepat, karena keberhasilan Rizal terutama menunjukkan tanggung jawab dalam menyelesaikan tugas.",
+   "E": "Kurang tepat, karena keberhasilan Rizal menunjukkan kerja keras melalui usaha berkelanjutan meskipun mengalami kegagalan."
+  },
+  "kunci": "E",
+  "pembahasan": "Opsi E paling tepat karena menekankan nilai kerja keras, yaitu ketekunan untuk terus belajar dan memperbaiki kesalahan meskipun menghadapi kesulitan. Pilihan D merupakan pengecoh terkuat karena Rizal juga menunjukkan tanggung jawab. Namun, inti narasi lebih menekankan kegigihannya dalam mengatasi kegagalan berulang kali."
+ },
+ {
+  "id": "S14-029",
+  "paket": 14,
+  "no": 29,
+  "bagian": "TWK",
+  "soal": "Nanda bertugas memeriksa kelayakan peralatan laboratorium sebelum digunakan. Suatu hari, jumlah sampel meningkat tajam sehingga beberapa rekannya menyarankan agar pemeriksaan rutin ditunda demi mempercepat pelayanan. Padahal, pemeriksaan tersebut merupakan prosedur wajib. Sikap Nanda yang paling mencerminkan integritas adalah ....",
+  "opsi": {
+   "A": "Tetap menjalankan pemeriksaan wajib sambil mengatur alur kerja agar keterlambatan pelayanan dapat diminimalkan.",
+   "B": "Memeriksa peralatan yang paling sering digunakan terlebih dahulu dan menunda pemeriksaan lainnya hingga pelayanan selesai.",
+   "C": "Meminta persetujuan atasan untuk menunda sebagian pemeriksaan agar target pelayanan tetap tercapai.",
+   "D": "Menjalankan seluruh pemeriksaan tanpa mempertimbangkan antrean karena kepatuhan terhadap prosedur harus selalu diutamakan.",
+   "E": "Membagi tugas pemeriksaan kepada rekan kerja dan tetap bertanggung jawab atas seluruh hasil pemeriksaan."
+  },
+  "kunci": "A",
+  "pembahasan": "Opsi A paling tepat karena mencerminkan nilai disiplin, yaitu mematuhi prosedur wajib tanpa mengabaikan efektivitas pelayanan. Pilihan D merupakan pengecoh terkuat karena sama-sama mempertahankan prosedur. Namun, A lebih tepat karena tetap mengupayakan kelancaran pelayanan tanpa melanggar ketentuan."
+ },
+ {
+  "id": "S14-030",
+  "paket": 14,
+  "no": 30,
+  "bagian": "TWK",
+  "soal": "Ibu Lilis memiliki usaha kerajinan yang mengalami penurunan penjualan. Ketika sejumlah pedagang memilih menunggu bantuan modal dan program pemasaran dari pemerintah, ia mulai mempelajari pemasaran digital menggunakan sumber belajar gratis. Ia juga memanfaatkan telepon genggam yang sudah dimilikinya untuk membuat katalog produk dan mencoba menjangkau pelanggan baru. Meskipun demikian, Ibu Lilis tetap bersedia menerima masukan dan bekerja sama dengan pihak lain apabila diperlukan.\nPerhatikan pernyataan berikut!\n(1) Kemandirian tercermin dari kemampuan mengambil inisiatif untuk mengatasi persoalan dengan memanfaatkan sumber daya yang tersedia.\n(2) Sikap mandiri mengharuskan seseorang menolak bantuan pihak lain agar tidak menimbulkan ketergantungan.\n(3) Kemauan mencari solusi tanpa selalu menunggu arahan atau bantuan merupakan salah satu bentuk penerapan nilai mandiri.\n(4) Kemandirian lebih mengutamakan keberhasilan individu daripada kerja sama dengan pihak lain. ; Pernyataan yang paling tepat menggambarkan nilai integritas dalam tindakan Ibu Lilis ditunjukkan oleh nomor ....",
+  "opsi": {
+   "A": "(1) dan (2)",
+   "B": "(2) dan (3)",
+   "C": "(2) dan (4)",
+   "D": "(1) dan (3)",
+   "E": "(3) dan (4)"
+  },
+  "kunci": "D",
+  "pembahasan": "Pernyataan (1) dan (3) benar karena keduanya mencerminkan nilai mandiri, yaitu kemampuan mengambil inisiatif, menggunakan sumber daya yang tersedia, dan berusaha menyelesaikan masalah tanpa selalu bergantung pada pihak lain. Pernyataan (2) salah karena kemandirian tidak mengharuskan seseorang menolak seluruh bantuan. Pernyataan (4) juga salah karena kemandirian tidak bertentangan dengan kerja sama. Seseorang dapat bersikap mandiri sekaligus terbuka terhadap kolaborasi."
+ },
+ {
+  "id": "S14-031",
+  "paket": 14,
+  "no": 31,
+  "bagian": "TIU",
+  "soal": "Tidak satu pun dokumen rahasia boleh dipublikasikan. Semua berkas dalam lemari X adalah dokumen rahasia. Simpulan yang pasti benar adalah ....",
+  "opsi": {
+   "A": "Sebagian berkas dalam lemari X boleh dipublikasikan.",
+   "B": "Semua dokumen yang tidak dipublikasikan ada di lemari X.",
+   "C": "Tidak ada berkas dalam lemari X yang boleh dipublikasikan.",
+   "D": "Sebagian dokumen rahasia bukan berkas lemari X.",
+   "E": "Semua dokumen rahasia disimpan dalam lemari X."
+  },
+  "kunci": "C",
+  "pembahasan": "Seluruh berkas lemari X termasuk dokumen rahasia, dan tidak ada dokumen rahasia yang boleh dipublikasikan."
+ },
+ {
+  "id": "S14-032",
+  "paket": 14,
+  "no": 32,
+  "bagian": "TIU",
+  "soal": "Semua pegawai yang memperoleh rekomendasi promosi telah memenuhi standar kompetensi. Sebagian pegawai yang memenuhi standar kompetensi belum memiliki pengalaman manajerial. Tidak ada pegawai yang belum memiliki pengalaman manajerial yang dapat menduduki jabatan struktural.\nKesimpulan yang pasti benar adalah ....",
+  "opsi": {
+   "A": "Sebagian pegawai yang memperoleh rekomendasi promosi tidak dapat menduduki jabatan struktural.",
+   "B": "Semua pegawai yang memenuhi standar kompetensi dapat memperoleh rekomendasi promosi.",
+   "C": "Sebagian pegawai yang memenuhi standar kompetensi tidak dapat menduduki jabatan struktural.",
+   "D": "Semua pegawai yang dapat menduduki jabatan struktural telah memenuhi standar kompetensi.",
+   "E": "Sebagian pegawai yang tidak memperoleh rekomendasi promosi belum memiliki pengalaman manajerial."
+  },
+  "kunci": "C",
+  "pembahasan": "Premis kedua menyatakan bahwa sebagian pegawai yang memenuhi standar kompetensi belum memiliki pengalaman manajerial. Berdasarkan premis ketiga, pegawai tersebut tidak dapat menduduki jabatan struktural. Dengan demikian, sebagian pegawai yang memenuhi standar kompetensi pasti tidak dapat menduduki jabatan struktural. Pilihan A tidak dapat dipastikan karena pegawai yang memperoleh rekomendasi promosi belum tentu termasuk dalam kelompok yang tidak memiliki pengalaman manajerial. Pilihan lainnya juga tidak memiliki hubungan yang cukup berdasarkan premis."
+ },
+ {
+  "id": "S14-033",
+  "paket": 14,
+  "no": 33,
+  "bagian": "TIU",
+  "soal": "Semua peserta yang lolos seleksi administrasi berhak mengikuti ujian kompetensi.\nSebagian peserta yang berhak mengikuti ujian kompetensi merupakan lulusan perguruan tinggi negeri.\nSemua lulusan perguruan tinggi negeri telah mengikuti program pengembangan kompetensi.\nBerdasarkan ketiga premis tersebut, kesimpulan yang pasti benar adalah ....",
+  "opsi": {
+   "A": "Semua peserta yang lolos seleksi administrasi telah mengikuti program pengembangan kompetensi.",
+   "B": "Sebagian peserta yang lolos seleksi administrasi merupakan lulusan perguruan tinggi negeri.",
+   "C": "Semua peserta yang telah mengikuti program pengembangan kompetensi berhak mengikuti ujian kompetensi.",
+   "D": "Sebagian peserta yang berhak mengikuti ujian kompetensi telah mengikuti program pengembangan kompetensi.",
+   "E": "Sebagian lulusan perguruan tinggi negeri tidak lolos seleksi administrasi."
+  },
+  "kunci": "D",
+  "pembahasan": "Premis kedua menyatakan bahwa sebagian peserta yang berhak mengikuti ujian kompetensi merupakan lulusan perguruan tinggi negeri. Sementara itu, premis ketiga menyatakan bahwa semua lulusan perguruan tinggi negeri telah mengikuti program pengembangan kompetensi. Dengan demikian, sebagian peserta yang berhak mengikuti ujian kompetensi pasti telah mengikuti program pengembangan kompetensi."
+ },
+ {
+  "id": "S14-034",
+  "paket": 14,
+  "no": 34,
+  "bagian": "TIU",
+  "soal": "Enam kantor pelayanan mengalami penurunan waktu tunggu setelah menerapkan aplikasi antrean digital. Namun, dua kantor lain yang menggunakan aplikasi serupa tidak mengalami penurunan waktu tunggu. Kedua kantor tersebut memiliki jumlah petugas yang lebih sedikit dibandingkan kantor lainnya.\nPenjelasan yang paling masuk akal adalah ....",
+  "opsi": {
+   "A": "Aplikasi antrean digital tidak memberikan manfaat bagi pelayanan publik.",
+   "B": "Jumlah petugas mungkin turut memengaruhi hasil penerapan aplikasi antrean digital.",
+   "C": "Seluruh keterlambatan pelayanan disebabkan oleh kekurangan petugas.",
+   "D": "Aplikasi antrean digital hanya dapat bekerja apabila jumlah petugas selalu ditambah.",
+   "E": "Temuan tersebut membuktikan bahwa aplikasi antrean digital justru memperlambat pelayanan."
+  },
+  "kunci": "B",
+  "pembahasan": "Sebagian besar kantor menunjukkan perbaikan, tetapi terdapat pengecualian pada kantor dengan jumlah petugas lebih sedikit. Kondisi ini menunjukkan kemungkinan bahwa jumlah petugas turut memengaruhi hasil penerapan aplikasi. Data belum cukup untuk memastikan penyebab tunggalnya."
+ },
+ {
+  "id": "S14-035",
+  "paket": 14,
+  "no": 35,
+  "bagian": "TIU",
+  "soal": "Sebuah perusahaan menerapkan sistem kerja fleksibel pada lima divisi. Setelah tiga bulan, produktivitas meningkat pada tiga divisi yang memiliki target kerja terukur, tetapi relatif tetap pada dua divisi yang tidak memiliki indikator kinerja yang jelas. Sebelumnya, kelima divisi memiliki tingkat produktivitas yang relatif stabil. Generalisasi yang paling didukung oleh informasi tersebut adalah ....",
+  "opsi": {
+   "A": "Kejelasan target kerja memberikan pengaruh lebih besar terhadap produktivitas daripada fleksibilitas waktu kerja.",
+   "B": "Sistem kerja fleksibel memberikan manfaat yang sama apabila diterapkan dalam jangka waktu lebih panjang.",
+   "C": "Peningkatan produktivitas lebih mungkin terjadi pada divisi yang memiliki sistem pengawasan ketat.",
+   "D": "Efektivitas sistem kerja fleksibel dalam meningkatkan produktivitas kemungkinan berkaitan dengan kejelasan target kerja.",
+   "E": "Penetapan indikator kinerja merupakan faktor utama peningkatan produktivitas, terlepas dari sistem kerja yang digunakan."
+  },
+  "kunci": "D",
+  "pembahasan": "Peningkatan produktivitas terjadi pada divisi yang menerapkan sistem kerja fleksibel sekaligus memiliki target kerja terukur. Sementara itu, divisi yang tidak memiliki indikator kinerja jelas tidak mengalami peningkatan serupa. Temuan tersebut mendukung dugaan bahwa manfaat sistem kerja fleksibel berkaitan dengan kejelasan target kerja. Namun, informasi yang tersedia belum cukup untuk membandingkan besarnya pengaruh masing-masing faktor atau menetapkan salah satunya sebagai penyebab utama."
+ },
+ {
+  "id": "S14-036",
+  "paket": 14,
+  "no": 36,
+  "bagian": "TIU",
+  "soal": "Sebuah perpustakaan mencatat perubahan jumlah pengunjung setelah memperpanjang jam operasional hingga malam hari. Selama empat bulan, jumlah pengunjung pada hari kerja meningkat, terutama dari kalangan pekerja. Namun, jumlah pengunjung pada akhir pekan relatif tidak berubah. Perpustakaan lain yang berada di kawasan perkantoran berencana menerapkan kebijakan serupa.\nPrediksi yang paling beralasan adalah ....",
+  "opsi": {
+   "A": "Jumlah pengunjung akhir pekan kemungkinan meningkat karena masyarakat memiliki lebih banyak pilihan waktu berkunjung.",
+   "B": "Peningkatan kunjungan kemungkinan lebih terlihat pada hari kerja, khususnya dari kelompok yang sebelumnya memiliki keterbatasan waktu.",
+   "C": "Jumlah pengunjung akan meningkat secara merata karena durasi pelayanan menjadi lebih panjang.",
+   "D": "Peningkatan kunjungan kemungkinan berasal dari perpindahan pengunjung akhir pekan ke hari kerja.",
+   "E": "Jumlah pengunjung pada hari kerja kemungkinan meningkat dengan besaran yang sama seperti perpustakaan sebelumnya."
+  },
+  "kunci": "B",
+  "pembahasan": "Pengamatan menunjukkan bahwa perpanjangan jam operasional lebih banyak diikuti oleh peningkatan kunjungan pada hari kerja, khususnya dari kalangan pekerja. Kondisi perpustakaan kedua yang berada di kawasan perkantoran mendukung kemungkinan munculnya pola serupa. Namun, data tersebut tidak menunjukkan adanya perpindahan pengunjung dari akhir pekan maupun menjamin besarnya peningkatan kunjungan. Oleh karena itu, pilihan B merupakan prediksi yang paling sesuai dengan pola pengamatan tanpa membuat asumsi berlebihan."
+ },
+ {
+  "id": "S14-037",
+  "paket": 14,
+  "no": 37,
+  "bagian": "TIU",
+  "soal": "Sebuah toko roti mulai menawarkan layanan pemesanan secara daring. Setelah satu bulan, jumlah roti yang terjual mengalami peningkatan. Pemilik toko berpendapat bahwa layanan pemesanan daring mampu meningkatkan penjualan karena memudahkan pelanggan melakukan pembelian.\nManakah pernyataan berikut yang apabila benar, paling memperkuat argumen pemilik toko tersebut?",
+  "opsi": {
+   "A": "Pelanggan tetap toko mulai memanfaatkan layanan pemesanan daring.",
+   "B": "Sebagian besar pesanan daring berasal dari pelanggan yang sebelumnya kesulitan datang ke toko.",
+   "C": "Pelanggan yang memesan secara daring memberikan penilaian positif terhadap pelayanan toko.",
+   "D": "Jumlah pelanggan yang mengetahui produk toko meningkat sejak layanan daring tersedia.",
+   "E": "Penjualan roti melalui layanan daring terus meningkat setiap minggunya."
+  },
+  "kunci": "B",
+  "pembahasan": "Argumen pemilik toko menekankan bahwa peningkatan penjualan terjadi karena layanan daring memberikan kemudahan dalam melakukan pembelian. Pilihan B paling memperkuat argumen karena menunjukkan bahwa layanan tersebut berhasil menjangkau pelanggan yang sebelumnya mengalami kendala untuk membeli secara langsung."
+ },
+ {
+  "id": "S14-038",
+  "paket": 14,
+  "no": 38,
+  "bagian": "TIU",
+  "soal": "Argumen 1: Menambah loket pembayaran akan mengurangi antrean pelanggan.\nArgumen 2: Mengurangi waktu verifikasi tiap transaksi lebih efektif mengurangi antrean. Fakta: Setelah dua loket baru dibuka, antrean tetap panjang karena setiap transaksi tertahan oleh verifikasi manual yang memakan waktu. Fakta tersebut paling....",
+  "opsi": {
+   "A": "Memperkuat argumen 1",
+   "B": "Memperlemah argumen 2",
+   "C": "Memperlemah argumen 1",
+   "D": "Tidak berkaitan dengan kedua argumen",
+   "E": "Membuktikan semua loket harus ditutup"
+  },
+  "kunci": "C",
+  "pembahasan": "Penambahan loket tidak menghasilkan penurunan antrean yang diharapkan; fakta juga konsisten dengan pentingnya mempercepat verifikasi. Jadi, fakta tersebut memperlemah argumen 1."
+ },
+ {
+  "id": "S14-039",
+  "paket": 14,
+  "no": 39,
+  "bagian": "TIU",
+  "soal": "Sebuah instansi akan memilih tepat empat dari tujuh program, yaitu K, L, M, N, P, Q, dan R, dengan ketentuan:\nJika K dipilih, M juga dipilih.\nL dan N tidak boleh dipilih bersamaan.\nP hanya dapat dipilih apabila N dipilih.\nTepat satu dari M atau Q harus dipilih.\nR dipilih apabila K tidak dipilih.\nJika P dan K dipilih, pernyataan yang pasti benar adalah ....",
+  "opsi": {
+   "A": "L dan M dipilih.",
+   "B": "N dan Q dipilih.",
+   "C": "M dan R dipilih.",
+   "D": "L dan R tidak dipilih.",
+   "E": "Q dan N tidak dipilih."
+  },
+  "kunci": "D",
+  "pembahasan": "P dan K sudah dipilih. Berdasarkan ketentuan pertama, pemilihan K mengharuskan M dipilih. Sementara itu, pemilihan P mengharuskan N dipilih. Dengan demikian, keempat program yang terpilih adalah K, M, N, dan P. Kombinasi tersebut memenuhi seluruh ketentuan. Karena hanya empat program yang dapat dipilih, L, Q, dan R tidak dipilih. Jadi, pernyataan yang pasti benar adalah L dan R tidak dipilih."
+ },
+ {
+  "id": "S14-040",
+  "paket": 14,
+  "no": 40,
+  "bagian": "TIU",
+  "soal": "Enam petugas, yaitu Arman, Bayu, Candra, Dimas, Eka, dan Fani, dibagi ke dalam tiga tim. Setiap tim terdiri atas dua petugas.\nPembagian tim mengikuti ketentuan berikut.\nArman tidak boleh satu tim dengan Bayu maupun Candra.\nDimas harus satu tim dengan Eka atau Bayu.\nJika Candra satu tim dengan Fani, Arman harus satu tim dengan Eka.\nBayu tidak boleh satu tim dengan Fani.\nApabila Arman tidak satu tim dengan Eka, pasangan petugas yang pasti berada dalam satu tim adalah ....",
+  "opsi": {
+   "A": "Arman dan Dimas",
+   "B": "Bayu dan Dimas",
+   "C": "Candra dan Eka",
+   "D": "Dimas dan Eka",
+   "E": "Arman dan Fani"
+  },
+  "kunci": "E",
+  "pembahasan": "Arman tidak boleh berpasangan dengan Bayu, Candra, maupun Eka. Dengan demikian, Arman hanya mungkin berpasangan dengan Dimas atau Fani. Namun, Dimas harus berpasangan dengan Eka atau Bayu. Artinya, Dimas tidak dapat berpasangan dengan Arman. Oleh karena itu, Arman pasti berpasangan dengan Fani. Kemungkinan pembagian tim yang memenuhi seluruh ketentuan adalah: Kemungkinan 1: Tim 1 Tim 2 Tim 3 Arman Dimas Bayu Fani Eka Candra Kemungkinan 2: Tim 1 Tim 2 Tim 3 Arman Dimas Candra Fani Bayu Eka"
+ },
+ {
+  "id": "S14-041",
+  "paket": 14,
+  "no": 41,
+  "bagian": "TIU",
+  "soal": "Enam peserta, yaitu Andi, Bima, Citra, Deni, Elsa, dan Fajar, mengikuti wawancara secara bergiliran dengan ketentuan berikut.\nCitra mendapat giliran tepat setelah Bima.\nAndi mendapat giliran sebelum Deni.\nElsa mendapat giliran setelah Citra, tetapi sebelum Fajar.\nTerdapat tepat satu peserta di antara Andi dan Fajar.\nJika Deni mendapat giliran terakhir, peserta yang mendapat giliran ketiga adalah ....",
+  "opsi": {
+   "A": "Andi",
+   "B": "Bima",
+   "C": "Citra",
+   "D": "Elsa",
+   "E": "Fajar"
+  },
+  "kunci": "A",
+  "pembahasan": "Deni menempati urutan keenam. Berdasarkan ketentuan soal, Bima, Citra, Elsa, dan Fajar harus memiliki urutan relatif sebagai berikut. Bima – Citra – Elsa – Fajar. Dengan demikian, Fajar hanya mungkin menempati urutan keempat atau kelima. Susunan yang memenuhi seluruh ketentuan adalah: Bima – Citra – Andi – Elsa – Fajar – Deni Jadi, peserta yang mendapat giliran ketiga adalah Andi."
+ },
+ {
+  "id": "S14-042",
+  "paket": 14,
+  "no": 42,
+  "bagian": "TIU",
+  "soal": "Delapan orang, yaitu Arif, Bima, Citra, Deni, Elsa, Fajar, Gina, dan Hana, duduk mengelilingi meja bundar dengan jarak yang sama dan menghadap ke pusat meja.\nSusunan tempat duduk mereka memenuhi ketentuan berikut.\nArif duduk tepat berhadapan dengan Deni.\nBima duduk tepat di sebelah Citra searah jarum jam.\nElsa duduk tepat berhadapan dengan Citra.\nFajar duduk bersebelahan dengan Deni.\nGina tidak duduk bersebelahan dengan Arif.\nJika Fajar duduk bersebelahan dengan Bima, siapakah yang duduk tepat berhadapan dengan Fajar?",
+  "opsi": {
+   "A": "Arif",
+   "B": "Citra",
+   "C": "Elsa",
+   "D": "Gina",
+   "E": "Hana"
+  },
+  "kunci": "E",
+  "pembahasan": "Berdasarkan pernyataan, berikut susunan duduk mereka:"
+ },
+ {
+  "id": "S14-043",
+  "paket": 14,
+  "no": 43,
+  "bagian": "TIU",
+  "soal": "Hasil yang paling mendekati nilai (398 × 36)\n24 adalah",
+  "opsi": {
+   "A": "540",
+   "B": "570",
+   "C": "600",
+   "D": "630",
+   "E": "660"
+  },
+  "kunci": "C",
+  "pembahasan": "Bulatkan 398 menjadi 400; = (400 x 36) : 24 = (400 × 6) : 4 = 600 Jadi, hasil yang paling mendekati adalah 600."
+ },
+ {
+  "id": "S14-044",
+  "paket": 14,
+  "no": 44,
+  "bagian": "TIU",
+  "soal": "Hasil yang paling mendekati nilai (384 × 64)\n16 adalah",
+  "opsi": {
+   "A": "1.400",
+   "B": "1.450",
+   "C": "1.500",
+   "D": "1.550",
+   "E": "1.600"
+  },
+  "kunci": "D",
+  "pembahasan": "= (384 × 64) : 16 = 384 × 4 = 1536 -> paling dekat 1550."
+ },
+ {
+  "id": "S14-045",
+  "paket": 14,
+  "no": 45,
+  "bagian": "TIU",
+  "soal": "Sebuah gudang mengemas barang dalam beberapa kelompok dengan jumlah yang berbeda. Pasangan operasi perkalian yang menghasilkan jumlah barang yang sama adalah ....",
+  "opsi": {
+   "A": "124 × 48 dan 150 × 42",
+   "B": "144 × 35 dan 120 × 42",
+   "C": "175 × 24 dan 140 × 32",
+   "D": "225 × 16 dan 180 × 22",
+   "E": "135 × 28 dan 105 × 38"
+  },
+  "kunci": "B",
+  "pembahasan": "144 × 35 = 5.040 dan 120 × 42 = 5.040."
+ },
+ {
+  "id": "S14-046",
+  "paket": 14,
+  "no": 46,
+  "bagian": "TIU",
+  "soal": "Hasil operasi yang sama dengan 756 : 27 adalah ....",
+  "opsi": {
+   "A": "576 : 24",
+   "B": "840 : 30",
+   "C": "725 : 25",
+   "D": "648 : 27",
+   "E": "960 : 32"
+  },
+  "kunci": "B",
+  "pembahasan": "756 : 27 = 28 840 : 30 = 28."
+ },
+ {
+  "id": "S14-047",
+  "paket": 14,
+  "no": 47,
+  "bagian": "TIU",
+  "soal": "Berapakah nilai bilangan bulat positif k?\n(1) Nilai k lebih besar dari 3.\n(2) k + 2 = 8.",
+  "opsi": {
+   "A": "Pernyataan (1) saja cukup, tetapi (2) saja tidak cukup.",
+   "B": "Pernyataan (2) saja cukup, tetapi (1) saja tidak cukup.",
+   "C": "Kedua pernyataan bersama-sama cukup, tetapi masing-masing saja tidak cukup.",
+   "D": "Masing-masing pernyataan (1) maupun (2) saja cukup.",
+   "E": "Kedua pernyataan, sendiri-sendiri maupun bersama-sama, tidak cukup."
+  },
+  "kunci": "B",
+  "pembahasan": "Ditanyakan nilai k yang pasti. Pernyataan (1): k lebih besar dari 3. Nilainya bisa 4, 5, 6, dan seterusnya. Karena masih banyak kemungkinan, pernyataan (1) tidak cukup. Pernyataan (2): k + 2 = 8. k = 8 − 2 = 6. Nilai k dapat ditentukan secara pasti. Jadi, pernyataan (2) cukup."
+ },
+ {
+  "id": "S14-048",
+  "paket": 14,
+  "no": 48,
+  "bagian": "TIU",
+  "soal": "Berapa liter cat yang dibutuhkan untuk mengecat seluruh dinding?\n(1) Luas dinding 180 m² dan pekerjaan berlangsung selama 6 jam.\n(2) Luas dinding 180 m² dan 1 liter cat menutup 12 m².",
+  "opsi": {
+   "A": "Pernyataan (1) saja cukup, tetapi (2) saja tidak cukup.",
+   "B": "Pernyataan (2) saja cukup, tetapi (1) saja tidak cukup.",
+   "C": "Kedua pernyataan bersama-sama cukup, tetapi masing-masing saja tidak cukup.",
+   "D": "Masing-masing pernyataan (1) maupun (2) saja cukup.",
+   "E": "Kedua pernyataan, sendiri-sendiri maupun bersama-sama, tidak cukup."
+  },
+  "kunci": "B",
+  "pembahasan": "Yang dicari adalah volume cat dalam liter. Untuk menghitungnya, diperlukan luas yang dicat dan daya sebar cat (m² per liter). (1) Luas dinding 180 m² dan durasi 6 jam. Lama pengerjaan tidak menunjukkan berapa m² yang bisa ditutup oleh satu liter cat. Tidak cukup. (2) Luas dinding 180 m² dan setiap liter menutup 12 m². Kebutuhan cat = 180 ÷ 12 = 15 liter. Nilainya dapat ditentukan. Cukup. Kesimpulan: hanya (2) yang cukup."
+ },
+ {
+  "id": "S14-049",
+  "paket": 14,
+  "no": 49,
+  "bagian": "TIU",
+  "soal": "Berapa lama waktu yang diperlukan sebuah perahu untuk menyeberangi danau?\n(1) Jarak penyeberangan 36 km dan kecepatan rata-rata perahu 12 km/jam.\n(2) Perahu mulai menyeberang pukul 09.15 dan tiba pukul 12.15 pada hari yang sama.",
+  "opsi": {
+   "A": "Pernyataan (1) saja cukup, tetapi (2) saja tidak cukup.",
+   "B": "Pernyataan (2) saja cukup, tetapi (1) saja tidak cukup.",
+   "C": "Kedua pernyataan bersama-sama cukup, tetapi masing-masing saja tidak cukup.",
+   "D": "Masing-masing pernyataan (1) maupun (2) saja cukup.",
+   "E": "Kedua pernyataan, sendiri-sendiri maupun bersama-sama, tidak cukup."
+  },
+  "kunci": "D",
+  "pembahasan": "Yang ditanyakan adalah lama penyeberangan. (1) Jarak 36 km dan kecepatan rata-rata 12 km/jam. Waktu = jarak ÷ kecepatan = 36 ÷ 12 = 3 jam. Cukup. (2) Perahu berangkat 09.15 dan tiba 12.15 pada hari yang sama. Selisih waktu = 12.15 − 09.15 = 3 jam. Cukup. Kedua pernyataan secara terpisah memberikan lama yang sama, yaitu 3 jam."
+ },
+ {
+  "id": "S14-050",
+  "paket": 14,
+  "no": 50,
+  "bagian": "TIU",
+  "soal": "Sebuah tim menyelesaikan proyek dengan pekerja berkemampuan sama dan kecepatan tetap. Berapa jam diperlukan 8 pekerja untuk menyelesaikan seluruh proyek?\n(1) Enam pekerja dapat menyelesaikan proyek tersebut dalam 12 jam.\n(2) Dua belas pekerja dapat menyelesaikan proyek tersebut dalam 6 jam.",
+  "opsi": {
+   "A": "Pernyataan (1) saja cukup, tetapi (2) saja tidak cukup.",
+   "B": "Pernyataan (2) saja cukup, tetapi (1) saja tidak cukup.",
+   "C": "Kedua pernyataan bersama-sama cukup, tetapi masing-masing saja tidak cukup.",
+   "D": "Masing-masing pernyataan (1) maupun (2) saja cukup.",
+   "E": "Kedua pernyataan, sendiri-sendiri maupun bersama-sama, tidak cukup."
+  },
+  "kunci": "D",
+  "pembahasan": "Untuk pekerjaan yang sama, jumlah pekerja × waktu selalu tetap. Pernyataan (1) saja: Waktu untuk 8 pekerja = 6 × 12\n8 = 9 jam. Pernyataan (1) cukup karena waktu dapat ditentukan secara pasti. Pernyataan (2) saja: Waktu untuk 8 pekerja = 12 × 6\n8 = 9 jam. Pernyataan (2) juga cukup tanpa menggunakan pernyataan (1). Jawaban: D. Masing-masing pernyataan cukup secara terpisah."
+ },
+ {
+  "id": "S14-051",
+  "paket": 14,
+  "no": 51,
+  "bagian": "TIU",
+  "soal": "Tiga jaket A, B, dan C masing-masing memiliki harga awal Rp100.000.\nP = harga jaket A setelah diskon\nQ = harga jaket B setelah diskon\nR = harga jaket C setelah diskon\nApakah P < Q < R?\n(1) Jaket A mendapat diskon 20%.\n(2) Jaket B mendapat diskon 10%, sedangkan jaket C mendapat diskon 5% kemudian potongan tambahan Rp5.000.",
+  "opsi": {
+   "A": "Pernyataan (1) saja cukup, tetapi (2) saja tidak cukup.",
+   "B": "Pernyataan (2) saja cukup, tetapi (1) saja tidak cukup.",
+   "C": "Kedua pernyataan bersama-sama cukup, tetapi masing-masing saja tidak cukup.",
+   "D": "Masing-masing pernyataan (1) maupun (2) saja cukup.",
+   "E": "Kedua pernyataan, sendiri-sendiri maupun bersama-sama, tidak cukup."
+  },
+  "kunci": "B",
+  "pembahasan": "Pernyataan (1) saja: P = 100.000 − 20.000 = Rp80.000. Nilai Q dan R belum diketahui, sehingga hubungan P < Q < R belum dapat dipastikan. Pernyataan (1) tidak cukup. Pernyataan (2) saja: Q = 100.000 − 10.000 = Rp90.000. R = 100.000 − 5.000 − 5.000 = Rp90.000. Diperoleh Q = R. Padahal, hubungan P < Q < R mengharuskan Q lebih kecil daripada R. Jadi, tanpa mengetahui nilai P, jawaban pertanyaannya sudah pasti tidak. Pernyataan (2) cukup untuk menjawab pertanyaan."
+ },
+ {
+  "id": "S14-052",
+  "paket": 14,
+  "no": 52,
+  "bagian": "TIU",
+  "soal": "Sebuah museum menjual tiket umum seharga Rp40.000 dan tiket pelajar seharga Rp25.000.\nP = pendapatan dari tiket umum\nQ = pendapatan dari tiket pelajar\nR = Rp6.000.000\nApakah P < Q < R?\n(1) Total tiket umum dan tiket pelajar yang terjual adalah 320 lembar.\n(2) Tiket pelajar terjual 80 lembar lebih banyak daripada tiket umum.",
+  "opsi": {
+   "A": "Pernyataan (1) saja cukup, tetapi (2) saja tidak cukup.",
+   "B": "Pernyataan (2) saja cukup, tetapi (1) saja tidak cukup.",
+   "C": "Kedua pernyataan bersama-sama cukup, tetapi masing-masing saja tidak cukup.",
+   "D": "Masing-masing pernyataan (1) maupun (2) saja cukup.",
+   "E": "Kedua pernyataan, sendiri-sendiri maupun bersama-sama, tidak cukup."
+  },
+  "kunci": "C",
+  "pembahasan": "Pernyataan (1) saja: Jumlah seluruh tiket diketahui, tetapi jumlah setiap jenis tiket belum diketahui. Pendapatan tiket umum bisa lebih besar atau lebih kecil daripada pendapatan tiket pelajar. Pernyataan (1) tidak cukup. Pernyataan (2) saja: Tiket pelajar memang lebih banyak, tetapi harga per tiketnya lebih murah. Karena jumlah tepat setiap jenis tiket belum diketahui, hubungan pendapatannya belum dapat dipastikan. Pernyataan (2) tidak cukup. Kedua pernyataan digabungkan: Jumlah tiket umum = (320 − 80)\n2 = 120 lembar. Jumlah tiket pelajar = 120 + 80 = 200 lembar. P = 120 × 40.000 = Rp4.800.000. Q = 200 × 25.000 = Rp5.000.000. R = Rp6.000.000. Diperoleh Rp4.800.000 < Rp5.000.000 < Rp6.000.000, sehingga jawaban pertanyaannya pasti ya."
+ },
+ {
+  "id": "S14-053",
+  "paket": 14,
+  "no": 53,
+  "bagian": "TIU",
+  "soal": "Sebuah panitia membutuhkan sedikitnya 46 suvenir. Dua jenis paket tersedia sebagaimana tabel berikut. Panitia wajib membeli kedua jenis paket. Kombinasi yang menghasilkan biaya pembelian paling rendah adalah ....\nJenis Paket | Isi per Paket | Harga per Paket\nPaket A | 8 suvenir | Rp104.000\nPaket B | 5 suvenir | Rp70.000",
+  "opsi": {
+   "A": "6 Paket A",
+   "B": "4 Paket A dan 3 Paket B",
+   "C": "2 Paket A dan 6 Paket B",
+   "D": "3 Paket A dan 5 Paket B",
+   "E": "1 Paket A dan 7 Paket B"
+  },
+  "kunci": "B",
+  "pembahasan": "Syarat: membeli kedua jenis paket (jumlah A dan B masing-masing minimal 1) dan memperoleh sedikitnya 46 suvenir. Dari tabel, A berisi 8 suvenir dengan harga Rp104.000; B berisi 5 suvenir dengan harga Rp70.000. Periksa setiap pilihan dengan menghitung total suvenir dan total biaya: A. 6A (tidak memenuhi syarat, karena wajib kombinasi 2 paket) B. 4A + 3B: 4×8 + 3×5 = 47 suvenir; biaya 4×104.000 + 3×70.000 = Rp626.000. C. 2A + 6B: 2×8 + 6×5 = 46 suvenir; biaya 2×104.000 + 6×70.000 = Rp628.000. D. 3A + 5B: 3×8 + 5×5 = 49 suvenir; biaya 3×104.000 + 5×70.000 = Rp662.000. E. 1A + 7B (tidak memenuhi jumlah yang diminta) biaya paling kecil adalah Rp626.000 pada opsi B."
+ },
+ {
+  "id": "S14-054",
+  "paket": 14,
+  "no": 54,
+  "bagian": "TIU",
+  "soal": "Sebanyak 40 orang akan mengikuti kunjungan wisata. Rombongan wajib menyewa kedua jenis kendaraan, dengan paling sedikit 1 mobil dan tidak lebih dari 2 minibus. Semua peserta harus mendapatkan tempat duduk.\nBerapakah biaya sewa minimum yang diperlukan agar seluruh peserta mendapatkan tempat duduk?\nJenis Kendaraan | Kapasitas | Biaya Sewa per Unit\nMobil | 10 orang | Rp200.000\nMinibus | 20 orang | Rp350.000",
+  "opsi": {
+   "A": "Rp600.000",
+   "B": "Rp700.000",
+   "C": "Rp750.000",
+   "D": "Rp900.000",
+   "E": "Rp1.000.000"
+  },
+  "kunci": "C",
+  "pembahasan": "Karena kedua jenis kendaraan wajib disewa, jumlah minibus yang mungkin adalah 1 atau 2 unit. 1 minibus + 2 mobil = 40 orang = 350.000 + 2(200.000) = 750.000 2 minibus + 1 mobil = 50 0rang = 2 (350.000) + 200.000 = 900.000"
+ },
+ {
+  "id": "S14-055",
+  "paket": 14,
+  "no": 55,
+  "bagian": "TIU",
+  "soal": "Perhatikan pola tiga kolom berikut. Nilai x adalah ....\n6 | 6 | x\n9 | 5 | 76\n7 | 13 | 36",
+  "opsi": {
+   "A": "21",
+   "B": "24",
+   "C": "27",
+   "D": "30",
+   "E": "33"
+  },
+  "kunci": "D",
+  "pembahasan": "Pola: kolom 3 = (kolom 1)² − kolom 2. Baris kedua 9²−5=76 Baris ketiga 7²−13=36 Baris pertama 6²−6=30"
+ },
+ {
+  "id": "S14-056",
+  "paket": 14,
+  "no": 56,
+  "bagian": "TIU",
+  "soal": "Perhatikan pola tiga kolom berikut. Nilai p adalah ....\n6 | 4 | 26\n8 | 3 | 29\n7 | 5 | p",
+  "opsi": {
+   "A": "33",
+   "B": "35",
+   "C": "37",
+   "D": "39",
+   "E": "42"
+  },
+  "kunci": "C",
+  "pembahasan": "Pola: kalikan kedua bilangan, kemudian tambahkan selisihnya. - Baris pertama: (6 × 4) + (6 − 4) = 24 + 2 = 26. - Baris kedua: (8 × 3) + (8 − 3) = 24 + 5 = 29. - Baris ketiga: p = (7 × 5) + (7 − 5) = 35 + 2 = 37."
+ },
+ {
+  "id": "S14-057",
+  "paket": 14,
+  "no": 57,
+  "bagian": "TIU",
+  "soal": "Tabel berikut memuat nilai pada suku-suku yang tidak berurutan. Nilai x adalah ....\nSuku ke- | Nilai\n4 | 16\n9 | 31\n15 | 49\n22 | 70\n39 | x",
+  "opsi": {
+   "A": "115",
+   "B": "118",
+   "C": "121",
+   "D": "124",
+   "E": "127"
+  },
+  "kunci": "C",
+  "pembahasan": "Beda nilai per satu suku: 31−16)/(9−4) = 15/5 = 3 Dari suku 22 ke 39 naik 17 suku, maka x = 70 + 17×3 = 121."
+ },
+ {
+  "id": "S14-058",
+  "paket": 14,
+  "no": 58,
+  "bagian": "TIU",
+  "soal": "Tabel menunjukkan barisan aritmetika. Nilai 107 terdapat pada suku ke- ....\nSuku ke- | Nilai\n1 | 11\n2 | 19\n3 | 27\n4 | 35",
+  "opsi": {
+   "A": "10",
+   "B": "11",
+   "C": "12",
+   "D": "13",
+   "E": "14"
+  },
+  "kunci": "D",
+  "pembahasan": "Beda = 8. Dari 11 (suku pertama) ke 107 selisih 96. 96/8 = 12 kali kenaikan Jadi posisi = 1+12 = 13"
+ },
+ {
+  "id": "S14-059",
+  "paket": 14,
+  "no": 59,
+  "bagian": "TIU",
+  "soal": "Perhatikan gambar berikut! Gambar yang tepat untuk mengisi tanda tanya (?) adalah…",
+  "opsi": {
+   "A": "Gambar A",
+   "B": "Gambar B",
+   "C": "Gambar C",
+   "D": "Gambar D",
+   "E": "Gambar E"
+  },
+  "kunci": "D",
+  "pembahasan": "Terdapat 2 bangun. Untuk bangun datar segi 6, setiap ujungnya dihubungkan (diagonal) Untuk bangun abtrak hanya pengurangan ketebalan bangun.",
+  "gambar": [
+   "/soal-img/1307fb63a3897d05c6f08a0c87df907c.png"
+  ]
+ },
+ {
+  "id": "S14-060",
+  "paket": 14,
+  "no": 60,
+  "bagian": "TIU",
+  "soal": "Perhatikan gambar berikut! Gambar yang tepat untuk mengisi tanda tanya (?) adalah…",
+  "opsi": {
+   "A": "Gambar A",
+   "B": "Gambar B",
+   "C": "Gambar C",
+   "D": "Gambar D",
+   "E": "Gambar E"
+  },
+  "kunci": "A",
+  "pembahasan": "Cukup jelas. Objek dicerminkan terhadap cermin vertical (tegak) dan terjadi inversi warna",
+  "gambar": [
+   "/soal-img/375e005e799a15886bd57b21e414fc06.png"
+  ]
+ },
+ {
+  "id": "S14-061",
+  "paket": 14,
+  "no": 61,
+  "bagian": "TIU",
+  "soal": "Perhatikan gambar berikut! Gambar yang tepat untuk mengisi tanda tanya (?) adalah…",
+  "opsi": {
+   "A": "Gambar A",
+   "B": "Gambar B",
+   "C": "Gambar C",
+   "D": "Gambar D",
+   "E": "Gambar E"
+  },
+  "kunci": "A",
+  "pembahasan": "Lingkaran hitam berotasi berlawanan arah jarum jam dengan melompati 1 segitiga; Lingkaran putih berotasi searah jarum jam dengan melompati 2 segitiga; Garis luar berotasi berlawanan arah jarum jam dengan melompati 2 segitiga.",
+  "gambar": [
+   "/soal-img/e00f2a335428cc908df92e0a8d77a7ea.png"
+  ]
+ },
+ {
+  "id": "S14-062",
+  "paket": 14,
+  "no": 62,
+  "bagian": "TIU",
+  "soal": "Perhatikan gambar berikut! Gambar yang tepat untuk mengisi tanda tanya (?) adalah…",
+  "opsi": {
+   "A": "Gambar A",
+   "B": "Gambar B",
+   "C": "Gambar C",
+   "D": "Gambar D",
+   "E": "Gambar E"
+  },
+  "kunci": "B",
+  "pembahasan": "Perhatikan gambar Lingkaran merah: objek dirotasi 90° berlawanan arah jarum jam dan terjadi inversi warna Lingkaran hitam: banyaknya sisi bada bangun berkurang 1 → 7, 6, 5, 4, 3 Lingkaran biru: banyaknya lubang: 3, 2, 2, 1, 1 Lingkaran kuning: banyaknya lubang: 3, 3, 2, 2, 1",
+  "gambar": [
+   "/soal-img/9ae1029f23a32a570397391b9f39bf36.png"
+  ],
+  "gambar_pembahasan": [
+   "/soal-img/495271af4ad69425c4bb67cbd1d1cc21.png"
+  ]
+ },
+ {
+  "id": "S14-063",
+  "paket": 14,
+  "no": 63,
+  "bagian": "TIU",
+  "soal": "Perhatikan gambar berikut! Gambar yang tepat untuk mengisi tanda tanya (?) adalah…",
+  "opsi": {
+   "A": "Gambar A",
+   "B": "Gambar B",
+   "C": "Gambar C",
+   "D": "Gambar D",
+   "E": "Gambar E"
+  },
+  "kunci": "D",
+  "pembahasan": "Penyelesaian bisa diselesaikan dari kiri ke kanan atau atas ke bawah. Perhatikan dari kiri ke kanan pada baris ketiga (paling bawah) Lingkaran merah: Putih+hitam, maka di kolom terakhir (paling kanan) hitam Lingkaran kuning: hitam+hitam, maka di kolom terakhir (paling kanan) putih Lingkaran biru: putih+putih, maka di kolom terakhir (paling kanan) putih Artinya jika berbeda warna maka berubah jadi hitam, jika sama maka berubah jadi putih.",
+  "gambar": [
+   "/soal-img/6ad7cf863a2cfd3111a333e406ba7434.png"
+  ],
+  "gambar_pembahasan": [
+   "/soal-img/04d6662e0f090b15695c394a7c2506c2.png"
+  ]
+ },
+ {
+  "id": "S14-064",
+  "paket": 14,
+  "no": 64,
+  "bagian": "TIU",
+  "soal": "Perhatikan gambar berikut! Gambar yang tepat untuk mengisi tanda tanya (?) adalah…",
+  "opsi": {
+   "A": "Gambar A",
+   "B": "Gambar B",
+   "C": "Gambar C",
+   "D": "Gambar D",
+   "E": "Gambar E"
+  },
+  "kunci": "C",
+  "pembahasan": "Perhatikan, setiap kotak gambar ada di masing-masing baris; Setiap objek yang ada di dalam kotak berputar berlawanan arah jarum jam Contoh: Baris 1 → baris 2 → baris 3 Maka, jawabannya ada di opsi C.",
+  "gambar": [
+   "/soal-img/5cb450591fc947154828c44637bf772a.png"
+  ],
+  "gambar_pembahasan": [
+   "/soal-img/1760af5d639ec2cb6586a8dbe8b2b52c.png"
+  ]
+ },
+ {
+  "id": "S14-065",
+  "paket": 14,
+  "no": 65,
+  "bagian": "TIU",
+  "soal": "Perhatikan gambar berikut! Gambar yang tepat untuk mengisi tanda tanya (?) adalah…",
+  "opsi": {
+   "A": "Gambar A",
+   "B": "Gambar B",
+   "C": "Gambar C",
+   "D": "Gambar D",
+   "E": "Gambar E"
+  },
+  "kunci": "D",
+  "pembahasan": "Objek dirotasi 90 derajat searah jarum jam",
+  "gambar": [
+   "/soal-img/c0c7b759089b614dfc84103ace7ea4b6.png"
+  ]
+ },
+ {
+  "id": "S14-066",
+  "paket": 14,
+  "no": 66,
+  "bagian": "TKP",
+  "soal": "Sebuah kantor pelayanan pertanahan menerbitkan hasil pemeriksaan administratif yang menyatakan bahwa suatu permohonan belum dapat diproses karena terdapat ketidaksesuaian dokumen kepemilikan. Pemohon merasa keputusan tersebut tidak adil karena telah memperoleh dukungan dari sejumlah tokoh masyarakat setempat. Dalam beberapa hari, kelompok warga mendatangi kantor pelayanan dan meminta agar keputusan segera diubah demi menghindari konflik sosial. Mereka berpendapat bahwa kepentingan masyarakat luas harus lebih diutamakan daripada persoalan administratif yang dianggap dapat diselesaikan belakangan. Kepala pelayanan, Bima, mengetahui bahwa pemeriksaan telah dilakukan berdasarkan dokumen tersedia. Sikap Bima adalah…",
+  "opsi": {
+   "A": "Mempertahankan keputusan karena hasil pemeriksaan telah dilakukan berdasarkan dokumen dan ketentuan yang berlaku.",
+   "B": "Membuka kembali pemeriksaan apabila pemohon menyampaikan bukti tambahan melalui mekanisme yang sah.",
+   "C": "Menunda pelaksanaan keputusan sampai situasi masyarakat kembali kondusif agar konflik tidak semakin meluas.",
+   "D": "Menjelaskan dasar keputusan kepada perwakilan masyarakat dan memastikan pemohon mengetahui mekanisme keberatan yang tersedia.",
+   "E": "Meminta dukungan pimpinan daerah agar keputusan dapat disesuaikan dengan aspirasi masyarakat setempat."
+  },
+  "kunci": "B",
+  "pembahasan": "Opsi B (5) paling tepat karena tetap membuka ruang koreksi apabila terdapat bukti baru yang sah, tanpa mengubah keputusan hanya karena tekanan sosial. Opsi D (4) menunjukkan komunikasi publik yang baik dengan menjelaskan dasar keputusan dan mekanisme keberatan, tetapi belum secara langsung memastikan bahwa kemungkinan bukti tambahan akan ditangani secara objektif. Opsi A (3) menjaga konsistensi keputusan berdasarkan pemeriksaan yang telah dilakukan, tetapi terlalu menutup kemungkinan adanya informasi baru yang dapat memengaruhi hasil penilaian.",
+  "poin": {
+   "A": 3,
+   "B": 5,
+   "C": 2,
+   "D": 4,
+   "E": 1
+  }
+ },
+ {
+  "id": "S14-067",
+  "paket": 14,
+  "no": 67,
+  "bagian": "TKP",
+  "soal": "Sebuah instansi pemerintah mengumumkan perubahan jadwal pelayanan melalui media sosial resmi, tetapi informasi tersebut ternyata berbeda dengan jadwal yang tercantum pada papan pengumuman kantor. Akibatnya, sejumlah masyarakat datang pada waktu yang tidak sesuai dan tidak dapat memperoleh pelayanan sebagaimana yang diharapkan. Ketika persoalan mulai ramai diperbincangkan, Sari, pegawai di instansi itu, menemukan bahwa perubahan jadwal sebenarnya telah disetujui, tetapi pembaruan informasi tidak dilakukan secara serentak pada seluruh saluran komunikasi. Sari menyadari bahwa masyarakat tetap dirugikan akibat ketidakkonsistenan informasi resmi. Tindakan paling tepat yang seharusnya dilakukan Sari adalah…",
+  "opsi": {
+   "A": "Memperbarui seluruh saluran informasi dan menyampaikan permohonan maaf kepada masyarakat yang terdampak ketidaksesuaian jadwal.",
+   "B": "Menjelaskan bahwa perubahan jadwal telah disetujui pimpinan sehingga masyarakat perlu mengikuti informasi terbaru.",
+   "C": "Meminta masyarakat memeriksa media sosial resmi sebelum datang agar tidak kembali mengalami kesalahan informasi.",
+   "D": "Mengevaluasi proses penyebaran informasi dan menetapkan mekanisme pembaruan serentak pada seluruh saluran komunikasi.",
+   "E": "Mengusulkan agar pengumuman perubahan jadwal hanya disampaikan melalui satu saluran resmi untuk menghindari perbedaan informasi."
+  },
+  "kunci": "A",
+  "pembahasan": "Opsi A (5) paling tepat karena segera memperbaiki informasi yang tidak konsisten sekaligus mengakui dampak yang telah dialami masyarakat. Opsi D (4) juga sangat baik karena menyelesaikan akar masalah melalui evaluasi dan perbaikan mekanisme komunikasi, tetapi belum memberikan pemulihan langsung kepada pemohon yang sudah dirugikan. Opsi C (3) berupaya mendorong masyarakat menggunakan sumber informasi resmi, tetapi terlalu membebankan tanggung jawab kepada pemohon atas ketidakkonsistenan informasi yang dibuat instansi.",
+  "poin": {
+   "A": 5,
+   "B": 1,
+   "C": 3,
+   "D": 4,
+   "E": 2
+  }
+ },
+ {
+  "id": "S14-068",
+  "paket": 14,
+  "no": 68,
+  "bagian": "TKP",
+  "soal": "Dalam sebuah kantor pelayanan pemerintah, sebagian besar masyarakat mengajukan keberatan terhadap permohonan seorang warga yang ingin memperoleh dokumen administrasi tertentu. Keberatan tersebut muncul karena warga yang bersangkutan memiliki konflik sosial dengan lingkungan tempat tinggalnya, meskipun dokumen yang dimohonkan tidak berkaitan langsung dengan persoalan tersebut. Sejumlah tokoh masyarakat mendatangi kantor pelayanan dan meminta agar permohonan ditolak demi menjaga hubungan sosial di lingkungan mereka. Setelah melakukan pemeriksaan, petugas menemukan bahwa seluruh persyaratan administrasi telah dipenuhi dan tidak terdapat dasar hukum untuk menolak permohonan. Sikap Maya sebagai kepala bagian adalah…",
+  "opsi": {
+   "A": "Menunda pelayanan sampai konflik sosial mereda agar keputusan instansi tidak memicu ketegangan masyarakat.",
+   "B": "Memproses permohonan berdasarkan persyaratan dan ketentuan yang berlaku tanpa menjadikan tekanan mayoritas sebagai dasar penolakan.",
+   "C": "Meminta pemohon menyelesaikan persoalan sosial terlebih dahulu sebelum memperoleh dokumen administrasi yang diminta.",
+   "D": "Menjelaskan kepada tokoh masyarakat bahwa pelayanan administratif tidak dapat dipengaruhi oleh konflik pribadi antarwarga.",
+   "E": "Meminta pertimbangan pimpinan instansi sebelum memutuskan permohonan karena terdapat tekanan dari masyarakat sekitar."
+  },
+  "kunci": "B",
+  "pembahasan": "Opsi B (5) paling tepat karena mendasarkan keputusan pada pemenuhan persyaratan dan ketentuan hukum, bukan tekanan kelompok mayoritas. Opsi D (4) juga tepat karena memberikan pemahaman kepada masyarakat mengenai batas antara pelayanan administratif dan konflik sosial, tetapi belum secara tegas memastikan permohonan tetap diproses. Opsi E (3) menunjukkan kehati-hatian dalam menghadapi situasi yang sensitif, tetapi persoalan tersebut sudah memiliki dasar penyelesaian yang jelas sehingga tidak perlu menggantungkan hak pemohon pada tekanan eksternal.",
+  "poin": {
+   "A": 2,
+   "B": 5,
+   "C": 1,
+   "D": 4,
+   "E": 3
+  }
+ },
+ {
+  "id": "S14-069",
+  "paket": 14,
+  "no": 69,
+  "bagian": "TKP",
+  "soal": "Kantor pelayanan pemerintah daerah harus tetap memberikan pelayanan kepada masyarakat setelah wilayahnya mengalami bencana banjir. Sebagian fasilitas kantor mengalami kerusakan, sementara anggaran operasional yang tersedia hanya cukup untuk mendukung sebagian kebutuhan pelayanan dalam beberapa minggu ke depan. Masyarakat membutuhkan berbagai dokumen, mulai dari penggantian identitas yang rusak hingga surat keterangan untuk mengakses bantuan pemulihan. Kepala unit, Andika, memperoleh arahan agar penggunaan anggaran dibatasi pada kegiatan yang dianggap paling penting bagi keberlangsungan organisasi. Maka Sikap Andika adalah…",
+  "opsi": {
+   "A": "Memprioritaskan pelayanan yang berkaitan langsung dengan pemulihan kebutuhan dasar masyarakat dan mengendalikan penggunaan anggaran berdasarkan urgensi.",
+   "B": "Mempertahankan seluruh jenis pelayanan dengan kapasitas terbatas agar tidak ada masyarakat yang kehilangan akses administratif.",
+   "C": "Menghentikan sementara pelayanan yang tidak berkaitan dengan bencana dan memusatkan seluruh sumber daya pada penanganan keadaan darurat.",
+   "D": "Mengusulkan tambahan anggaran kepada pimpinan sambil mempertahankan pelayanan berdasarkan kemampuan operasional yang tersedia.",
+   "E": "Mengutamakan masyarakat yang datang lebih dahulu agar keterbatasan sumber daya tidak menimbulkan perbedaan perlakuan."
+  },
+  "kunci": "A",
+  "pembahasan": "Opsi A (5) paling tepat karena menggunakan urgensi dan dampak terhadap kebutuhan masyarakat sebagai dasar pengalokasian sumber daya, sekaligus menjaga penggunaan anggaran tetap terkendali. Opsi C (4) menunjukkan keberanian menetapkan prioritas dalam situasi darurat, tetapi penghentian seluruh pelayanan yang tidak berkaitan langsung dengan bencana berpotensi mengabaikan kebutuhan administratif lain yang tetap mendesak. Opsi D (3) merupakan langkah yang baik karena mengupayakan tambahan sumber daya tanpa menghentikan pelayanan, tetapi belum menunjukkan strategi prioritas yang jelas selama keterbatasan anggaran masih berlangsung.",
+  "poin": {
+   "A": 5,
+   "B": 2,
+   "C": 4,
+   "D": 3,
+   "E": 1
+  }
+ },
+ {
+  "id": "S14-070",
+  "paket": 14,
+  "no": 70,
+  "bagian": "TKP",
+  "soal": "Kepala instansi mengusulkan kebijakan pemberian layanan prioritas kepada masyarakat yang bersedia mengikuti program promosi pemerintah daerah. Kebijakan tersebut dinilai dapat meningkatkan partisipasi masyarakat dan memperoleh dukungan dari sejumlah pejabat karena dianggap memberikan manfaat terhadap citra pemerintah. Namun, Laila menemukan bahwa sebagian masyarakat yang tidak mengikuti program tersebut justru memiliki kebutuhan pelayanan lebih mendesak. Ketika menyampaikan kekhawatiran, Laila mendapat tanggapan bahwa kebijakan tersebut bersifat sukarela dan tidak ada masyarakat yang dipaksa untuk mengikutinya. Pimpinan kemudian meminta seluruh unit segera menerapkan kebijakan. Sikap seharusnya dilakukan Laila adalah…",
+  "opsi": {
+   "A": "Melaksanakan kebijakan karena program telah memperoleh persetujuan pimpinan dan dapat meningkatkan partisipasi masyarakat.",
+   "B": "Menolak pelaksanaan kebijakan karena prioritas pelayanan tidak boleh dikaitkan dengan partisipasi dalam kegiatan promosi.",
+   "C": "Mengusulkan agar prioritas pelayanan ditentukan berdasarkan urgensi dan kebutuhan objektif, terpisah dari partisipasi program promosi.",
+   "D": "Menyampaikan keberatan kepada pimpinan dan meminta kebijakan tersebut ditinjau sebelum diterapkan kepada masyarakat.",
+   "E": "Menerapkan kebijakan secara terbatas sambil memantau apakah terdapat kelompok masyarakat yang merasa dirugikan."
+  },
+  "kunci": "C",
+  "pembahasan": "Opsi C (5) paling tepat karena menawarkan dasar prioritas yang objektif berdasarkan kebutuhan masyarakat, sekaligus memisahkan pelayanan publik dari kepentingan promosi organisasi. Opsi B (4) memiliki prinsip yang kuat dalam menolak pengaitan hak pelayanan dengan partisipasi promosi, tetapi belum menawarkan mekanisme alternatif untuk menentukan prioritas yang adil. Opsi D (3) menunjukkan keberanian menyampaikan persoalan dan meminta evaluasi kebijakan, tetapi masih berhenti pada keberatan tanpa merumuskan perbaikan yang dapat diterapkan.",
+  "poin": {
+   "A": 1,
+   "B": 4,
+   "C": 5,
+   "D": 3,
+   "E": 2
+  }
+ },
+ {
+  "id": "S14-071",
+  "paket": 14,
+  "no": 71,
+  "bagian": "TKP",
+  "soal": "Dalam proses evaluasi pelayanan sebuah instansi, ditemukan bahwa laporan kinerja tahunan menunjukkan seluruh target penyelesaian permohonan telah tercapai. Namun, seorang pegawai bernama Nanda menemukan bahwa sebagian permohonan yang belum selesai tetap dicatat sebagai layanan tuntas karena adanya kesepakatan internal untuk menggunakan tanggal penerbitan sementara sebagai dasar penghitungan capaian. Praktik tersebut telah berlangsung beberapa periode dan diketahui oleh beberapa pejabat di lingkungan instansi. Pimpinan berpendapat bahwa pencapaian target tetap mencerminkan kinerja organisasi karena sebagian besar permohonan memang telah diproses. Sikap Nanda adalah…",
+  "opsi": {
+   "A": "Mempertahankan laporan yang ada karena pencapaian target organisasi tetap menunjukkan keberhasilan sebagian besar pelayanan.",
+   "B": "Menyampaikan temuan secara internal dan meminta pimpinan memperbaiki pencatatan sebelum laporan digunakan sebagai dasar evaluasi.",
+   "C": "Mengumpulkan bukti pendukung dan menyampaikan ketidaksesuaian melalui mekanisme pengawasan yang berwenang.",
+   "D": "Mengusulkan perubahan indikator kinerja agar permohonan yang telah diproses sebagian tetap dapat diperhitungkan secara proporsional.",
+   "E": "Menyampaikan persoalan kepada rekan kerja agar diperoleh kesepakatan mengenai langkah yang paling aman bagi organisasi."
+  },
+  "kunci": "C",
+  "pembahasan": "Opsi C (5) paling tepat karena mengutamakan integritas pelaporan melalui pengumpulan bukti dan penggunaan mekanisme pengawasan yang berwenang. Tindakan tersebut melindungi kepentingan publik sekaligus memastikan dugaan penyimpangan ditangani secara objektif dan dapat dipertanggungjawabkan. Opsi B (4) menunjukkan upaya koreksi internal yang konstruktif, tetapi efektivitasnya masih bergantung pada kesediaan pimpinan memperbaiki laporan dan belum memberikan jalur penanganan apabila penyimpangan tetap dipertahankan. Opsi D (3) memiliki orientasi perbaikan indikator kinerja, tetapi perubahan indikator tidak boleh digunakan untuk membenarkan pencatatan yang tidak menggambarkan kondisi sebenarnya.",
+  "poin": {
+   "A": 1,
+   "B": 4,
+   "C": 5,
+   "D": 3,
+   "E": 2
+  }
+ },
+ {
+  "id": "S14-072",
+  "paket": 14,
+  "no": 72,
+  "bagian": "TKP",
+  "soal": "Ardi menerima telepon dari warga yang sedang berada di luar kota dan membutuhkan surat keterangan administrasi untuk menyelesaikan proses pendaftaran pendidikan anaknya pada hari berikutnya. Warga tersebut meminta Ardi mengirimkan dokumen melalui akun pesan pribadi karena tidak memungkinkan datang langsung ke kantor. Ardi mengetahui bahwa dokumen tersebut dapat disiapkan melalui aplikasi internal yang dapat diakses dari perangkat pribadinya. Namun, pengiriman dokumen melalui jalur pribadi berpotensi melewati tahapan verifikasi dan pencatatan yang diwajibkan dalam standar pelayanan. Tindakan yang paling tepat adalah ....",
+  "opsi": {
+   "A": "Membantu mengirimkan dokumen melalui akun pribadi karena kebutuhan warga bersifat mendesak dan informasi yang diminta termasuk administrasi sederhana.",
+   "B": "Meminta warga mengajukan kembali permohonan pada hari kerja berikutnya agar seluruh tahapan pelayanan dapat dilaksanakan sesuai prosedur yang berlaku.",
+   "C": "Menjelaskan keterbatasan pelayanan melalui jalur pribadi dan mengarahkan warga menggunakan kanal resmi atau prosedur pelayanan alternatif yang mengakomodasi kebutuhannya.",
+   "D": "Menyiapkan dokumen dahulu melalui aplikasi internal dan menyelesaikan pencatatan administrasi setelah warga mengonfirmasi bahwa dokumen telah diterima.",
+   "E": "Berkonsultasi dengan atasan untuk memperoleh persetujuan pengiriman dokumen melalui jalur alternatif agar kebutuhan warga dipenuhi tanpa menimbulkan persoalan administratif."
+  },
+  "kunci": "C",
+  "pembahasan": "C (5) paling tepat karena mengutamakan responsivitas pelayanan tanpa mengabaikan ketentuan administrasi dan akuntabilitas. Petugas tetap memberikan solusi dengan mengarahkan masyarakat pada kanal resmi atau mekanisme alternatif yang sah. E (4) menunjukkan kehati-hatian dan inisiatif mencari solusi melalui koordinasi dengan atasan, tetapi belum tentu diperlukan apabila mekanisme pelayanan alternatif sudah tersedia. D (3) berusaha mempercepat pelayanan, tapi menunda pencatatan administrasi dapat menimbulkan ketidaksesuaian prosedur.",
+  "poin": {
+   "A": 1,
+   "B": 2,
+   "C": 5,
+   "D": 3,
+   "E": 4
+  }
+ },
+ {
+  "id": "S14-073",
+  "paket": 14,
+  "no": 73,
+  "bagian": "TKP",
+  "soal": "Dalam pelaksanaan pelayanan administrasi kependudukan, seorang petugas bernama Sinta mendapati seorang lansia penyandang disabilitas datang bersama anaknya untuk mengurus perubahan data kependudukan. Lansia tersebut kesulitan memahami penjelasan petugas dan tidak mampu berdiri terlalu lama saat mengantre. Pada saat yang sama, ruang pelayanan sedang ramai dan beberapa pemohon lain telah menunggu cukup lama. Salah seorang rekan menyarankan agar lansia tersebut tetap mengikuti antrean reguler untuk menghindari anggapan bahwa petugas memberikan perlakuan istimewa. Sikap Sinta yang paling tepat untuk memahami kebutuhan lansia tersebut adalah ....",
+  "opsi": {
+   "A": "Meminta keluarga mendampingi lansia tersebut selama mengikuti antrean reguler agar proses pelayanan tetap berjalan tertib dan tidak menimbulkan kecemburuan pemohon lainnya.",
+   "B": "Memprioritaskan pelayanan lansia tersebut dengan memberikan pendampingan dan fasilitas khusus sesuai kebutuhan, tanpa mengabaikan hak pemohon lain berdasarkan ketentuan pelayanan.",
+   "C": "Meminta lansia tersebut datang kembali pada waktu yang lebih sepi agar petugas dapat memberikan pendampingan secara optimal tanpa mengganggu antrean masyarakat lainnya.",
+   "D": "Mengusulkan kepada koordinator pelayanan agar lansia tersebut diberikan nomor antrean khusus setelah seluruh pemohon reguler yang sudah hadir memperoleh pelayanan.",
+   "E": "Menjelaskan prosedur pelayanan kepada keluarga lansia dan meminta mereka membantu melengkapi seluruh persyaratan agar waktu pelayanan dapat berlangsung lebih singkat."
+  },
+  "kunci": "B",
+  "pembahasan": "B (5) paling tepat karena mencerminkan prinsip pelayanan publik yang inklusif, berkeadilan, dan responsif terhadap kebutuhan kelompok rentan. Kesetaraan bukan berarti memberikan perlakuan yang selalu sama, melainkan menyediakan kemudahan yang proporsional agar setiap masyarakat memiliki kesempatan memperoleh pelayanan secara layak. D (4) menunjukkan kepedulian terhadap kelompok rentan dan upaya koordinasi, tetapi penempatan setelah seluruh antrean reguler selesai belum tentu mengakomodasi kebutuhan khusus lansia tersebut. A (3) tetap menjaga ketertiban antrean dan melibatkan keluarga, tetapi belum memberikan penyesuaian fasilitas maupun pendampingan yang memadai.",
+  "poin": {
+   "A": 3,
+   "B": 5,
+   "C": 1,
+   "D": 4,
+   "E": 2
+  }
+ },
+ {
+  "id": "S14-074",
+  "paket": 14,
+  "no": 74,
+  "bagian": "TKP",
+  "soal": "Sebuah perusahaan logistik menerima laporan dari kantor cabang bahwa pengiriman ke wilayah pegunungan telah selesai sesuai jadwal. Namun, petugas lapangan menemukan beberapa barang masih tertahan karena akses jalan mengalami kerusakan. Informasi dari cabang dan lapangan tersebut kemudian digunakan oleh bagian layanan pelanggan untuk memberikan jawaban yang berbeda kepada konsumen. Sebagai penghubung antara kantor pusat dan cabang, Deni perlu mencegah perbedaan informasi semakin meluas. Langkah Deni yang paling tepat adalah…",
+  "opsi": {
+   "A": "Meminta kantor cabang memperbarui laporan berdasarkan kondisi terbaru agar informasi yang disampaikan kepada pusat tidak lagi berbeda.",
+   "B": "Menginstruksikan bagian layanan pelanggan menggunakan laporan kantor pusat sampai terdapat pembaruan resmi dari cabang.",
+   "C": "Menghubungi petugas lapangan dan kantor cabang untuk mencocokkan waktu serta sumber informasi sebelum menyampaikan pembaruan kepada unit terkait.",
+   "D": "Menyampaikan kondisi terbaru kepada layanan pelanggan dan meminta mereka menjelaskan kemungkinan perubahan jadwal kepada konsumen.",
+   "E": "Menetapkan satu saluran pembaruan informasi yang digunakan cabang dan petugas lapangan agar perubahan kondisi segera diketahui unit terkait."
+  },
+  "kunci": "C",
+  "pembahasan": "Opsi C (5) paling tepat karena memverifikasi perbedaan informasi dari sumber yang terlibat sebelum menyebarkan pembaruan, sehingga keputusan berikutnya didasarkan pada kondisi yang telah dikonfirmasi. Opsi E (4) juga kuat karena membangun saluran informasi yang lebih terintegrasi untuk mencegah pengulangan masalah, tetapi belum secara langsung menyelesaikan perbedaan data yang sedang terjadi. Opsi A (3) mendorong pembaruan laporan resmi dari cabang, tetapi belum memastikan apakah laporan tersebut sudah sesuai dengan temuan petugas lapangan.",
+  "poin": {
+   "A": 3,
+   "B": 1,
+   "C": 5,
+   "D": 2,
+   "E": 4
+  }
+ },
+ {
+  "id": "S14-075",
+  "paket": 14,
+  "no": 75,
+  "bagian": "TKP",
+  "soal": "Sebuah organisasi lingkungan bekerja sama dengan perusahaan pengelola kawasan wisata untuk menjalankan program pengurangan sampah plastik. Setelah tiga bulan, hasil pemantauan menunjukkan bahwa sebagian besar gerai masih menggunakan kemasan sekali pakai. Perusahaan menilai hasil tersebut belum dapat dijadikan dasar evaluasi karena perubahan perilaku pengunjung membutuhkan waktu lebih lama. Sebagai koordinator program, Laras ingin mempertahankan kemitraan sekaligus memastikan kegiatan tidak hanya berjalan secara administratif. Pihak perusahaan bersedia namun meminta agar evaluasi ditunda sampai periode berikutnya. Sikap Laras yang tepat adalah…",
+  "opsi": {
+   "A": "Menyetujui penundaan evaluasi dan meminta perusahaan tetap menjalankan kegiatan sesuai rencana awal.",
+   "B": "Menyampaikan hasil pemantauan kepada pimpinan perusahaan dan meminta komitmen untuk memperbaiki pelaksanaan program.",
+   "C": "Mengusulkan penghentian sementara kegiatan sampai perusahaan menunjukkan keseriusan dalam mengurangi penggunaan plastik.",
+   "D": "Membahas indikator pemantauan bersama perusahaan agar evaluasi dapat mempertimbangkan proses perubahan perilaku dan hasil yang telah dicapai.",
+   "E": "Menyepakati evaluasi terbatas terhadap pelaksanaan saat ini sambil memberi waktu tambahan bagi perusahaan untuk mencapai target program."
+  },
+  "kunci": "E",
+  "pembahasan": "Opsi E (5) paling tepat karena tetap melakukan evaluasi atas pelaksanaan yang sudah berlangsung sekaligus memberi ruang waktu bagi mitra untuk memperbaiki hasil, sehingga akuntabilitas dan keberlanjutan kemitraan tetap terjaga. Opsi D (4) juga kuat karena memperbaiki indikator agar sesuai dengan proses perubahan perilaku, tetapi belum secara tegas memastikan bahwa pelaksanaan saat ini tetap dievaluasi. Opsi B (3) mendorong komitmen perbaikan dari pimpinan perusahaan, tetapi pendekatan tersebut belum membangun kesepakatan evaluasi yang dapat diterima kedua pihak.",
+  "poin": {
+   "A": 1,
+   "B": 3,
+   "C": 2,
+   "D": 4,
+   "E": 5
+  }
+ },
+ {
+  "id": "S14-076",
+  "paket": 14,
+  "no": 76,
+  "bagian": "TKP",
+  "soal": "Dalam proyek penataan kawasan sungai, tim perencana mengusulkan pembangunan jalur inspeksi di sepanjang bantaran untuk memudahkan pemeliharaan. Sebagian warga menolak karena jalur tersebut akan melewati area yang selama ini digunakan untuk kegiatan ekonomi kecil. Seorang insinyur dalam tim menganggap keberatan warga tidak berkaitan dengan aspek teknis dan meminta pekerjaan tetap dilanjutkan. Sebagai penghubung antara tim perencana dan masyarakat, Rendi mengetahui bahwa jalur inspeksi memang dibutuhkan untuk pemeliharaan sungai. Namun, ia juga melihat bahwa penolakan warga dapat menghambat pelaksanaan proyek. Sikap Rendi adalah…",
+  "opsi": {
+   "A": "Menjelaskan manfaat jalur inspeksi kepada warga dan meminta mereka mendukung rancangan yang telah disusun oleh tim teknis.",
+   "B": "Mengundang perwakilan warga dan tenaga ahli untuk membahas kemungkinan penyesuaian jalur tanpa menghilangkan fungsi pemeliharaan.",
+   "C": "Meminta tim teknis menyiapkan alternatif jalur yang tidak melewati area kegiatan ekonomi warga.",
+   "D": "Menyampaikan keberatan warga kepada pimpinan proyek agar keputusan mengenai rancangan dapat ditinjau kembali.",
+   "E": "Mendata aktivitas warga di lokasi tersebut dan menggunakannya sebagai bahan pertimbangan dalam pembahasan rancangan."
+  },
+  "kunci": "B",
+  "pembahasan": "Opsi B (5) paling tepat karena mempertemukan kebutuhan teknis dan kepentingan masyarakat dalam pembahasan yang sama, sehingga alternatif penyesuaian dapat diuji tanpa menghilangkan fungsi jalur inspeksi. Opsi E (4) juga kuat karena menghadirkan informasi sosial yang relevan sebagai dasar peninjauan rancangan, tetapi belum secara langsung mempertemukan warga dan tenaga ahli untuk menyepakati solusi. Opsi C (3) menawarkan penyesuaian teknis yang konkret, tetapi menetapkan alternatif sebelum kebutuhan dan keterbatasan kedua pihak dibahas bersama.",
+  "poin": {
+   "A": 1,
+   "B": 5,
+   "C": 3,
+   "D": 2,
+   "E": 4
+  }
+ },
+ {
+  "id": "S14-077",
+  "paket": 14,
+  "no": 77,
+  "bagian": "TKP",
+  "soal": "Sebuah tim pengembangan produk sedang menyiapkan rancangan layanan baru yang belum diumumkan kepada publik. Dalam pertemuan dengan calon mitra, salah satu anggota tanpa sengaja menyampaikan beberapa rincian strategi yang masih bersifat internal. Setelah pertemuan, ketua tim mengetahui bahwa mitra tersebut mulai menggunakan informasi itu dalam materi promosi awal. Sebagai anggota yang ikut hadir, Vina menyadari bahwa informasi tersebut dapat memengaruhi posisi tawar tim dalam negosiasi. Sikap Vina yang paling tepat adalah…",
+  "opsi": {
+   "A": "Mengingatkan anggota tersebut agar lebih berhati-hati dan meminta mitra tidak menggunakan informasi sebelum ada persetujuan resmi.",
+   "B": "Menyampaikan kejadian tersebut kepada ketua tim agar dapat ditentukan langkah perlindungan informasi yang perlu dilakukan.",
+   "C": "Menghubungi mitra untuk mengklarifikasi penggunaan informasi dan meminta penyesuaian materi promosi yang telah dibuat.",
+   "D": "Membahas kejadian dengan anggota yang bersangkutan dan menyusun bersama batas informasi yang boleh disampaikan dalam pertemuan eksternal.",
+   "E": "Mengusulkan evaluasi pengelolaan informasi internal dan menyepakati prosedur komunikasi sebelum tim bertemu dengan mitra."
+  },
+  "kunci": "C",
+  "pembahasan": "Opsi C (5) paling tepat karena menangani dampak yang sudah terjadi dengan mengklarifikasi penggunaan informasi kepada mitra dan meminta penyesuaian materi promosi. Opsi B (4) juga kuat karena melibatkan ketua tim untuk menentukan perlindungan informasi, tetapi belum secara langsung menghentikan penggunaan informasi yang sudah terlanjur dimanfaatkan. Opsi D (3) menyelesaikan aspek perilaku anggota dan memperjelas batas komunikasi, tetapi belum menangani dampak eksternal yang sudah muncul.",
+  "poin": {
+   "A": 1,
+   "B": 4,
+   "C": 5,
+   "D": 3,
+   "E": 2
+  }
+ },
+ {
+  "id": "S14-078",
+  "paket": 14,
+  "no": 78,
+  "bagian": "TKP",
+  "soal": "Konsultan pengawas proyek menerima undangan makan malam dari kontraktor yang sedang mengerjakan proyek yang diawasi timnya. Dalam pertemuan tersebut, kontraktor menyampaikan bahwa beberapa pekerjaan mengalami keterlambatan dan berharap tim pengawas dapat memberikan kelonggaran waktu pemeriksaan. Salah satu anggota tim menilai undangan tersebut merupakan bagian dari hubungan profesional yang wajar. Sebagai ketua tim, Bagus perlu menjaga komunikasi dengan kontraktor tanpa mengaburkan batas tanggung jawab pengawasan. Sikap Bagus yang paling tepat adalah…",
+  "opsi": {
+   "A": "Menolak undangan tersebut dan meminta seluruh komunikasi terkait keterlambatan dilakukan melalui forum resmi proyek.",
+   "B": "Menghadiri pertemuan dengan tetap membatasi pembahasan pada hubungan umum dan tidak membicarakan keputusan pengawasan.",
+   "C": "Menjelaskan bahwa keterlambatan harus disampaikan melalui mekanisme proyek agar dapat dinilai berdasarkan ketentuan yang berlaku.",
+   "D": "Mengajak kontraktor membahas keterlambatan dalam rapat resmi dengan melibatkan pihak terkait dan mencatat hasil pembahasannya.",
+   "E": "Menyampaikan kepada anggota tim bahwa hubungan dengan kontraktor tetap perlu dijaga, tetapi setiap keputusan pengawasan harus didasarkan pada bukti dan prosedur."
+  },
+  "kunci": "D",
+  "pembahasan": "Opsi D (5) tepat karena tetap membuka komunikasi dengan kontraktor melalui forum yang transparan, melibatkan pihak terkait, dan menghasilkan catatan pembahasan yang dapat dipertanggungjawabkan. Opsi C (4) juga kuat karena memastikan keterlambatan dinilai melalui mekanisme resmi, tetapi belum secara konkret menyediakan ruang pembahasan bersama untuk mencari penyelesaian. Opsi E (3) menegaskan batas profesional dan pentingnya objektivitas, tetapi masih berupa arahan internal yang belum menyelesaikan persoalan keterlambatan dengan kontraktor.",
+  "poin": {
+   "A": 2,
+   "B": 1,
+   "C": 4,
+   "D": 5,
+   "E": 3
+  }
+ },
+ {
+  "id": "S14-079",
+  "paket": 14,
+  "no": 79,
+  "bagian": "TKP",
+  "soal": "Sebuah universitas bekerja sama dengan lembaga riset untuk melakukan survei sosial di wilayah pesisir. Peneliti utama dari lembaga mitra yang selama ini memahami desain survei tiba-tiba digantikan oleh personel baru karena mendapat penugasan lain. Personel pengganti memiliki kompetensi yang memadai, tetapi belum memahami beberapa keputusan metodologis yang telah disepakati sebelumnya. Tim universitas khawatir pergantian tersebut akan menyebabkan pengulangan pekerjaan dan perubahan hasil survei. Sebagai koordinator penelitian, Della perlu menjaga kesinambungan kerja sama tanpa meragukan kemampuan personel pengganti. Langkah Della yang tepat adalah…",
+  "opsi": {
+   "A": "Meminta lembaga mitra menyediakan personel pengganti yang telah memahami seluruh keputusan metodologis sebelumnya.",
+   "B": "Memberikan dokumen dan penjelasan metodologis kepada personel baru agar ia dapat segera melanjutkan pekerjaan.",
+   "C": "Meninjau kembali pembagian tugas bersama personel pengganti untuk memastikan tidak ada pekerjaan yang terlewat akibat pergantian.",
+   "D": "Mengadakan serah terima teknis antara personel lama dan pengganti agar seluruh keputusan penting dapat diteruskan secara utuh.",
+   "E": "Menyusun pertemuan penyelarasan dengan personel baru untuk meninjau keputusan metodologis, pembagian tugas, dan tahapan pekerjaan yang sedang berjalan."
+  },
+  "kunci": "E",
+  "pembahasan": "Opsi E (5) paling tepat karena melakukan penyelarasan secara menyeluruh dengan personel baru, mencakup keputusan metodologis, tanggung jawab, dan tahapan pekerjaan agar kesinambungan program terjaga. Opsi D (4) juga kuat karena serah terima teknis dapat mempertahankan pengetahuan dari personel lama, tetapi belum tentu mencakup penyesuaian koordinasi dan pembagian tugas setelah pergantian. Opsi C (3) memastikan tidak ada pekerjaan yang terlewat, tetapi lebih berfokus pada pembagian tugas daripada pemahaman terhadap dasar metodologis.",
+  "poin": {
+   "A": 1,
+   "B": 2,
+   "C": 3,
+   "D": 4,
+   "E": 5
+  }
+ },
+ {
+  "id": "S14-080",
+  "paket": 14,
+  "no": 80,
+  "bagian": "TKP",
+  "soal": "Sebuah komunitas nelayan bekerja sama dengan perusahaan pariwisata untuk mengembangkan paket wisata berbasis aktivitas melaut. Setelah program mulai berjalan, perusahaan meminta seluruh jadwal perjalanan diubah agar sesuai dengan waktu kedatangan wisatawan dari luar daerah. Perubahan tersebut berpotensi mengganggu jadwal melaut nelayan yang menjadi bagian utama kegiatan. Perusahaan berpendapat bahwa penyesuaian diperlukan agar produk wisata lebih mudah dipasarkan. Sebagai ketua komunitas, Hasan memahami pentingnya keberlanjutan kerja sama dan pendapatan tambahan bagi anggota. Sikap Hasan yang paling tepat adalah…",
+  "opsi": {
+   "A": "Menolak perubahan jadwal karena kegiatan wisata harus mengikuti kebiasaan dan waktu kerja nelayan setempat.",
+   "B": "Menawarkan beberapa pilihan jadwal yang memungkinkan wisatawan tetap mengikuti kegiatan tanpa mengganggu seluruh aktivitas melaut.",
+   "C": "Mengajak perusahaan dan perwakilan nelayan mengevaluasi dampak perubahan jadwal sebelum menentukan pola kegiatan yang baru.",
+   "D": "Meminta perusahaan menyesuaikan jadwal wisata dengan waktu luang nelayan agar kegiatan utama masyarakat tetap berjalan.",
+   "E": "Menyepakati jadwal alternatif bersama perusahaan dengan menetapkan batas waktu kegiatan yang tidak boleh mengganggu aktivitas melaut."
+  },
+  "kunci": "C",
+  "pembahasan": "Opsi C (5) paling tepat karena mengajak kedua pihak mengevaluasi dampak perubahan sebelum menentukan pola baru, sehingga keputusan mempertimbangkan kepentingan ekonomi perusahaan dan keberlanjutan aktivitas nelayan. Opsi E (4) juga kuat karena menghasilkan kesepakatan jadwal dengan batas yang melindungi kegiatan melaut, tetapi belum secara eksplisit mengawali keputusan dengan evaluasi dampak bersama.",
+  "poin": {
+   "A": 1,
+   "B": 3,
+   "C": 5,
+   "D": 2,
+   "E": 4
+  }
+ },
+ {
+  "id": "S14-081",
+  "paket": 14,
+  "no": 81,
+  "bagian": "TKP",
+  "soal": "Seorang auditor internal menemukan bahwa angka realisasi anggaran dalam laporan yang telah diserahkan kepada pimpinan ternyata tidak sesuai dengan dokumen transaksi. Kesalahan tersebut berasal dari kekeliruan pengelompokan akun yang dilakukan olehnya saat proses rekapitulasi. Seorang rekan menyarankan agar koreksi dilakukan pada laporan periode berikutnya karena selisihnya relatif kecil. Namun, laporan tersebut sudah digunakan sebagai bahan pembahasan dalam rapat evaluasi. Auditor tersebut menyadari bahwa koreksi dapat menimbulkan pertanyaan mengenai ketelitian pekerjaannya. Tindakan yang paling tepat adalah…",
+  "opsi": {
+   "A": "Memperbaiki angka pada laporan periode berikutnya dan memastikan pengelompokan akun lebih teliti agar kesalahan tidak terulang.",
+   "B": "Menyampaikan kekeliruan kepada atasan dan mengusulkan koreksi pada laporan yang telah diserahkan sebelum digunakan lebih lanjut.",
+   "C": "Memeriksa kembali seluruh pengelompokan akun untuk memastikan apakah kesalahan serupa juga terjadi pada bagian laporan lainnya.",
+   "D": "Melaporkan kesalahan secara terbuka, memperbaiki laporan, dan menjelaskan dampaknya terhadap hasil evaluasi yang telah dilakukan.",
+   "E": "Berkonsultasi dengan ketua tim audit mengenai prosedur koreksi yang tepat agar perubahan laporan tetap sesuai mekanisme pengawasan."
+  },
+  "kunci": "D",
+  "pembahasan": "Opsi D (5) paling tepat karena mengakui kesalahan, memperbaiki laporan, dan menjelaskan dampaknya terhadap evaluasi yang sudah berlangsung, sehingga akuntabilitas tidak hanya berhenti pada koreksi angka. Opsi B (4) juga kuat karena segera menyampaikan kesalahan dan mengusulkan perbaikan sebelum laporan digunakan lebih lanjut, tetapi belum secara eksplisit menangani dampak terhadap pembahasan yang sudah dilakukan. Opsi A (3) menunjukkan keinginan memperbaiki ketelitian, tetapi menunda koreksi pada laporan berikutnya dapat mempertahankan informasi yang keliru dalam dokumen resmi.",
+  "poin": {
+   "A": 3,
+   "B": 4,
+   "C": 1,
+   "D": 5,
+   "E": 2
+  }
+ },
+ {
+  "id": "S14-082",
+  "paket": 14,
+  "no": 82,
+  "bagian": "TKP",
+  "soal": "Seorang staf informasi rumah sakit diminta oleh kepala unit pelayanan untuk membuka riwayat medis seorang pasien yang bukan menjadi tanggung jawab unitnya. Kepala unit menyampaikan bahwa informasi tersebut dibutuhkan untuk membantu menjawab pertanyaan keluarga pasien yang sedang mengajukan keluhan. Staf tersebut mengetahui bahwa kepala unit memiliki jabatan lebih tinggi dan selama ini sering membantunya dalam pekerjaan. Namun, akses terhadap data medis dibatasi berdasarkan kewenangan dan kebutuhan pelayanan. Ia tidak ingin dianggap menghambat penyelesaian keluhan, tetapi juga tidak ingin menyalahgunakan akses sistem. Sikap yang tepat adalah…",
+  "opsi": {
+   "A": "Membuka informasi yang diminta dan menyampaikan hanya bagian yang berkaitan dengan keluhan keluarga pasien.",
+   "B": "Menolak permintaan tersebut dan menjelaskan bahwa data medis hanya dapat diakses oleh petugas yang memiliki kewenangan.",
+   "C": "Meminta kepala unit mengajukan permohonan resmi agar akses informasi dapat diberikan sesuai prosedur rumah sakit.",
+   "D": "Mengarahkan kepala unit kepada petugas rekam medis yang berwenang untuk memperoleh informasi melalui mekanisme pelayanan yang berlaku.",
+   "E": "Memeriksa dasar kebutuhan informasi dan mengarahkan permintaan kepada pihak yang berwenang sebelum akses diberikan."
+  },
+  "kunci": "E",
+  "pembahasan": "Opsi E (5) paling tepat karena tidak langsung memenuhi ataupun menolak permintaan, tetapi memastikan dasar kebutuhan informasi dan mengarahkan proses kepada pihak yang memiliki kewenangan. Opsi C (4) juga kuat karena menggunakan permohonan resmi sebagai mekanisme pengendalian akses, tetapi belum memastikan apakah permintaan tersebut memang memiliki dasar kebutuhan yang sah. Opsi D (3) mengarahkan kepala unit kepada petugas yang berwenang, tetapi belum secara aktif memeriksa kebutuhan dan jalur pemenuhan permintaan tersebut.",
+  "poin": {
+   "A": 1,
+   "B": 2,
+   "C": 4,
+   "D": 3,
+   "E": 5
+  }
+ },
+ {
+  "id": "S14-083",
+  "paket": 14,
+  "no": 83,
+  "bagian": "TKP",
+  "soal": "Seorang peneliti hidrologi sedang menyelesaikan laporan analisis banjir untuk pemerintah daerah. Ketika memeriksa kembali data curah hujan, ia menemukan beberapa nilai yang berbeda jauh dari pola pengamatan sebelumnya. Ketua tim meminta laporan segera diserahkan karena hasilnya akan digunakan dalam rapat penentuan prioritas penanganan banjir. Rekannya berpendapat bahwa nilai tersebut dapat dipertahankan karena berasal dari alat pengamatan resmi. Peneliti tersebut memahami bahwa penundaan laporan dapat memengaruhi jadwal pengambilan keputusan. Namun, ia juga menyadari bahwa kesalahan data dapat menghasilkan rekomendasi yang tidak tepat. Maka sebaiknya ia…",
+  "opsi": {
+   "A": "Memeriksa sumber dan konsistensi data yang menyimpang, kemudian menjelaskan keterbatasannya dalam laporan sebelum rekomendasi digunakan.",
+   "B": "Mempertahankan seluruh data pengamatan resmi dan memberikan catatan bahwa terdapat beberapa nilai yang berbeda dari pola sebelumnya.",
+   "C": "Mengganti nilai yang menyimpang dengan nilai rata-rata periode pengamatan agar analisis tetap dapat diselesaikan sesuai jadwal.",
+   "D": "Melakukan pemeriksaan silang dengan sumber pengamatan lain dan menyampaikan bagian analisis yang masih memerlukan verifikasi.",
+   "E": "Menyerahkan laporan sesuai jadwal dan meminta tim melakukan pemeriksaan tambahan setelah rapat penentuan prioritas selesai."
+  },
+  "kunci": "A",
+  "pembahasan": "Opsi A (5) paling tepat karena memeriksa sumber dan konsistensi data sekaligus menyampaikan keterbatasan secara transparan sebelum rekomendasi digunakan, sehingga ketepatan analisis dan tanggung jawab terhadap pengguna laporan tetap terjaga. Opsi D (4) juga kuat karena melakukan pemeriksaan silang dan mengungkap bagian yang belum terverifikasi, tetapi belum secara eksplisit memastikan bagaimana hasil pemeriksaan tersebut memengaruhi penyajian dan interpretasi data dalam laporan. Opsi C (3) berusaha menjaga kelancaran analisis, tetapi mengganti data dengan nilai rata-rata tanpa dasar metodologis yang jelas dapat mengubah karakteristik kejadian ekstrem.",
+  "poin": {
+   "A": 5,
+   "B": 2,
+   "C": 3,
+   "D": 4,
+   "E": 1
+  }
+ },
+ {
+  "id": "S14-084",
+  "paket": 14,
+  "no": 84,
+  "bagian": "TKP",
+  "soal": "Seorang petugas layanan perbankan sedang melayani antrean nasabah ketika seorang pelanggan lama datang dan meminta transaksi diprioritaskan. Pelanggan tersebut mengingatkan bahwa selama ini ia sering menggunakan layanan bank dalam jumlah besar dan berharap mendapat kemudahan. Petugas mengetahui bahwa pelanggan tersebut memang memiliki hubungan bisnis yang cukup penting bagi kantor cabang. Namun, beberapa nasabah lain telah menunggu lebih lama dan mengikuti prosedur antrean. Kepala layanan sedang tidak berada di tempat, sementara pelanggan mulai menunjukkan ketidaksabaran. Sikap petugas yang paling tepat adalah…",
+  "opsi": {
+   "A": "Menjelaskan urutan pelayanan yang berlaku dan meminta pelanggan menunggu giliran sambil tetap menawarkan bantuan sesuai kebutuhan transaksinya.",
+   "B": "Meminta persetujuan kepala layanan sebelum memberikan prioritas agar keputusan terhadap pelanggan lama tidak menimbulkan persoalan.",
+   "C": "Menawarkan jalur pelayanan lain yang tersedia apabila pelanggan memenuhi persyaratan untuk menggunakan fasilitas tersebut.",
+   "D": "Melayani pelanggan tersebut terlebih dahulu apabila transaksinya dapat diselesaikan dengan cepat tanpa mengganggu antrean secara berarti.",
+   "E": "Menjaga urutan antrean dan menjelaskan pilihan fasilitas layanan yang dapat digunakan pelanggan tanpa mengurangi hak nasabah lain."
+  },
+  "kunci": "E",
+  "pembahasan": "Opsi E (5) paling tepat karena menjaga prinsip kesetaraan pelayanan sekaligus menawarkan alternatif yang sah bagi pelanggan, sehingga kebutuhan individu tetap diperhatikan tanpa mengurangi hak nasabah lain. Opsi C (4) juga kuat karena memberikan pilihan jalur pelayanan yang mungkin lebih sesuai, tetapi belum secara tegas memastikan bahwa urutan antrean reguler tetap dihormati. Opsi A (3) menjaga ketertiban antrean dan memberikan penjelasan secara sopan, tetapi belum mengembangkan alternatif pelayanan yang dapat memenuhi kebutuhan pelanggan",
+  "poin": {
+   "A": 3,
+   "B": 2,
+   "C": 4,
+   "D": 1,
+   "E": 5
+  }
+ },
+ {
+  "id": "S14-085",
+  "paket": 14,
+  "no": 85,
+  "bagian": "TKP",
+  "soal": "Dalam sebuah perusahaan desain interior, seorang arsitek senior menerima kritik dari desainer junior mengenai rancangan ruang publik yang sedang dikerjakan. Junior tersebut menunjukkan bahwa salah satu pilihan material berpotensi meningkatkan biaya perawatan dalam jangka panjang. Arsitek senior merasa rancangan tersebut telah melalui pertimbangan matang dan khawatir perubahan akan memperlambat penyelesaian proyek. Namun, masukan junior didukung oleh data spesifikasi material dan pengalaman proyek sebelumnya. Sebagai penanggung jawab desain, sikap yang paling tepat adalah…",
+  "opsi": {
+   "A": "Meminta desainer junior menyampaikan perbandingan biaya dan manfaat material agar usulan perubahan dapat dipertimbangkan secara objektif.",
+   "B": "Mempertahankan rancangan awal karena keputusan telah melalui pertimbangan teknis dan perubahan berpotensi mengganggu jadwal proyek.",
+   "C": "Membahas masukan tersebut bersama tim desain dan meminta penilaian teknis sebelum memutuskan apakah rancangan perlu disesuaikan.",
+   "D": "Meninjau data yang disampaikan junior dan membandingkannya dengan pertimbangan awal sebelum menetapkan pilihan material.",
+   "E": "Menerima usulan junior apabila terbukti lebih ekonomis dan segera mengubah rancangan agar biaya perawatan dapat ditekan."
+  },
+  "kunci": "D",
+  "pembahasan": "Opsi D (5) paling tepat karena menilai masukan berdasarkan data sekaligus membandingkannya dengan pertimbangan awal, sehingga keputusan profesional tidak didasarkan pada senioritas maupun satu indikator biaya saja. Opsi C (4) juga kuat karena melibatkan tim dalam penilaian teknis, tetapi belum secara spesifik memastikan bahwa pertimbangan awal dan data pembanding dianalisis secara langsung. Opsi A (3) mendorong junior memperkuat argumentasi dan memberikan dasar evaluasi, tetapi belum menunjukkan inisiatif untuk memeriksa sendiri informasi yang sudah tersedia.",
+  "poin": {
+   "A": 3,
+   "B": 1,
+   "C": 4,
+   "D": 5,
+   "E": 2
+  }
+ },
+ {
+  "id": "S14-086",
+  "paket": 14,
+  "no": 86,
+  "bagian": "TKP",
+  "soal": "Sebuah perusahaan percetakan mulai menerapkan sistem produksi digital untuk menggantikan sebagian proses manual. Seorang operator senior merasa sistem baru tersebut lebih rumit dan memilih tetap menggunakan cara lama selama hasil pekerjaan masih dapat diterima. Manajer produksi memberikan kesempatan pelatihan, tetapi operator tersebut menilai pengalaman bertahun-tahun sudah cukup untuk menyelesaikan tugasnya. Perusahaan telah menetapkan bahwa seluruh produksi baru harus mengikuti sistem digital secara bertahap. Sikap operator yang tepat adalah…",
+  "opsi": {
+   "A": "Mengikuti pelatihan sistem digital dan mulai menerapkannya pada pekerjaan yang paling sering ditangani.",
+   "B": "Meminta pendampingan dari rekan yang lebih menguasai sistem agar proses adaptasi tidak mengganggu target produksi.",
+   "C": "Menyampaikan kendala penggunaan sistem kepada manajer dan meminta penyesuaian waktu penerapan berdasarkan tingkat kesulitan pekerjaan.",
+   "D": "Mempelajari sistem baru secara mandiri sambil mempertahankan metode lama sampai hasil digital benar-benar dapat diandalkan.",
+   "E": "Mengikuti pelatihan, mencoba sistem dalam pekerjaan rutin, dan mengevaluasi kendala penerapan bersama tim produksi."
+  },
+  "kunci": "E",
+  "pembahasan": "Opsi E (5) paling tepat karena menunjukkan kemauan belajar, penerapan langsung dalam pekerjaan, dan evaluasi bersama untuk memastikan perubahan teknologi benar-benar meningkatkan kemampuan kerja. Opsi B (4) juga kuat karena memanfaatkan pendampingan rekan yang lebih kompeten agar adaptasi berjalan efektif, tetapi belum secara eksplisit menunjukkan proses evaluasi penerapan setelah pelatihan. Opsi A (3) menunjukkan keterbukaan terhadap pembelajaran dan mulai menerapkan sistem baru, tapi belum mengantisipasi kendala yang mungkin muncul selama perubahan proses kerja.",
+  "poin": {
+   "A": 3,
+   "B": 4,
+   "C": 2,
+   "D": 1,
+   "E": 5
+  }
+ },
+ {
+  "id": "S14-087",
+  "paket": 14,
+  "no": 87,
+  "bagian": "TKP",
+  "soal": "Seorang teknisi bengkel alat berat diminta memeriksa kendaraan operasional perusahaan sebelum digunakan untuk pekerjaan lapangan. Setelah jam kerja, seorang kenalan meminta bantuan menggunakan peralatan bengkel untuk memperbaiki kendaraan pribadinya. Kenalan tersebut bersedia membayar biaya penggunaan alat dan berjanji mengganti bahan yang terpakai. Teknisi mengetahui bahwa peralatan sedang tidak digunakan dan pekerjaan perusahaan telah selesai. Namun, fasilitas tersebut merupakan aset perusahaan yang penggunaannya punya ketentuan tersendiri. Sikap teknisi adalah…",
+  "opsi": {
+   "A": "Menolak penggunaan fasilitas pribadi dan menjelaskan bahwa peralatan hanya dapat digunakan untuk pekerjaan yang diizinkan perusahaan.",
+   "B": "Meminta izin atasan terlebih dahulu dan memastikan penggunaan tidak mengganggu jadwal maupun kondisi peralatan perusahaan.",
+   "C": "Mengarahkan kenalan menggunakan bengkel umum agar kebutuhan perbaikan tetap dapat dipenuhi tanpa melibatkan aset perusahaan.",
+   "D": "Menjelaskan ketentuan penggunaan fasilitas dan meminta kenalan mengajukan permohonan resmi apabila perusahaan memiliki mekanisme pemanfaatan aset.",
+   "E": "Memeriksa aturan penggunaan aset dan berkonsultasi dengan atasan sebelum memberikan jawaban kepada kenalan."
+  },
+  "kunci": "D",
+  "pembahasan": "Opsi D (5) paling tepat karena menjaga aset perusahaan sekaligus memberikan jalur penyelesaian yang sah apabila terdapat mekanisme pemanfaatan fasilitas di luar pekerjaan rutin. Opsi E (4) juga kuat karena memeriksa ketentuan dan berkonsultasi sebelum mengambil keputusan, tetapi belum memberikan penjelasan atau alternatif kepada pihak yang meminta bantuan. Opsi B (3) menunjukkan penghormatan terhadap kewenangan atasan dan mempertimbangkan dampak penggunaan aset, tetapi izin atasan saja belum tentu cukup apabila tidak tersedia dasar penggunaan yang sah.",
+  "poin": {
+   "A": 1,
+   "B": 3,
+   "C": 2,
+   "D": 5,
+   "E": 4
+  }
+ },
+ {
+  "id": "S14-088",
+  "paket": 14,
+  "no": 88,
+  "bagian": "TKP",
+  "soal": "Seorang perawat di unit rawat inap mendapat informasi bahwa rekannya mengalami gangguan kesehatan dan tidak dapat melanjutkan giliran kerja. Pada saat yang sama, jumlah pasien yang membutuhkan pemantauan cukup tinggi dan beberapa tindakan harus dilakukan sesuai jadwal. Kepala ruangan meminta perawat tersebut membantu menutup kekurangan tenaga sementara. Ia sendiri masih memiliki tanggung jawab terhadap pasien yang sedang ditanganinya. Perawat tersebut ingin membantu rekan dan menjaga pelayanan tetap berjalan tanpa mengambil pekerjaan di luar kapasitas yang aman. Tindakan yang paling tepat adalah…",
+  "opsi": {
+   "A": "Menilai beban pasien yang sedang ditangani dan berkoordinasi dengan kepala ruangan untuk menentukan pembagian tugas yang aman.",
+   "B": "Mengambil alih seluruh pasien rekan yang sakit agar pelayanan tidak terputus sampai pengganti tersedia.",
+   "C": "Memprioritaskan tindakan yang paling mendesak dan meminta bantuan perawat lain untuk menangani pekerjaan yang dapat dibagi.",
+   "D": "Menyampaikan keterbatasan beban kerja kepada kepala ruangan dan meminta penugasan tambahan diberikan setelah kondisi pasien terkendali.",
+   "E": "Membantu tindakan yang membutuhkan penanganan segera sambil menunggu kepala ruangan mengatur pengganti untuk tugas lainnya."
+  },
+  "kunci": "A",
+  "pembahasan": "Opsi A (5) paling tepat karena menilai kapasitas dan tanggung jawab yang sedang berjalan sebelum menyepakati pembagian tugas, sehingga keselamatan pasien dan keberlangsungan pelayanan sama-sama diperhatikan. Opsi E (4) juga kuat karena mendahulukan kebutuhan pasien yang segera memerlukan tindakan sambil menunggu pengaturan tenaga, tetapi belum secara menyeluruh menilai beban kerja dan kapasitas sebelum pembagian tanggung jawab dilakukan. Opsi C (3) menunjukkan prioritas terhadap tindakan mendesak dan kolaborasi, tetapi belum memastikan pembagian tugas dilakukan melalui koordinasi yang jelas dengan kepala ruangan.",
+  "poin": {
+   "A": 5,
+   "B": 1,
+   "C": 3,
+   "D": 2,
+   "E": 4
+  }
+ },
+ {
+  "id": "S14-089",
+  "paket": 14,
+  "no": 89,
+  "bagian": "TKP",
+  "soal": "Seorang pegawai kelurahan bernama Taufik mendengar percakapan beberapa warga yang menganggap keluarga berpenghasilan rendah tidak seharusnya dilibatkan dalam kepanitiaan kegiatan lingkungan karena dinilai kurang mampu memberikan kontribusi finansial. Keluarga tersebut sebenarnya aktif dalam kegiatan sosial dan memiliki kemampuan mengorganisasi kegiatan masyarakat. Ketika keberatan disampaikan, sebagian warga menjelaskan bahwa keputusan itu bukan bentuk diskriminasi, melainkan pertimbangan praktis agar kegiatan berjalan lancar. Sikap Taufik jika ingin memastikan keterlibatan warga adalah ....",
+  "opsi": {
+   "A": "Mengusulkan pembagian tugas berdasarkan kemampuan dan kesediaan setiap warga termasuk seluruh unsur yang mewakili, maupun dukungan finansial sesuai kondisi masing-masing.",
+   "B": "Meminta panitia memberikan kesempatan kepada keluarga tersebut untuk mengikuti kegiatan sebagai peserta terlebih dahulu sebelum dilibatkan dalam tanggung jawab pengorganisasian.",
+   "C": "Menjelaskan kepada warga bahwa kondisi ekonomi tidak boleh menjadi dasar untuk membatasi partisipasi, lalu meminta panitia membuka lagi proses pemilihan pengurus.",
+   "D": "Mengusulkan agar keluarga tersebut diberikan posisi khusus dalam kepanitiaan sebagai bentuk penghargaan terhadap kontribusi sosial yang selama ini diberikan.",
+   "E": "Mengajak warga menyusun kebutuhan anggaran secara terbuka agar dapat ditemukan cara mengurangi beban finansial dan memperluas kesempatan partisipasi masyarakat."
+  },
+  "kunci": "A",
+  "pembahasan": "Opsi A (5) paling tepat karena mengubah ukuran kontribusi dari kemampuan finansial semata menjadi kemampuan dan kesediaan yang beragam, sehingga kesempatan berpartisipasi menjadi lebih adil. Opsi E (4) juga sangat baik karena mengatasi sumber kekhawatiran mengenai pembiayaan dan membuka ruang partisipasi lebih luas, tetapi belum secara langsung memastikan bahwa pembagian peran tidak didasarkan pada status ekonomi. Opsi C (3) menegaskan prinsip nondiskriminasi dan membuka kembali proses pemilihan, tetapi belum memberikan solusi terhadap kebutuhan pendanaan kegiatan.",
+  "poin": {
+   "A": 5,
+   "B": 2,
+   "C": 3,
+   "D": 1,
+   "E": 4
+  }
+ },
+ {
+  "id": "S14-090",
+  "paket": 14,
+  "no": 90,
+  "bagian": "TKP",
+  "soal": "Sebuah unggahan media sosial yang menampilkan peristiwa perselisihan antarwarga menjadi viral dan disertai narasi yang menyebut kelompok etnis tertentu sebagai penyebab masalah. Seorang pegawai bernama Rafi mengetahui bahwa peristiwa tersebut sebenarnya melibatkan beberapa individu dari kelompok berbeda dan belum ada pemeriksaan mengenai penyebab utamanya. Namun, warga mulai menyebarkan komentar yang menyudutkan kelompok tertentu dan meminta pemerintah memberikan pernyataan tegas. Beberapa tokoh masyarakat mengusulkan agar pemerintah segera membantah seluruh informasi tersebut untuk hentikan keresahan. Maka Sikap Rafi….",
+  "opsi": {
+   "A": "Mengimbau warga untuk tidak menyebarkan unggahan yang belum terverifikasi dan meminta menunggu hasil pemeriksaan sebelum disimpulkan penyebab perselisihan.",
+   "B": "Meminta tokoh masyarakat dari kelompok yang disebut dalam unggahan memberikan klarifikasi bersama agar hubungan sosial dapat segera dipulihkan.",
+   "C": "Menyampaikan pernyataan bahwa pemerintah tidak membenarkan diskriminasi terhadap kelompok mana pun, sambil meminta masyarakat tetap menjaga ketertiban.",
+   "D": "Memverifikasi fakta dan menyampaikan informasi yang dipastikan secara transparan, dan mengajak tokoh lintas kelompok mencegah generalisasi serta provokasi.",
+   "E": "Mengadakan pertemuan antarperwakilan kelompok untuk membahas dampak unggahan dan menyepakati pesan bersama yang disampaikan kepada masyarakat."
+  },
+  "kunci": "D",
+  "pembahasan": "Opsi D (5) paling tepat karena menggabungkan verifikasi fakta, komunikasi publik yang bertanggung jawab, dan pencegahan prasangka melalui keterlibatan lintas kelompok. Opsi C (4) penting karena menegaskan prinsip nondiskriminasi dan menjaga ketertiban, tetapi belum menjawab kebutuhan masyarakat terhadap informasi faktual mengenai peristiwa yang sedang viral. Opsi E (3) membangun komunikasi antarkelompok, tetapi kesepakatan pesan bersama tanpa verifikasi dapat menghasilkan pernyataan yang belum tentu sesuai dengan fakta.",
+  "poin": {
+   "A": 2,
+   "B": 1,
+   "C": 4,
+   "D": 5,
+   "E": 3
+  }
+ },
+ {
+  "id": "S14-091",
+  "paket": 14,
+  "no": 91,
+  "bagian": "TKP",
+  "soal": "Pemerintah daerah memperkenalkan sistem pendaftaran bantuan usaha melalui aplikasi digital untuk mempercepat proses administrasi. Sebagian masyarakat muda dapat menggunakan aplikasi dengan mudah, tetapi sejumlah warga lanjut usia dan masyarakat di wilayah dengan jaringan internet terbatas mengalami kesulitan. Petugas bernama Mira menerima keluhan bahwa jalur pendaftaran manual sudah tidak lagi dilayani sehingga beberapa warga berisiko kehilangan kesempatan mengakses program. Pengelola aplikasi menyatakan bahwa digitalisasi merupakan kebijakan yang harus diterapkan agar proses menjadi lebih efisien dan mudah diawasi. Sikap yang tepat dilakukan Mira adalah ....",
+  "opsi": {
+   "A": "Meminta masyarakat yang kesulitan menggunakan aplikasi datang bersama anggota keluarga yang lebih memahami teknologi agar proses pendaftaran tetap berjalan secara digital.",
+   "B": "Menyediakan pendampingan penggunaan aplikasi di lokasi pelayanan, sekaligus identifikasi warga yang butuh bantuan khusus dan memastikan akses pendaftaran tetap tersedia.",
+   "C": "Mengusulkan agar jalur manual dibuka kembali untuk seluruh warga sampai kemampuan digital masyarakat dianggap cukup merata.",
+   "D": "Mengadakan pelatihan penggunaan aplikasi secara berkala bagi kelompok yang belum terbiasa menggunakan teknologi agar mereka dapat mengikuti sistem yang diterapkan.",
+   "E": "Menyiapkan layanan pendampingan dan alternatif akses sesuai kondisi warga, serta mengusulkan evaluasi berkala terhadap hambatan digital agar kebijakan tetap inklusif."
+  },
+  "kunci": "E",
+  "pembahasan": "Opsi E (5) paling tepat karena tidak hanya membantu warga mengakses sistem saat ini, tetapi juga memastikan kebijakan digital dievaluasi berdasarkan hambatan nyata yang dialami masyarakat. Opsi B (4) sangat baik karena menyediakan pendampingan langsung dan mengidentifikasi kebutuhan khusus, tetapi belum mencakup evaluasi sistematis terhadap hambatan akses yang mungkin terus berulang. Opsi D (3) meningkatkan kapasitas masyarakat agar mampu beradaptasi, tetapi pelatihan saja tidak menyelesaikan persoalan jaringan dan keterbatasan akses perangkat.",
+  "poin": {
+   "A": 1,
+   "B": 4,
+   "C": 2,
+   "D": 3,
+   "E": 5
+  }
+ },
+ {
+  "id": "S14-092",
+  "paket": 14,
+  "no": 92,
+  "bagian": "TKP",
+  "soal": "Dalam sebuah lingkungan, masyarakat memiliki kebiasaan mengadakan kegiatan gotong royong dengan sistem iuran dan kontribusi tenaga yang telah berlangsung lama. Seorang warga baru yang memiliki keterbatasan fisik tidak mampu mengikuti pekerjaan lapangan maupun memberikan iuran sebesar warga lainnya. Beberapa pengurus menganggap ketidakikutsertaan tersebut sebagai bentuk kurangnya kepedulian terhadap lingkungan. Warga tersebut sebenarnya bersedia membantu melalui pekerjaan administratif dan pengelolaan informasi kegiatan, tetapi belum pernah ditawari peran tersebut. Ketua lingkungan, Sinta, ingin mempertahankan semangat gotong royong, maka sebaiknya…",
+  "opsi": {
+   "A": "Membebaskan warga tersebut dari seluruh kewajiban gotong royong karena kondisi fisiknya tidak memungkinkan untuk mengikuti kegiatan sebagaimana warga lainnya.",
+   "B": "Meminta warga tersebut menyampaikan bentuk kontribusi yang sanggup diberikan, kemudian menyesuaikan pembagian tugas berdasar kebutuhan kegiatan lingkungan.",
+   "C": "Menyusun variasi bentuk kontribusi yang dapat dilakukan warga, termasuk tenaga, keterampilan, maupun dukungan lain sesuai kemampuan dan kesepakatan bersama.",
+   "D": "Mengajak pengurus menjelaskan bahwa semangat gotong royong tidak hanya diukur dari besarnya iuran atau fisik, tapi juga dari kepedulian terhadap kebutuhan bersama.",
+   "E": "Memberikan keringanan iuran dan mengizinkan warga tersebut mengikuti kegiatan sosial yang tidak memerlukan aktivitas fisik berat."
+  },
+  "kunci": "C",
+  "pembahasan": "Opsi C (5) paling tepat karena menerjemahkan gotong royong sebagai kontribusi bersama yang beragam, sehingga warga tetap memiliki kesempatan berpartisipasi sesuai kemampuannya. Opsi D (4) juga sangat baik karena mengubah cara pandang pengurus mengenai makna kontribusi sosial, tetapi belum secara konkret menyediakan pembagian peran alternatif. Opsi B (3) menghargai kemampuan dan pilihan warga, tetapi terlalu bergantung pada inisiatif individu dan belum membangun sistem kontribusi yang dapat diterapkan kepada seluruh masyarakat.",
+  "poin": {
+   "A": 1,
+   "B": 3,
+   "C": 5,
+   "D": 4,
+   "E": 2
+  }
+ },
+ {
+  "id": "S14-093",
+  "paket": 14,
+  "no": 93,
+  "bagian": "TKP",
+  "soal": "Dalam sebuah kawasan permukiman, dua kelompok warga memiliki pandangan berbeda mengenai penamaan jalan utama yang baru dibangun. Kelompok pertama menginginkan nama tokoh lokal yang dianggap berjasa dalam sejarah wilayah tersebut, sedangkan kelompok kedua mengusulkan nama yang mencerminkan keberagaman masyarakat saat ini. Perdebatan semakin sensitif karena masing-masing kelompok merasa usulannya merupakan bentuk penghormatan terhadap identitas dan sejarah komunitas. Seorang pegawai bernama Ilham diminta memfasilitasi musyawarah karena keputusan penamaan harus segera ditetapkan sebelum peresmian kawasan. Maka, Sikap Ilham adalah ....",
+  "opsi": {
+   "A": "Mengusulkan nama yang paling dikenal masyarakat luas agar keputusan dapat diterima oleh sebagian besar warga tanpa memperpanjang perdebatan.",
+   "B": "Memfasilitasi penilaian kedua usulan berdasarkan relevansi sejarah, nilai kebersamaan, dan ketentuan penamaan, kemudian mencari rumusan yang dapat diterima secara adil.",
+   "C": "Meminta kedua kelompok menjelaskan alasan historisnya secara bergantian, kemudian menyerahkan keputusan akhir kepada pemerintah berdasarkan pertimbangan administratif.",
+   "D": "Mengadakan pemungutan suara agar setiap warga dapat menentukan pilihan sesuai preferensi dan identitas kelompok masing-masing.",
+   "E": "Mengusulkan penggunaan dua nama secara bersamaan, satu sebagai nama resmi jalan dan satu lagi sebagai nama alternatif dalam kegiatan sosial masyarakat."
+  },
+  "kunci": "B",
+  "pembahasan": "Opsi B (5) paling tepat karena Ilham mengarahkan perdebatan pada kriteria objektif sekaligus nilai kebersamaan, sehingga keputusan tidak sekadar ditentukan oleh dominasi kelompok tertentu. Opsi C (4) juga menghormati kedua kelompok dan memperhatikan kewenangan pemerintah, tetapi belum secara aktif mencari titik temu berdasarkan kriteria yang disepakati bersama. Opsi D (3) memberikan kesempatan partisipasi yang setara secara prosedural, tetapi hasil suara mayoritas belum tentu menjadi keputusan yang paling adil bagi identitas kelompok yang lebih kecil",
+  "poin": {
+   "A": 1,
+   "B": 5,
+   "C": 4,
+   "D": 3,
+   "E": 2
+  }
+ },
+ {
+  "id": "S14-094",
+  "paket": 14,
+  "no": 94,
+  "bagian": "TKP",
+  "soal": "Sebuah sekolah negeri menerima beberapa siswa baru yang berasal dari kelompok masyarakat minoritas dengan kebiasaan berpakaian dan bahasa keluarga yang berbeda. Sejumlah orang tua siswa menyampaikan keberatan karena khawatir perbedaan tersebut akan memengaruhi kebiasaan dan lingkungan pergaulan anak-anak mereka. Pihak sekolah menjelaskan bahwa seluruh siswa telah memenuhi persyaratan penerimaan, tetapi keberatan orang tua masih terus disampaikan melalui forum komite sekolah. Seorang pegawai dinas pendidikan bernama Wulan diminta membantu meredakan persoalan tanpa mengabaikan hak siswa untuk memperoleh pendidikan yang setara. Sikap yang paling tepat dilakukan Wulan adalah ....",
+  "opsi": {
+   "A": "Menjelaskan hak seluruh siswa untuk memperoleh pendidikan setara, memfasilitasi dialog dengan orang tua, dan mendorong kegiatan yang membangun interaksi positif antarsiswa.",
+   "B": "Meminta sekolah memberikan penjelasan khusus kepada orang tua yang keberatan mengenai kebiasaan kelompok minoritas agar kekhawatiran mereka dapat dikurangi.",
+   "C": "Menegaskan bahwa penerimaan siswa telah sesuai ketentuan, sehingga sekolah perlu meminta orang tua menghormati keputusan dan tak mengganggu proses pendidikan.",
+   "D": "Mengadakan kegiatan pengenalan keberagaman yang melibatkan siswa dan orang tua, sehingga perbedaan kebiasaan dapat dipahami melalui interaksi langsung.",
+   "E": "Meminta komite sekolah menyusun kesepakatan mengenai perilaku dan kebiasaan yang dapat diterima bersama agar tidak terjadi benturan dalam lingkungan pendidikan."
+  },
+  "kunci": "A",
+  "pembahasan": "Opsi A (5) paling tepat karena Wulan menegaskan hak pendidikan yang setara sekaligus membangun pemahaman melalui dialog dan interaksi positif, tanpa menjadikan identitas minoritas sebagai persoalan yang harus dibenarkan. Opsi D (4) juga sangat baik karena pengalaman langsung dapat mengurangi prasangka, tetapi belum secara eksplisit menegaskan perlindungan hak siswa ketika keberatan orang tua berpotensi mengarah pada diskriminasi. Opsi C (3) memiliki dasar yang benar dalam menjaga kepastian hak dan aturan, tetapi pendekatan yang hanya menegaskan keputusan administratif belum tentu mengatasi ketegangan sosial.",
+  "poin": {
+   "A": 5,
+   "B": 1,
+   "C": 3,
+   "D": 4,
+   "E": 2
+  }
+ },
+ {
+  "id": "S14-095",
+  "paket": 14,
+  "no": 95,
+  "bagian": "TKP",
+  "soal": "Dalam sebuah komunitas, seorang warga bernama Hendra mengetahui bahwa pengurus lingkungan memberikan prioritas akses fasilitas umum kepada anggota kelompok yang selama ini aktif mendukung kegiatan mereka. Warga lain yang jarang terlibat dalam kegiatan sosial merasa diperlakukan tidak adil, meskipun mereka juga membayar iuran dan memenuhi kewajiban sebagai anggota masyarakat. Pengurus beralasan bahwa prioritas tersebut merupakan bentuk penghargaan kepada warga yang selama ini paling banyak berkontribusi. Hendra memahami pentingnya menghargai partisipasi, tetapi fasilitas tersebut dibangun untuk kepentingan seluruh masyarakat. Maka sebaiknya ia….",
+  "opsi": {
+   "A": "Mengusulkan agar warga yang aktif tetap memperoleh penghargaan khusus, tetapi akses fasilitas umum diberikan secara bergiliran kepada seluruh warga.",
+   "B": "Mengajak pengurus identifikasi kontribusi warga dan menyusun sistem penghargaan yang tidak memengaruhi hak dasar masyarakat dalam penggunaan fasilitas bersama.",
+   "C": "Menyarankan agar seluruh warga memperoleh akses yang sama tanpa membedakan tingkat partisipasi, karena fasilitas umum merupakan hak setiap anggota masyarakat.",
+   "D": "Memfasilitasi musyawarah untuk evaluasi aturan penggunaan fasilitas, menjelaskan batas penghargaan dan hak bersama, dan menyepakati mekanisme akses yang adil.",
+   "E": "Meminta pengurus menyampaikan alasan pemberian prioritas secara terbuka agar warga memahami bahwa itu merupakan bentuk penghargaan, bukan diskriminatif."
+  },
+  "kunci": "D",
+  "pembahasan": "Opsi D (5) paling tepat karena Hendra tidak sekadar menolak atau menerima kebijakan, tetapi memfasilitasi evaluasi aturan dengan membedakan penghargaan atas kontribusi dan hak masyarakat atas fasilitas bersama. Opsi B (4) juga memiliki pertimbangan yang kuat karena tetap mengakui kontribusi warga aktif tanpa mengurangi hak dasar kelompok lain, tetapi belum secara eksplisit melibatkan masyarakat dalam menyepakati mekanisme akses yang baru. Opsi C (3) menegaskan kesetaraan hak, tetapi belum mengakomodasi cara menghargai partisipasi sukarela yang sebenarnya dapat tetap diberikan tanpa mengistimewakan akses fasilitas.",
+  "poin": {
+   "A": 2,
+   "B": 4,
+   "C": 3,
+   "D": 5,
+   "E": 1
+  }
+ },
+ {
+  "id": "S14-096",
+  "paket": 14,
+  "no": 96,
+  "bagian": "TKP",
+  "soal": "Sebuah unit kerja mulai memindahkan dokumen administrasi dari penyimpanan fisik ke sistem arsip digital. Dalam proses tersebut, beberapa pegawai mengunggah berkas dengan nama file yang berbeda-beda dan tanpa pengelompokan berdasarkan jenis maupun tahun dokumen. Akibatnya, dokumen yang dibutuhkan untuk pemeriksaan internal sulit ditemukan meskipun sebenarnya telah tersimpan dalam sistem. Seorang pegawai mengusulkan agar seluruh berkas lama dipindahkan kembali ke folder masing-masing bagian untuk mempermudah pencarian. Kepala unit menginginkan sistem pengarsipan yang lebih tertib dan digunakan secara berkelanjutan. Maka sebaiknya…",
+  "opsi": {
+   "A": "Meminta setiap bagian menyusun ulang seluruh dokumen digital berdasarkan urutan tanggal agar pencarian berkas dapat dilakukan secara lebih cepat.",
+   "B": "Menetapkan standar penamaan file, klasifikasi dokumen, metadata, dan hak akses agar penyimpanan arsip digital lebih terstruktur serta mudah ditelusuri.",
+   "C": "Menggabungkan seluruh dokumen ke dalam satu folder utama dan menggunakan fitur pencarian sistem untuk menemukan berkas yang diperlukan.",
+   "D": "Menunjuk satu pegawai untuk mengelola arsip digital dan menerima seluruh dokumen dari bagian lain agar format penyimpanannya lebih seragam.",
+   "E": "Memindahkan dokumen yang sering digunakan ke folder khusus dan membiarkan dokumen lama tetap tersimpan sesuai lokasi pengunggahan awal."
+  },
+  "kunci": "B",
+  "pembahasan": "Opsi B (5) paling tepat karena membangun standar pengelolaan arsip secara menyeluruh melalui penamaan file, klasifikasi, metadata, dan pengaturan hak akses. Opsi D (4) juga dapat meningkatkan konsistensi pengelolaan karena terdapat penanggung jawab khusus, tetapi belum menjamin adanya standar klasifikasi dan metadata yang dapat diterapkan secara berkelanjutan. Opsi A (3) menunjukkan upaya penataan dokumen, tetapi pengurutan berdasarkan tanggal saja belum cukup untuk memastikan dokumen mudah ditemukan berdasarkan jenis, fungsi, dan keterkaitannya",
+  "poin": {
+   "A": 3,
+   "B": 5,
+   "C": 1,
+   "D": 4,
+   "E": 2
+  }
+ },
+ {
+  "id": "S14-097",
+  "paket": 14,
+  "no": 97,
+  "bagian": "TKP",
+  "soal": "Pada suatu pagi, sistem informasi pelayanan di sebuah instansi mengalami gangguan sehingga petugas tidak dapat mengakses data permohonan masyarakat. Gangguan terjadi ketika jumlah pengunjung sedang meningkat dan beberapa warga telah menunggu cukup lama untuk memperoleh pelayanan. Tim teknologi informasi menyampaikan bahwa proses pemulihan membutuhkan waktu karena terdapat kendala pada server utama. Sebagian petugas mengusulkan agar seluruh pelayanan dihentikan sampai sistem kembali normal, sedangkan petugas lain ingin tetap menerima permohonan secara manual. Kepala unit harus menentukan langkah yang menjaga keberlangsungan pelayanan sekaligus mencegah kesalahan pencatatan data. Tindakan yang paling tepat adalah…",
+  "opsi": {
+   "A": "Menghentikan seluruh pelayanan sementara dan meminta masyarakat kembali setelah sistem informasi dapat digunakan secara normal.",
+   "B": "Melanjutkan penerimaan permohonan secara manual tanpa perubahan prosedur agar masyarakat tidak perlu menunggu pemulihan sistem.",
+   "C": "Berkoordinasi dengan tim teknologi informasi, menerapkan prosedur pelayanan darurat yang terkendali, dan memastikan data bisa direkonsiliasi setelah sistem pulih.",
+   "D": "Memprioritaskan pelayanan terhadap permohonan yang telah masuk sebelum gangguan dan ditunda penerimaan permohonan baru hingga sistem tersedia kembali",
+   "E": "Mengarahkan masyarakat menggunakan layanan digital alternatif yang tersedia meskipun belum seluruh petugas memahami mekanisme pengoperasiannya."
+  },
+  "kunci": "C",
+  "pembahasan": "Opsi C (5) paling tepat karena kepala unit mengupayakan keberlangsungan pelayanan melalui prosedur darurat yang terkontrol serta memastikan pencatatan dapat disesuaikan kembali setelah sistem pulih. Opsi D (4) menunjukkan upaya menjaga ketertiban pelayanan dengan memprioritaskan permohonan yang telah tercatat, tetapi belum memberikan mekanisme yang memadai untuk melayani kebutuhan masyarakat yang datang selama gangguan berlangsung. Opsi B (3) memperlihatkan orientasi pelayanan karena masyarakat tetap dilayani, tetapi penerimaan manual tanpa prosedur pengendalian berisiko menimbulkan duplikasi atau kehilangan data",
+  "poin": {
+   "A": 1,
+   "B": 3,
+   "C": 5,
+   "D": 4,
+   "E": 2
+  }
+ },
+ {
+  "id": "S14-098",
+  "paket": 14,
+  "no": 98,
+  "bagian": "TKP",
+  "soal": "Seorang admin media sosial instansi menerima komentar masyarakat yang mengkritik keterlambatan pelayanan dan menyertakan foto antrean panjang. Komentar tersebut mendapat banyak tanggapan dan mulai menjadi perhatian pengguna lain. Salah seorang rekan menyarankan agar komentar dihapus karena dianggap dapat menurunkan citra instansi di ruang publik. Admin mengetahui bahwa sebagian kritik memang berkaitan dengan persoalan pelayanan yang sedang diperbaiki oleh unit terkait. Tindakan yang paling tepat untuk menjaga kepercayaan masyarakat adalah adalah…",
+  "opsi": {
+   "A": "Menghapus komentar yang bernada negatif agar ruang komunikasi resmi instansi tetap terjaga dan tidak menjadi tempat penyampaian keluhan yang berlebihan.",
+   "B": "Membalas komentar dengan penjelasan mengenai keterbatasan sumber daya yang menyebabkan pelayanan belum dapat berjalan sesuai harapan masyarakat.",
+   "C": "Menyampaikan bahwa keluhan telah diteruskan kepada unit terkait dan meminta masyarakat menyampaikan identitas pribadi melalui kolom komentar agar dapat ditindaklanjuti.",
+   "D": "Menanggapi kritik secara profesional, memverifikasi persoalan dengan unit terkait, dan menyampaikan informasi tindak lanjut melalui kanal komunikasi resmi.",
+   "E": "Membatasi kolom komentar untuk sementara waktu sampai instansi memiliki penjelasan yang lebih lengkap mengenai permasalahan pelayanan tersebut."
+  },
+  "kunci": "D",
+  "pembahasan": "Opsi D (5) paling tepat karena admin tetap menghargai kritik masyarakat, melakukan verifikasi kepada unit terkait, dan menyampaikan tindak lanjut melalui kanal resmi. Opsi B (4) juga menunjukkan keterbukaan dengan memberikan penjelasan kepada masyarakat, tetapi belum didahului verifikasi sehingga alasan yang disampaikan berpotensi tidak sesuai dengan kondisi sebenarnya. Opsi C (3) menunjukkan upaya menindaklanjuti keluhan, tetapi meminta identitas pribadi melalui kolom komentar berisiko membuka informasi sensitif di ruang publik.",
+  "poin": {
+   "A": 1,
+   "B": 4,
+   "C": 3,
+   "D": 5,
+   "E": 2
+  }
+ },
+ {
+  "id": "S14-099",
+  "paket": 14,
+  "no": 99,
+  "bagian": "TKP",
+  "soal": "Seorang pegawai menggunakan satu kata sandi yang sama untuk mengakses beberapa aplikasi pekerjaan karena merasa lebih mudah mengingatnya. Suatu hari, ia menerima pemberitahuan bahwa salah satu akun yang digunakan mengalami percobaan masuk dari perangkat yang tidak dikenal. Pegawai tersebut segera mengganti kata sandi akun itu, tetapi masih menggunakan kombinasi yang sama pada beberapa layanan lainnya. Rekannya menyarankan agar ia tidak perlu mengubah seluruh kata sandi selama akun utama masih dapat digunakan secara normal. Tindakan yang paling tepat adalah…",
+  "opsi": {
+   "A": "Mengganti kata sandi seluruh akun dengan kombinasi berbeda, mengaktifkan autentikasi multifaktor, dan memeriksa aktivitas masuk yang mencurigakan.",
+   "B": "Mengganti kata sandi akun yang menerima peringatan dan memantau pemberitahuan keamanan apabila terdapat percobaan masuk berikutnya.",
+   "C": "Menggunakan satu kata sandi baru yang lebih panjang untuk seluruh aplikasi agar lebih sulit ditebak dan tetap mudah diingat.",
+   "D": "Mengaktifkan autentikasi multifaktor pada akun utama dan mempertahankan kata sandi lama pada aplikasi lain yang belum menunjukkan gangguan.",
+   "E": "Meminta pengelola teknologi informasi memeriksa perangkat yang digunakan sebelum melakukan perubahan lebih lanjut terhadap seluruh akun pekerjaan."
+  },
+  "kunci": "A",
+  "pembahasan": "Opsi A (5) paling tepat karena pegawai menangani risiko penggunaan kata sandi berulang melalui penggantian kombinasi yang berbeda, autentikasi multifaktor, dan pemeriksaan aktivitas akun. Opsi D (4) juga menunjukkan peningkatan keamanan dengan mengaktifkan autentikasi multifaktor, tetapi masih membiarkan kata sandi yang sama digunakan pada layanan lain sehingga risiko penyalahgunaan kredensial belum sepenuhnya diatasi. Opsi B (3) menunjukkan respons terhadap peringatan keamanan, tetapi hanya melindungi satu akun dan belum mengatasi kelemahan penggunaan kata sandi berulang.",
+  "poin": {
+   "A": 5,
+   "B": 3,
+   "C": 1,
+   "D": 4,
+   "E": 2
+  }
+ },
+ {
+  "id": "S14-100",
+  "paket": 14,
+  "no": 100,
+  "bagian": "TKP",
+  "soal": "Sebuah unit kerja mulai menggunakan dashboard analitik untuk memantau tingkat penyelesaian layanan masyarakat setiap bulan. Data pada dashboard menunjukkan bahwa salah satu wilayah memiliki tingkat penyelesaian permohonan yang jauh lebih rendah dibandingkan wilayah lainnya. Seorang pejabat menyimpulkan bahwa petugas di wilayah tersebut kurang produktif dan mengusulkan pemberian teguran kepada kepala unit setempat. Namun, seorang analis menemukan bahwa wilayah tersebut memiliki jumlah permohonan yang lebih kompleks. Pimpinan meminta analis memberikan rekomendasi berdasarkan informasi yang tersedia. Sikap analis yang paling tepat adalah…",
+  "opsi": {
+   "A": "Menyampaikan hasil dashboard kepada pimpinan dan merekomendasikan evaluasi terhadap petugas di wilayah dengan tingkat penyelesaian paling rendah.",
+   "B": "Mengumpulkan data tambahan dari wilayah tersebut dan membandingkannya dengan wilayah lain sebelum menyimpulkan faktor yang memengaruhi kinerja pelayanan.",
+   "C": "Mengusulkan agar indikator dashboard diperbarui dengan memasukkan tingkat kompleksitas permohonan dan ketepatan waktu pembaruan data.",
+   "D": "Menunda penyampaian hasil analisis sampai seluruh wilayah memiliki data yang sama lengkap agar perbandingan kinerja dapat dilakukan secara lebih adil.",
+   "E": "Meminta kepala unit wilayah memberikan penjelasan tertulis mengenai rendahnya capaian sebelum pimpinan menentukan langkah evaluasi."
+  },
+  "kunci": "B",
+  "pembahasan": "Opsi B (5) paling tepat karena analis mengumpulkan informasi tambahan dan membandingkan kondisi antarwilayah sebelum menarik kesimpulan mengenai kinerja. Opsi C (4) juga sangat baik karena memperbaiki kualitas indikator agar analisis lebih mencerminkan kondisi sebenarnya, tetapi perbaikan indikator belum secara langsung menjawab penyebab rendahnya capaian yang sedang dipersoalkan. Opsi D (3) menunjukkan kehati-hatian terhadap kualitas data, tetapi menunda seluruh analisis dapat menghambat pengambilan keputusan padahal informasi tambahan masih dapat dihimpun secara bertahap.",
+  "poin": {
+   "A": 1,
+   "B": 5,
+   "C": 4,
+   "D": 3,
+   "E": 2
+  }
+ },
+ {
+  "id": "S14-101",
+  "paket": 14,
+  "no": 101,
+  "bagian": "TKP",
+  "soal": "Seorang sekretaris unit diminta menyelenggarakan rapat daring yang membahas evaluasi kinerja dan beberapa persoalan internal pegawai. Untuk memudahkan penyusunan notulen, ia berencana mengaktifkan fitur perekaman otomatis pada aplikasi konferensi video. Sebagian peserta menyetujui karena rekaman dapat membantu memastikan keputusan rapat tidak terlewat. Namun, seorang peserta menyampaikan keberatan karena pembahasan mungkin memuat informasi pribadi yang tidak seharusnya tersebar. Sekretaris harus memastikan dokumentasi rapat tetap tersedia tanpa mengabaikan hak dan kerahasiaan peserta. Tindakan yang paling tepat adalah…",
+  "opsi": {
+   "A": "Mengaktifkan perekaman karena rapat merupakan kegiatan kedinasan dan hasilnya dapat digunakan sebagai dokumentasi apabila diperlukan.",
+   "B": "Menghentikan seluruh proses perekaman dan hanya menyusun notulen berdasarkan catatan sekretaris agar tidak ada informasi yang tersimpan dalam bentuk video.",
+   "C": "Meminta persetujuan peserta, menjelaskan tujuan dan batas penggunaan rekaman, serta membatasi penyimpanan dan akses hanya kepada pihak berwenang.",
+   "D": "Mengaktifkan perekaman pada bagian pembahasan keputusan saja dan menghentikannya ketika peserta mulai membicarakan persoalan pribadi.",
+   "E": "Menyerahkan keputusan perekaman kepada pimpinan rapat karena penggunaan dokumentasi merupakan bagian dari kewenangan penyelenggara kegiatan."
+  },
+  "kunci": "C",
+  "pembahasan": "Opsi C (5) paling tepat karena sekretaris mengedepankan transparansi, persetujuan peserta, pembatasan tujuan penggunaan, dan pengendalian akses terhadap rekaman. Opsi D (4) juga menunjukkan upaya melindungi informasi pribadi dengan membatasi bagian yang direkam, tetapi belum memastikan persetujuan peserta maupun pengaturan penyimpanan hasil rekaman. Opsi E (3) menunjukkan penghormatan terhadap kewenangan pimpinan rapat, tetapi keputusan pimpinan tetap perlu mempertimbangkan persetujuan dan kerahasiaan peserta.",
+  "poin": {
+   "A": 1,
+   "B": 2,
+   "C": 5,
+   "D": 4,
+   "E": 3
+  }
+ },
+ {
+  "id": "S14-102",
+  "paket": 14,
+  "no": 102,
+  "bagian": "TKP",
+  "soal": "Sebuah instansi mengadakan sosialisasi penggunaan aplikasi layanan publik di beberapa desa. Pada kegiatan tersebut, sebagian warga dapat mengikuti petunjuk penggunaan aplikasi dengan cepat, sedangkan warga lainnya masih kesulitan karena keterbatasan perangkat dan pengalaman menggunakan teknologi. Petugas menemukan bahwa penyampaian materi melalui presentasi digital kurang efektif bagi kelompok warga yang belum terbiasa menggunakan telepon pintar. Seorang anggota tim mengusulkan agar sosialisasi difokuskan kepada warga yang sudah mampu menggunakan aplikasi sehingga target peserta dapat tercapai lebih cepat. Tindakan koordinator adalah…",
+  "opsi": {
+   "A": "Mengulang sosialisasi dengan materi yang sama agar warga memperoleh kesempatan tambahan untuk memahami prosedur penggunaan aplikasi.",
+   "B": "Mengutamakan warga yang telah mampu menggunakan aplikasi karena keberhasilan digitalisasi dapat ditunjukkan melalui peningkatan jumlah pengguna aktif.",
+   "C": "Membentuk kelompok pendampingan dengan melibatkan warga yang lebih terampil untuk membantu peserta lain mempraktikkan penggunaan aplikasi secara langsung.",
+   "D": "Menyediakan panduan cetak dan membuka layanan bantuan di kantor desa agar warga yang belum memahami aplikasi tetap dapat memperoleh informasi.",
+   "E": "Menyesuaikan metode sosialisasi berdasarkan kemampuan peserta, menyediakan praktik langsung, serta mengembangkan pendampingan bagi warga yang membutuhkan."
+  },
+  "kunci": "E",
+  "pembahasan": "Opsi E (5) paling tepat karena koordinator menyesuaikan metode pembelajaran dengan karakteristik peserta, memberikan praktik langsung, dan menyediakan pendampingan berkelanjutan. Opsi C (4) juga sangat baik karena memanfaatkan kemampuan warga yang lebih terampil untuk membantu kelompok lain, tetapi belum mencakup penyesuaian metode sosialisasi secara menyeluruh terhadap perbedaan kebutuhan peserta. Opsi D (3) menunjukkan perhatian terhadap kelompok yang mengalami kesulitan melalui panduan cetak dan layanan bantuan, tetapi belum memberikan pengalaman praktik yang diperlukan agar warga mampu menggunakan aplikasi secara mandiri.",
+  "poin": {
+   "A": 2,
+   "B": 1,
+   "C": 4,
+   "D": 3,
+   "E": 5
+  }
+ },
+ {
+  "id": "S14-103",
+  "paket": 14,
+  "no": 103,
+  "bagian": "TKP",
+  "soal": "Instansi tempat seorang pegawai bekerja mulai menerapkan aplikasi baru untuk mengelola dokumen dan proses persetujuan administrasi. Aplikasi tersebut memiliki fitur otomatisasi yang dapat mengurangi pekerjaan berulang, tetapi pada tahap awal penggunaannya beberapa pegawai mengalami kesulitan. Seorang pegawai senior memilih tetap menggunakan cara lama karena merasa metode tersebut lebih cepat dan selama ini tidak pernah menimbulkan masalah berarti. Sementara itu, pimpinan meminta seluruh pegawai mulai menggunakan sistem baru agar proses kerja dapat terintegrasi. Sikap yang paling tepat dari pegawai tersebut adalah…",
+  "opsi": {
+   "A": "Mengikuti seluruh pelatihan penggunaan aplikasi dan mulai memindahkan pekerjaan ke sistem baru setelah memahami seluruh fitur yang tersedia.",
+   "B": "Mempelajari fitur utama aplikasi, mencoba penerapannya secara bertahap, serta menyampaikan masukan berdasarkan pengalaman penggunaan.",
+   "C": "Tetap menggunakan metode lama untuk pekerjaan yang mendesak sambil menunggu aplikasi baru menjadi lebih stabil dan mudah digunakan oleh seluruh pegawai.",
+   "D": "Meminta rekan kerja yang lebih menguasai teknologi mengelola sebagian besar pekerjaan melalui aplikasi baru agar target unit tetap dapat tercapai.",
+   "E": "Menggunakan aplikasi baru sesuai instruksi pimpinan dan menyesuaikan kebiasaan kerja tanpa perlu mengevaluasi kembali proses yang telah berjalan."
+  },
+  "kunci": "B",
+  "pembahasan": "Opsi B (5) paling tepat karena pegawai menunjukkan kemauan beradaptasi melalui pembelajaran, penerapan bertahap, serta pemberian masukan berdasarkan pengalaman nyata. Opsi A (4) juga menunjukkan komitmen untuk menguasai teknologi baru melalui pelatihan, tetapi menunggu hingga memahami seluruh fitur sebelum mulai menerapkan aplikasi dapat memperlambat proses adaptasi yang sebenarnya dapat dilakukan secara bertahap. Opsi E (3) menunjukkan kepatuhan terhadap kebijakan organisasi dan kesediaan menggunakan sistem baru, tetapi belum mencerminkan inisiatif untuk mengevaluasi efektivitas penggunaan yang ditemukan.",
+  "poin": {
+   "A": 4,
+   "B": 5,
+   "C": 2,
+   "D": 1,
+   "E": 3
+  }
+ },
+ {
+  "id": "S14-104",
+  "paket": 14,
+  "no": 104,
+  "bagian": "TKP",
+  "soal": "Menjelang sebuah perayaan keagamaan, beredar pesan berantai yang menyebut bahwa salah satu kelompok masyarakat berencana mengganggu kegiatan ibadah kelompok lain. Pesan tersebut disertai gambar kerumunan dan potongan video yang tidak mencantumkan lokasi maupun waktu kejadian. Beberapa warga mulai menyebarkan pesan itu dengan alasan ingin mengingatkan masyarakat agar lebih waspada. Ketika diperiksa secara awal, belum ditemukan informasi resmi yang mendukung tuduhan tersebut dan gambar yang digunakan diduga berasal dari peristiwa berbeda. Sebagai pegawai yang dipercaya mengelola kanal informasi lingkungan, sikap yang tepat adalah…",
+  "opsi": {
+   "A": "Segera menghapus seluruh pesan yang beredar dan meminta warga tidak membagikan informasi apa pun terkait kegiatan keagamaan sampai situasi kondusif.",
+   "B": "Meminta pengirim pesan menunjukkan sumber informasi, kemudian menunggu klarifikasi resmi sebelum menyampaikan tanggapan kepada masyarakat.",
+   "C": "Memeriksa keaslian gambar, mengonfirmasi informasi kepada sumber tepercaya, lalu menyampaikan klarifikasi tanpa memperluas penyebaran materi provokatif.",
+   "D": "Mengimbau warga tetap tenang dan meminta aparat setempat meningkatkan pengamanan kegiatan ibadah untuk mengantisipasi kemungkinan gangguan.",
+   "E": "Menyampaikan bahwa informasi tersebut belum terverifikasi dan mengajak warga tidak menyebarkannya sampai ada keterangan yang dapat dipertanggungjawabkan."
+  },
+  "kunci": "C",
+  "pembahasan": "Opsi C (5) paling tepat karena pengelola melakukan verifikasi terhadap materi digital, mengonfirmasi informasi melalui sumber tepercaya, dan menyampaikan klarifikasi secara bertanggung jawab. Tindakan ini menangani sumber disinformasi sekaligus mencegah timbulnya ketegangan antaragama akibat informasi yang belum terbukti. Opsi E (4) juga sangat baik karena segera menghambat penyebaran pesan yang belum terverifikasi dan mengajak warga lebih berhati-hati, tetapi belum melakukan pemeriksaan serta klarifikasi terhadap informasi yang sudah telanjur beredar. Opsi D (3) menunjukkan perhatian terhadap keamanan kegiatan ibadah, tetapi peningkatan pengamanan tanpa verifikasi dapat memberi kesan bahwa ancaman tersebut benar ada.",
+  "poin": {
+   "A": 1,
+   "B": 2,
+   "C": 5,
+   "D": 3,
+   "E": 4
+  }
+ },
+ {
+  "id": "S14-105",
+  "paket": 14,
+  "no": 105,
+  "bagian": "TKP",
+  "soal": "Seorang pegawai mengetahui bahwa rekannya beberapa kali membagikan unggahan yang menyatakan bahwa kelompok tertentu tidak layak memperoleh kesempatan yang sama dalam pelayanan publik. Ketika ditanya, rekan tersebut menjelaskan bahwa unggahan itu hanya mengikuti pandangan komunitas yang dianggapnya paling benar dan bukan bermaksud menyerang siapa pun secara langsung. Ia masih menjalankan tugas kedinasan dengan baik dan tidak pernah melakukan tindakan diskriminatif terhadap masyarakat. Namun, beberapa rekan mulai merasa tidak nyaman karena khawatir pandangan tersebut memengaruhi sikap pelayanan. Tindakan yang paling tepat adalah…",
+  "opsi": {
+   "A": "Mengingatkan rekan tersebut secara pribadi bahwa pandangan yang merendahkan kelompok tertentu bertentangan dengan prinsip profesionalitas pelayanan publik.",
+   "B": "Melaporkan seluruh unggahan kepada atasan agar pimpinan dapat memberikan pembinaan sebelum pandangan tersebut memengaruhi perilaku kedinasan.",
+   "C": "Mengajak rekan tersebut berdiskusi mengenai alasan unggahan yang dibagikan dan menguji kesesuaiannya dengan prinsip kesetaraan serta hak warga negara.",
+   "D": "Menghindari perdebatan mengenai pandangan pribadi rekan dan memastikan bahwa pembagian tugas pelayanan tidak dipengaruhi oleh perbedaan keyakinan.",
+   "E": "Mengadakan diskusi internal mengenai toleransi dan kesetaraan pelayanan agar seluruh pegawai memahami batas keyakinan pribadi dan kewajiban profesional."
+  },
+  "kunci": "C",
+  "pembahasan": "Opsi C (5) paling tepat karena pegawai melakukan pendekatan dialogis untuk memahami alasan di balik pandangan tersebut sekaligus menguji kesesuaiannya dengan prinsip kesetaraan dan hak warga negara. Tindakan ini tidak langsung menghakimi individu, tetapi tetap mengoreksi substansi narasi yang berpotensi diskriminatif. Opsi A (4) juga sangat baik karena secara langsung mengingatkan rekan mengenai kewajiban profesional dan dampak pandangan intoleran terhadap pelayanan, tetapi pendekatannya belum cukup menggali alasan serta membuka ruang perubahan pemahaman. Opsi E (3) membangun pemahaman kolektif mengenai toleransi dan pelayanan setara, tetapi belum secara langsung menangani perilaku spesifik yang menjadi sumber persoalan.",
+  "poin": {
+   "A": 4,
+   "B": 1,
+   "C": 5,
+   "D": 2,
+   "E": 3
+  }
+ },
+ {
+  "id": "S14-106",
+  "paket": 14,
+  "no": 106,
+  "bagian": "TKP",
+  "soal": "Dalam sebuah diskusi komunitas, seorang peserta membagikan materi sejarah yang menggambarkan bahwa kelompok tertentu selalu menjadi penyebab kemunduran bangsa. Materi tersebut menggunakan potongan dokumen dan kutipan tokoh masa lalu tanpa mencantumkan sumber yang dapat diverifikasi. Peserta tersebut kemudian menyimpulkan bahwa masyarakat harus menolak keberadaan kelompok yang dianggap memiliki hubungan dengan peristiwa sejarah tersebut. Beberapa anggota menyetujui kesimpulannya karena materi disampaikan dilengkapi gambar arsip. Sebagai pengelola diskusi, tindakan yang paling tepat adalah…",
+  "opsi": {
+   "A": "Menghentikan pembahasan materi tersebut karena penggunaan sejarah untuk menyudutkan kelompok tertentu berpotensi menimbulkan konflik sosial.",
+   "B": "Meminta peserta menyertakan referensi sejarah yang lebih lengkap dan memberi kesempatan kepada anggota lain menyampaikan sumber pembanding.",
+   "C": "Mengundang ahli sejarah untuk menjelaskan konteks peristiwa yang diperdebatkan agar peserta memperoleh pemahaman yang lebih objektif.",
+   "D": "Memeriksa keaslian sumber, mengoreksi informasi menyesatkan, serta menegaskan bahwa kesalahan historis tidak membenarkan permusuhan pada kelompok masa kini.",
+   "E": "Mengingatkan anggota agar tidak menyebarkan materi sejarah yang belum terverifikasi dan meminta pengirim menghapus unggahan dari grup."
+  },
+  "kunci": "D",
+  "pembahasan": "Opsi D (5) paling tepat karena pengelola tidak hanya memeriksa validitas informasi, tetapi juga mengoreksi manipulasi konteks sejarah dan menolak generalisasi kesalahan masa lalu kepada kelompok masyarakat masa kini. Pendekatan ini menyasar akar propaganda sekaligus mencegah pembentukan permusuhan kolektif. Opsi B (4) juga baik karena mendorong penggunaan sumber yang dapat dipertanggungjawabkan dan membuka ruang pembanding, tetapi belum secara eksplisit menangani kesimpulan diskriminatif yang telah dibangun berdasarkan materi tersebut. Opsi C (3) dapat memperkuat pemahaman melalui keahlian akademik, tetapi belum tentu segera mengoreksi materi yang sudah beredar dan telah memengaruhi pandangan anggota.",
+  "poin": {
+   "A": 1,
+   "B": 4,
+   "C": 3,
+   "D": 5,
+   "E": 2
+  }
+ },
+ {
+  "id": "S14-107",
+  "paket": 14,
+  "no": 107,
+  "bagian": "TKP",
+  "soal": "Seorang pegawai mengunggah kritik terhadap kebijakan sosial pemerintah melalui akun pribadinya dan menyampaikan bahwa kebijakan tersebut perlu diubah karena dianggap tidak adil. Dalam unggahan berikutnya, ia menggunakan istilah yang merendahkan kelompok masyarakat tertentu dan menyebut mereka sebagai penyebab berbagai persoalan nasional. Beberapa orang menilai seluruh unggahannya merupakan bentuk kebebasan berekspresi yang tidak boleh dibatasi oleh siapa pun. Sebagai rekan yang mengetahui persoalan tersebut, tindakan yang tepat adalah…",
+  "opsi": {
+   "A": "Mengingatkannya bahwa kritik kebijakan dapat disampaikan secara terbuka, tetapi penghinaan terhadap kelompok masyarakat tidak dibenarkan sebagai bagian kritik.",
+   "B": "Melaporkan unggahan tersebut kepada atasan agar instansi dapat menentukan apakah perilaku pegawai telah melanggar ketentuan disiplin dan etika aparatur.",
+   "C": "Mengajak pegawai tersebut memperbaiki pilihan kata dan menyampaikan kritik berdasarkan data agar pesan yang disampaikan tidak menimbulkan kesalahpahaman.",
+   "D": "Meminta pegawai menghapus seluruh unggahan yang berkaitan dengan kebijakan pemerintah agar tidak menimbulkan persoalan bagi dirinya maupun instansi.",
+   "E": "Memberikan penjelasan kepada rekan kerja bahwa kebebasan berekspresi tetap memiliki batas saat digunakan untuk menghasut permusuhan terhadap kelompok lain."
+  },
+  "kunci": "A",
+  "pembahasan": "Opsi A (5) paling tepat karena membedakan secara jelas antara kritik kebijakan yang merupakan bagian dari kebebasan berekspresi dan penghinaan terhadap kelompok masyarakat yang dapat memicu kebencian. Pendekatan ini langsung mengoreksi perilaku yang bermasalah tanpa membungkam kritik yang sah. Opsi C (4) juga sangat baik karena mendorong perbaikan bahasa dan penggunaan data, tetapi belum secara eksplisit menegaskan batas antara kritik terhadap kebijakan dan serangan terhadap identitas kelompok. Opsi E (3) memberikan pemahaman kepada lingkungan kerja mengenai batas kebebasan berekspresi, tetapi belum langsung mengupayakan perubahan terhadap unggahan yang menjadi sumber persoalan.",
+  "poin": {
+   "A": 5,
+   "B": 2,
+   "C": 4,
+   "D": 1,
+   "E": 3
+  }
+ },
+ {
+  "id": "S14-108",
+  "paket": 14,
+  "no": 108,
+  "bagian": "TKP",
+  "soal": "Sebuah instansi merencanakan kegiatan sosial yang melibatkan seluruh pegawai untuk membantu masyarakat di wilayah yang terdampak bencana. Sejumlah pegawai menolak ikut serta karena kegiatan tersebut akan dilaksanakan bersama komunitas yang memiliki latar belakang keyakinan berbeda. Mereka menyatakan bahwa penolakan itu merupakan pilihan pribadi dan bukan bentuk permusuhan terhadap siapa pun. Pegawai lain merasa keberatan karena kegiatan tersebut menggunakan anggaran dan fasilitas instansi yang ditujukan untuk kepentingan bersama. Sebagai koordinator kegiatan, sebaiknya…",
+  "opsi": {
+   "A": "Menegaskan bahwa seluruh pegawai wajib mengikuti kegiatan karena partisipasi sosial merupakan bagian dari tanggung jawab aparatur terhadap masyarakat.",
+   "B": "Menghargai pilihan pribadi pegawai dan meminta mereka membantu melalui bentuk kontribusi lain agar tujuan kegiatan tetap tercapai.",
+   "C": "Menjelaskan bahwa kerja sama kemanusiaan tidak mengharuskan sama keyakinan, lalu mengajak pegawai memahami tujuan dan manfaat kegiatan bagi masyarakat.",
+   "D": "Mengatur pembagian tugas agar pegawai yang mau bekerjasama dengan komunitas tersebut tetap dapat melaksanakan kegiatan tanpa melibatkan pihak yang menolak.",
+   "E": "Meminta atasan memberikan arahan mengenai kewajiban partisipasi agar keputusan koordinator tidak dianggap memaksakan pandangan pribadi kepada pegawai."
+  },
+  "kunci": "C",
+  "pembahasan": "Opsi C (5) paling tepat karena koordinator menjelaskan bahwa kerja sama kemanusiaan didasarkan pada tujuan membantu masyarakat, bukan kesamaan identitas atau keyakinan. Pendekatan ini memberikan pemahaman dan mendorong keterlibatan tanpa memaksakan perubahan keyakinan pribadi. Opsi B (4) juga baik karena tetap menghargai pilihan individu sekaligus mencari bentuk kontribusi alternatif, tetapi belum secara langsung membangun pemahaman bahwa perbedaan latar belakang tidak seharusnya menjadi penghalang solidaritas kemanusiaan. Opsi D (3) menjaga kegiatan tetap berjalan dan menghindari konflik langsung, tetapi pemisahan kelompok dapat memperkuat jarak sosial apabila dijadikan solusi utama.",
+  "poin": {
+   "A": 1,
+   "B": 4,
+   "C": 5,
+   "D": 3,
+   "E": 2
+  }
+ },
+ {
+  "id": "S14-109",
+  "paket": 14,
+  "no": 109,
+  "bagian": "TKP",
+  "soal": "Seorang dosen memperhatikan bahwa seorang mahasiswa yang sebelumnya aktif dalam organisasi kampus mulai menarik diri dari pergaulan dan sering menyampaikan pandangan bahwa hanya kelompoknya yang berhak menentukan arah kehidupan masyarakat. Mahasiswa tersebut juga beberapa kali menyebut bahwa aturan yang berlaku tidak perlu dipatuhi apabila bertentangan dengan keyakinan kelompoknya. Namun, belum ditemukan bukti bahwa mahasiswa tersebut melakukan kekerasan, mengancam pihak lain, atau mengajak anggota kampus melakukan tindakan melawan hukum. Beberapa dosen menyarankan agar mahasiswa tersebut segera dikeluarkan dari organisasi karena dikhawatirkan memengaruhi mahasiswa lain. Sikap dosen yang tepat adalah…",
+  "opsi": {
+   "A": "Melakukan pendekatan pribadi untuk memahami perubahan pandangan mahasiswa, membuka ruang dialog dan memantau perkembangan perilaku secara proporsional.",
+   "B": "Melaporkan mahasiswa kepada pimpinan kampus agar dilakukan pemeriksaan khusus sebelum pandangannya berkembang dan memengaruhi lingkungan akademik.",
+   "C": "Mengajak mahasiswa mengikuti kegiatan kebangsaan dan dialog lintas kelompok agar memperoleh pengalaman berinteraksi dengan pandangan yang berbeda.",
+   "D": "Memberikan teguran akademik karena pernyataan mengenai penolakan terhadap aturan dapat mengganggu ketertiban dan budaya akademik di kampus.",
+   "E": "Mengamati aktivitas mahasiswa dalam organisasi dan mengumpulkan informasi tambahan sebelum menentukan apa diperlukan tindakan pembinaan atau pelaporan."
+  },
+  "kunci": "A",
+  "pembahasan": "Opsi A (5) paling tepat karena dosen melakukan pendekatan pribadi untuk memahami latar belakang perubahan pandangan, menyediakan ruang dialog kritis, dan tetap memantau perilaku secara proporsional. Langkah ini menghindari pelabelan dini sekaligus tidak membiarkan pandangan yang berpotensi mengarah pada penolakan terhadap aturan tanpa pembinaan. Opsi C (4) juga sangat baik karena memperluas interaksi mahasiswa dengan pandangan yang beragam melalui kegiatan kebangsaan dan dialog lintas kelompok, tetapi belum secara langsung memahami alasan munculnya pandangan tersebut. Opsi E (3) menunjukkan kehati-hatian agar keputusan tidak didasarkan pada dugaan semata, tetapi pengamatan tanpa komunikasi dan pembinaan berisiko membuat mahasiswa semakin terisolasi.",
+  "poin": {
+   "A": 5,
+   "B": 1,
+   "C": 4,
+   "D": 2,
+   "E": 3
+  }
+ },
+ {
+  "id": "S14-110",
+  "paket": 14,
+  "no": 110,
+  "bagian": "TKP",
+  "soal": "Seorang pegawai menerima undangan mengikuti diskusi komunitas yang membahas perubahan sistem ketatanegaraan dan menawarkan gagasan untuk mengganti dasar negara dengan ideologi kelompok tertentu. Pengundang menyatakan bahwa diskusi tersebut merupakan ruang intelektual yang terbuka bagi siapa saja dan tidak mengandung ajakan kekerasan. Namun, materi yang dibagikan menyebut bahwa kelompok yang tidak mendukung perubahan tersebut tidak layak memperoleh tempat dalam kehidupan berbangsa. Beberapa rekan menyarankan agar pegawai tidak menghadiri diskusi karena khawatir kehadirannya dianggap mendukung gerakan tersebut. Sikap yang tepat adalah…",
+  "opsi": {
+   "A": "Menolak undangan dan mengingatkan pengundang bahwa gagasan mengganti dasar negara tidak boleh dibicarakan dalam forum komunitas karena berpotensi menimbulkan perpecahan.",
+   "B": "Menghadiri diskusi untuk memahami gagasan yang disampaikan, tetapi tidak memberikan dukungan sebelum menilai seluruh materi secara objektif.",
+   "C": "Meminta penyelenggara menjelaskan tujuan diskusi dan memastikan forum tidak digunakan untuk menyebarkan kebencian atau membenarkan tindakan kekerasan.",
+   "D": "Menyampaikan keberatan terhadap narasi yang meniadakan hak kelompok lain, sekaligus membedakan pembahasan akademik mengenai ketatanegaraan dari ajakan intoleran.",
+   "E": "Melaporkan undangan tersebut kepada atasan agar instansi dapat menilai apakah komunitas tersebut perlu mendapat perhatian khusus."
+  },
+  "kunci": "D",
+  "pembahasan": "Opsi D (5) paling tepat karena pegawai tidak melarang pembahasan akademik mengenai sistem ketatanegaraan, tetapi secara tegas menolak narasi yang meniadakan hak kelompok lain. Sikap ini menjaga ruang diskusi kritis sekaligus mempertahankan prinsip kesetaraan dan kehidupan berbangsa. Opsi C (4) juga sangat baik karena meminta kejelasan tujuan dan memastikan forum tidak menjadi sarana penyebaran kebencian atau pembenaran kekerasan, tetapi belum secara langsung menanggapi narasi eksklusif yang sudah muncul. Opsi B (3) menunjukkan keterbukaan terhadap perbedaan gagasan dan keinginan menilai secara objektif, tetapi menghadiri forum tanpa terlebih dahulu menetapkan batas terhadap narasi diskriminatif dapat memberikan legitimasi yang tidak diinginkan.",
+  "poin": {
+   "A": 2,
+   "B": 3,
+   "C": 4,
+   "D": 5,
+   "E": 1
+  }
+ }
+]
