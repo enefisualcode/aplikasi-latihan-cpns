@@ -30,7 +30,11 @@ export function selesaikanSesi(S, otomatis, byId) {
   const ns = { ...S, selesai: true, berakhir: Date.now(), otomatis };
   const skor = scoreSession(list, S.answers);
   const entry = { waktu: ns.berakhir, mode: S.mode, label: S.label, skor: Object.fromEntries(BAGIAN.map((b) => [b, skor[b].skor])), total: skor.total, maks: skor.maks, jumlah: list.length };
-  if (S.mode === "simulasi") entry.lulus = evaluatePassing(skor).lulus;
+  if (S.mode === "simulasi") {
+    entry.lulus = evaluatePassing(skor).lulus;
+    // waktu pengerjaan (detik) tanpa jeda: akhir sudah digeser sepanjang jeda, jadi awal efektif = akhir - batas waktu
+    entry.durasi = Math.round((Math.min(S.jeda || ns.berakhir, S.akhir) - (S.akhir - CONFIG.skd.waktuMenit * 60000)) / 1000);
+  }
   if (S.mode === "subtes") {
     const f = S.skala ?? 1, b = S.bagian;
     entry.bagian = b;

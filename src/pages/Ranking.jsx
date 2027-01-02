@@ -19,6 +19,9 @@ const KATEGORI = {
   },
 };
 
+// 5025 detik -> "1:23:45"; kosong untuk hasil lama yang belum mencatat durasi
+const lama = (s) => [Math.floor(s / 3600), Math.floor(s / 60) % 60, s % 60].map((x, i) => (i ? String(x).padStart(2, "0") : x)).join(":");
+
 // Kartu posisi pengguna + jarak ke peringkat terdekat di atasnya.
 function PeringkatSaya({ saya, baris, k }) {
   const nilai = saya[k.kolom];
@@ -82,6 +85,7 @@ export default function Ranking() {
                 <motion.div key={`${jenis}-${b.peringkat}-${i}`} className={`rk-row${b.saya ? " saya" : ""}`} initial={{ opacity: 0, x: -10 }} animate={{ opacity: 1, x: 0 }} transition={{ delay: Math.min(i, 14) * 0.03, duration: 0.3, ease }}>
                   <span className="rk-no">{MEDALI[b.peringkat] ?? b.peringkat}</span>
                   <span className="rk-nama">{b.nama}{b.saya && " (Anda)"}</span>
+                  {jenis === "tryout" && <span className="rk-durasi" title="Durasi pengerjaan">{b.durasi != null ? `⏱ ${lama(b.durasi)}` : "⏱ –"}</span>}
                   <b className="rk-xp">{b[k.kolom].toLocaleString("id-ID")}{jenis === "xp" && " XP"}</b>
                 </motion.div>
               )) : <p className="muted">Belum ada pengguna di papan peringkat.</p>}

@@ -492,6 +492,7 @@ select.rv-pilih{appearance:none;-webkit-appearance:none}
 .rk-row.saya{background:var(--pri-soft);border-radius:var(--r-c);border-bottom-color:transparent}
 .rk-no{min-width:28px;text-align:center;font-weight:700;font-variant-numeric:tabular-nums}
 .rk-nama{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rk-durasi{font-size:11px;color:var(--muted);white-space:nowrap;font-variant-numeric:tabular-nums}
 .rk-xp{font-variant-numeric:tabular-nums;color:var(--pri)}
 
 /* Kartu hasil gaya tabel nilai: judul, total nilai di kanan, ranking + status, tabel per pelajaran */
